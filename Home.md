@@ -1,0 +1,20 @@
+# Project Gecko Embedded
+
+Gecko Embedded プロジェクトは、実際の商用組込製品で使い易いよう Gecko (Firefox ブラウザのエンジン) を組み込みプラットフォームへと移植するプロジェクトです。 具体的には組み込み Linux のデファクトとなっている Yocto (OpenEmbedded) で組み込み SoC と標準的な開発ボードへの移植とパフォーマンスチューニングを行っていいます。
+
+## ターゲットプラットフォーム
+現在このプロジェクトでは次の SoC への移植を行っています (Alphabetical Order)
+* NXP (Freescale) - i.MX シリーズ
+  * 開発ボード: SABRE, Wandboard など
+* Renesas Electronics - RZ/G シリーズ
+  * 開発ボード: RZ/G1E リファレンスボード (ISLAY), Armadillo 1500 (RZ/G1M)
+
+## ビルド手順
+各ボード向けのビルド手順などは [meta-browser リポジトリの Wiki](https://github.com/mozilla-japan/meta-browser/wiki) を参照してください
+
+## 最新情報＆参加するには
+
+* Blog @ dev.mozilla.jp
+  * https://dev.mozilla.jp/project/gecko-embedded/
+* Gecko Embedded ML (Google Group)
+  * https://groups.google.com/d/forum/gecko-embedded
