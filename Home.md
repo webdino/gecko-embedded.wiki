@@ -7,7 +7,7 @@ Gecko Embedded プロジェクトは、実際の商用組込製品で使い易�
 * NXP (Freescale) - [i.MX シリーズ](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors:IMX_HOME)
   * 開発ボード: SABRE, Wandboard など
 * Renesas Electronics - [RZ/G シリーズ](http://elinux.org/RZ-G)
-  * 開発ボード: [RZ/G1E Starter Kit (ISLAY)](http://elinux.org/RZ-G/Boards/SK-RZG1E), Armadillo 1500 (RZ/G1M) など
+  * 開発ボード: [RZ/G1E Starter Kit (ISLAY)](http://elinux.org/RZ-G/Boards/SK-RZG1E), [Armadillo 1500 (RZ/G1M)](http://armadillo.atmark-techno.com/armadillo-eva-1500) など
 
 ## ビルド手順
 各ボード向けのビルド手順などは [meta-browser リポジトリの Wiki](https://github.com/mozilla-japan/meta-browser/wiki) を参照してください
