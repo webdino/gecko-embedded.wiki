@@ -1,6 +1,8 @@
 # Project Gecko Embedded
 Gecko Embedded プロジェクトは、実際の商用組込製品で使い易いよう Gecko (Firefox ブラウザのエンジン) を組み込みプラットフォームへと移植するプロジェクトです。 具体的には組み込み Linux のデファクトとなっている Yocto (OpenEmbedded) で組み込み SoC と標準的な開発ボードへの移植とパフォーマンスチューニングを行っていいます。
 
+* [プロジェクト発表時に使用したスライド](http://www.slideshare.net/dynamis/project-gecko-embedded)
+
 ## ターゲットプラットフォーム
 現在このプロジェクトでは次の SoC への移植を行っています (Alphabetical Order)
 
