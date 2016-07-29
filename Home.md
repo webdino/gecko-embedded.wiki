@@ -20,8 +20,8 @@ Gecko Embedded プロジェクトは、実際の商用組込製品で使い易�
   * Gecko (mozilla-central) のプロジェクト用フォークです
   * Upstream 先は [mozilla-central](http://hg.mozilla.org/mozilla-central) です
 
-## ビルド手順
-各ボード向けのビルド手順などは [meta-browser リポジトリの Wiki](https://github.com/mozilla-japan/meta-browser/wiki) を参照してください
+## ビルド手順、設定手順、開発 Tips など
+こちらの Wiki ではプロジェクト全体のメモを中心にしています。各ボード向けのビルド手順などは [meta-browser リポジトリの Wiki](https://github.com/mozilla-japan/meta-browser/wiki) を参照してください。
 
 ## 最新情報＆参加するには
 * Blog @ dev.mozilla.jp
