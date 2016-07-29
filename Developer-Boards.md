@@ -64,7 +64,7 @@
 
 * [**RZ/G1E**](http://japan.renesas.com/products/mpumcu/rz/rzg/rzg1e/)
   * CPU: CortexA7 1.0GHz dual
-  * GPU: PowerVR SGX540 260MHz
+  * GPU: [PowerVR](Power-VR) SGX540 260MHz
   * **公式評価ボード (Starter Kit): [RZ/G1E-SK = ISLAY](http://elinux.org/RZ-G/Boards/SK-RZG1E)**
     * このプロジェクトの RZ/G シリーズ対応開発のメインで使用しているボードです
     * Starter Kit 入手先: [Digi-Key](http://www.digikey.com/product-search/en?keywords=renesas%20rz%20G1E) - $300 程度
@@ -73,12 +73,12 @@
 
 * [RZ/G1N](http://japan.renesas.com/products/mpumcu/rz/rzg/rzg1n/)
   * CPU: CortexA15 1.5GHz Dual
-  * GPU: PowerVR SGX544MP2 312MHz
+  * GPU: [PowerVR](Power-VR) SGX544MP2 312MHz
   * NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
 
 * [RZ/G1M](http://japan.renesas.com/products/mpumcu/rz/rzg/rzg1m/)
   * CPU: CortexA15 1.5GHz dual
-  * GPU: PowerVR SGX544MP2 520MHz
+  * GPU: [PowerVR](Power-VR) SGX544MP2 520MHz
   * NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
   * **公式評価ボード (スターターキット): [RZ/G1M-SK = HIGHLAND](http://elinux.org/RZ-G/Boards/SK-RZG1M)**
   * **評価ボード: [Armadillo-EVA 1500](http://armadillo.atmark-techno.com/armadillo-eva-1500)**
