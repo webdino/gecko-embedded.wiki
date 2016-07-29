@@ -3,6 +3,9 @@ Gecko Embedded プロジェクトは、実際の商用組込製品で使い易�
 
 * [プロジェクト発表時に使用したスライド](http://www.slideshare.net/dynamis/project-gecko-embedded)
 
+## プロジェクトの目的と背景
+TODO: プロジェクトの目的と背景を書く。
+
 ## ターゲットプラットフォーム
 現在このプロジェクトでは次の SoC への移植を行っています (Alphabetical Order)
 
