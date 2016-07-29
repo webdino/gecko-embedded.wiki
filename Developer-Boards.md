@@ -3,9 +3,56 @@
 現在このプロジェクトのメンバーで実際に使用している各 SoC とその評価ボードと入手先は以下の通りです。
 
 ### NXP (Freescale) - i.MX シリーズ
-* [SABRE Board for Smart Devices](http://www.nxp.com/ja/products/software-and-tools/hardware-development-tools/sabre-development-system/sabre-board-for-smart-devices-based-on-the-i.mx-6quad-applications-processors:RD-IMX6Q-SABRE?fsrch=1&sr=5&pageNum=1%E6%AC%A1%E3%81%B8)
-* [SABRE Platform for Smart Devices](http://www.nxp.com/ja/products/software-and-tools/hardware-development-tools/sabre-development-system/sabre-platform-for-smart-devices-based-on-the-i.mx-6-series:RDIMX6SABREPLAT)
-* [Wandboard](http://www.digikey.jp/ja/product-highlight/w/wandboard/solo-dual-quad-development-boards)
+* [i.MX Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores:IMX_HOME)
+  * [i.MX 6 Series Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-6-processors:IMX6X_SERIES?cof=0&am=0)
+  * [i.MX 7 Series Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors:IMX7-SERIES)
+    * 低消費電力 IoT 向け。純粋な性能としては Coretex-A9 の i.MX6 シリーズの方が高い
+  * [IMXLINUX: Embedded Linux for i.MX Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx53-processors/embedded-linux-for-i.mx-applications-processors:IMXLINUX)
+  * [i.MX @ Wikipedia(en)](https://en.wikipedia.org/wiki/I.MX), [i.MX @ Wikipedia(ja)](https://ja.wikipedia.org/wiki/I.MX)
+
+* [i.MX6 UL (Ultra Light)](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-6-processors/i.mx6qp/i.mx-6ultralite-processor-low-power-secure-arm-cortex-a7-core:i.MX6UL)
+  * CPU: Cortex-A7 up to 528MHz
+  * **GPU なし**
+  * Parallel LCD Display up to WXGA (1366x768)
+  * 評価ボード: [MCIMX6UL-EVK: i.MX6 UltraLite Evaluation Kit](http://www.nxp.com/products/sensors/gyroscopes/i.mx6ultralite-evaluation-kit:MCIMX6UL-EVK) - $150, 2万円弱くらい
+    * Expansion port として Arduino header もある
+
+* [i.MX6S: i.MX 6Solo](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-6-processors/i.mx6qp/i.mx-6solo-processors-single-core-multimedia-3d-graphics-arm-cortex-a9-core:i.MX6S)
+  * CPU: Coretex-A9 up to 1GHz
+  * GPU 3D: Vivante GC880 - 35Mtri/s 266Mpxl/s Open GL ES 2.0
+  * GPU 2D (Vector Graphics) Emulated on GPU 3D
+  * GPU 2D (Composition) - Vivante GC320 - 600Mpxl/s, BLIT
+  * 評価ボード: [Wandboard (WBSOLO)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $79
+    * WandBoard (WBSOLO) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBSOLO/1406-0001-ND/3900189)
+
+* [**i.MX6DL: i.MX 6DualLite**](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors/i.mx-6-processors/i.mx6qp/i.mx-6duallite-processors-dual-core-3d-graphics-hd-video-arm-cortex-a9-core:i.MX6DL)
+  * CPU: 2x Cortex-A9 up to 1GHz
+  * GPU 3D: Vivante GC880 - 35Mtri/s 266Mpxl/s Open GL ES 2.0
+  * GPU 2D(Vector Graphics) - Emulated on GPU 3D
+  * GPU 2D(Composition) - Vivante GC320 - 600Mpxl/s, BLIT
+  * **公式評価ボード: [SABRE Platform for Smart Devices](http://www.nxp.com/ja/products/software-and-tools/hardware-development-tools/sabre-development-system/sabre-platform-for-smart-devices-based-on-the-i.mx-6-series:RDIMX6SABREPLAT?#MCIMX6Q-SDP)**
+    * このプロジェクトの i.MX シリーズ対応開発のメインで使用しているボードです
+  * 評価ボード: [Wandboard (WBDUAL)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $99
+    * WandBoard (WBSOLO) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBDUAL/1406-0004-ND/3900192) - 本プロジェクトではまだ評価していません (貢献者募集中)
+
+* [i.MX6D: i.MX 6Dual](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-6-processors/i.mx6qp/i.mx-6dual-processors-dual-core-3d-graphics-hd-video-multimedia-arm-cortex-a9-core:i.MX6D)
+  * CPU: 2x Cortex-A9 up to 1.2GHz
+  * GPU 3D: Vivante GC2000 - 200Mtri/s 1000Mpxl/s, OpenGL ES 3.0 & Halti, CL EP
+  * GPU 2D (Vector Graphics): Vivante GC355 - 300Mpxl/s, OpenVG 1.1
+  * GPU 2D (Composition): Vivante GC320 - 600Mpxl/s, BLIT
+
+* [i.MX6Q: i.MX 6Quad](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-6-processors/i.mx6qp/i.mx-6quad-processors-high-performance-3d-graphics-hd-video-arm-cortex-a9-core:i.MX6Q)
+  * CPU: 4x Cortex-A9 up to 1.2 GHz
+  * GPU 3D: Vivante GC2000 - 200Mtri/s 1000Mpxl/s, OpenGL ES 3.0 & Halti, CL EP
+  * GPU 2D(Vector Graphics): Vivante GC355 - 300Mpxl/s, OpenVG 1.1
+  * GPU 2D(Composition): Vivante GC320 - 600Mpxl/s, BLIT
+  * 評価ボード: [Wandboard (WBDUAL)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $129
+    * WandBoard (WBQUAD) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBQUAD/1406-0005-ND/4156518) - 本プロジェクトではまだ評価していません (貢献者募集中)
+
+* [i.MX7S: i.MX 7Solo](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors/i.mx-7solo-processors-heterogeneous-processing-with-arm-cortex-a7-and-cortex-m4-cores:i.MX7S)
+  * CPU: Cortex-A7 1GHz and Cortex-M4 266MHz
+* [i.MX7D: i.MX 7Dual Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors/i.mx-7dual-processors-heterogeneous-processing-with-dual-arm-cortex-a7-cores-and-cortex-m4-core:i.MX7D)
+  * CPU: Cortex-A7 1GHz dual and Cortex-M4 266MHz
 
 ### Renesas Electronics - RZ/G シリーズ
 * [RZ シリーズ](http://japan.renesas.com/products/mpumcu/rz/rzg/)
@@ -19,6 +66,7 @@
   * CPU: CortexA7 1.0GHz dual
   * GPU: PowerVR SGX540 260MHz
   * **公式評価ボード (Starter Kit): [RZ/G1E-SK = ISLAY](http://elinux.org/RZ-G/Boards/SK-RZG1E)**
+    * このプロジェクトの RZ/G シリーズ対応開発のメインで使用しているボードです
     * Starter Kit 入手先: [Digi-Key](http://www.digikey.com/product-search/en?keywords=renesas%20rz%20G1E) - $300 程度
   * 外部タッチパネル: [LCD-KIT-B01](http://www.apnet.co.jp/product/xg/items/lcd_kit_b01.html) - 2.5 万円くらい
   * 廉価版ボード: [LCB SILK](http://elinux.org/R-Car/Boards/SILK) - 本プロジェクトではまだ評価していません (貢献者募集中)
