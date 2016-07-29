@@ -12,7 +12,7 @@ Gecko Embedded プロジェクトは、実際の商用組込製品で使い易�
   * 開発ボード: [RZ/G1E Starter Kit (ISLAY)](http://elinux.org/RZ-G/Boards/SK-RZG1E), [Armadillo 1500 (RZ/G1M)]
 (http://armadillo.atmark-techno.com/armadillo-eva-1500) など
 
-それぞれのボードの入手方法については[評価ボードの入手先](評価ボードの入手先)を参照して下さい。
+それぞれのボードの入手方法については[評価ボードのページ](Developer-Boards)を参照して下さい。
 
 ## ビルド手順
 各ボード向けのビルド手順などは [meta-browser リポジトリの Wiki](https://github.com/mozilla-japan/meta-browser/wiki) を参照してください
