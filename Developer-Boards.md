@@ -46,7 +46,7 @@
   * GPU 3D: Vivante GC2000 - 200Mtri/s 1000Mpxl/s, OpenGL ES 3.0 & Halti, CL EP
   * GPU 2D(Vector Graphics): Vivante GC355 - 300Mpxl/s, OpenVG 1.1
   * GPU 2D(Composition): Vivante GC320 - 600Mpxl/s, BLIT
-  * 評価ボード: [Wandboard (WBDUAL)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $129
+  * 評価ボード: [Wandboard (WBQUAD)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $129
     * WandBoard (WBQUAD) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBQUAD/1406-0005-ND/4156518) - 本プロジェクトではまだ評価していません (貢献者募集中)
 
 * [i.MX7S: i.MX 7Solo](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors/i.mx-7solo-processors-heterogeneous-processing-with-arm-cortex-a7-and-cortex-m4-cores:i.MX7S)
