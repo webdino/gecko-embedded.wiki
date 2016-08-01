@@ -1,0 +1,155 @@
+## HTML のサンプルコンテンツリンク集
+
+### デモ
+
+* [Material Interaction](http://material.cmiscm.com/)
+  * Material Design のシンプルなフルページデモ
+
+* [HMI Project](http://www.hmi-project.com/) by [HMI Logic](http://www.hmi-logic.com/?lang=de)
+  * ドイツの組込機器向けデザイン会社で HTML5 によるユーザインターフェイスで [iF DESIGN AWARD 2015](http://ifworlddesignguide.com/search?q=hmi#/pages/page/entry/177271-kamcos-20) などを授賞しているもののサンプルデモが公開されている
+  * [**HMI System Showcase Demo**](http://demo.hmi-project.com/system/) - [Video-Screencast](https://player.vimeo.com/video/122581864)
+
+* [OAS (Open Automation Software) Web HMI](https://www.openautomationsoftware.com/products/hmi-scada-for-web/web-hmi/)
+  * [Live Demo](http://www.opcweb.com/)
+  * デザイン的には結構古典的な組み込みデバイス向けなので参考程度
+
+### UI フレームワーク
+#### Polymer (Material Design)
+* Polymer Element Cagalog
+  * https://elements.polymer-project.org/
+* Home Assistant
+  * https://home-assistant.io/demo/
+* Polymer Mail (need Gmail sign-in)
+  * https://poly-mail.appspot.com/
+
+### 単体技術デモ
+#### CSS Transitions & Animations
+組込機器で使われるアニメーション処理に一番重要な技術。GPU アクセラレーションの有効性確認のためにも大事。
+
+* **Pure CSS Slides**
+  * http://ondras.zarovi.cz/demos/nojs/
+  * 回転や平行移動を見やすい形で使っているので比較用に便利
+* Animation on Compositor thread demo
+  * http://dbaron.org/log/20150916-compositor-animations-smoothness-demo
+  * ref: http://dbaron.org/log/20150916-compositor-animations
+* Dozing Bird
+  * http://codepen.io/pmk/full/ByXOOq
+* Swiper
+  * http://idangero.us/swiper/demos/
+* Apple watch like Mickey watch
+  * http://codepen.io/jaysalvat/full/ogQbKB/
+* Star Wars: The Force Awakens in CSS
+  * http://codepen.io/donovanh/full/pJzwEw/
+* Pure CSS 3D Synthesizer (mousedown for rotation) 
+  * http://codepen.io/suez/full/GJKRPN/
+* Full CSS 3D Solar System
+  * http://codepen.io/waynedunkley/full/YPJWaz/
+* Dodecahedron
+  * http://codepen.io/wontem/full/PqYXop/
+
+### Multimedia
+
+* GUIMark3 - ビデオコーデックテスト用
+  * http://www.craftymind.com/factory/guimark3/video/
+  * http://www.craftymind.com/factory/guimark3/video/html5_360p_base.html
+  * http://www.craftymind.com/factory/guimark3/video/html5_480p_base.html
+  * http://www.craftymind.com/factory/guimark3/video/html5_720p_base.html
+  * http://www.craftymind.com/factory/guimark3/video/html5_720p_high.html
+
+* JavaScript Piano - Audio 再生の反応性テストに
+  * http://mrcoles.com/piano/
+
+### グラフィックスライブラリ
+#### Processing.js
+* Circle 
+  * http://haptic-data.com/toxiclibsjs/examples/circle3-points
+* Polar Unravel
+  * http://haptic-data.com/toxiclibsjs/examples/polar-unravel
+* my life aquatic (NOTE: 音楽あり)
+  * http://mylifeaquatic.herokuapp.com/
+
+#### D3.js
+* Collision Detection
+  * http://bl.ocks.org/mbostock/3231298
+* The Wealth & Health of Nations
+  * https://bost.ocks.org/mike/nations/
+* Chord Diagram
+  * http://bl.ocks.org/mbostock/1046712
+
+#### Raphaël (SVG)
+* Image Rotation
+  * http://dmitrybaranovskiy.github.io/raphael/image-rotation.html
+* Chart
+  * http://dmitrybaranovskiy.github.io/raphael/chart.html
+* Clock
+  * http://dmitrybaranovskiy.github.io/raphael/polar-clock.html
+* Gear
+  * http://dmitrybaranovskiy.github.io/raphael/gear.html
+
+#### Vis.js
+* Group 2D
+  * http://visjs.org/examples/graph2d/03_groups.html
+* Graph 2D
+  * http://visjs.org/examples/graph2d/08_performance.html
+* Network Groups
+  * http://visjs.org/examples/network/nodeStyles/groups.html
+
+### ベンチマーク
+#### JavaScript ベンチマーク
+JavaScript 単体の速度はそんなに重要じゃないと思うが一応。レシピが公開されている Chromium 40 の結果との比較も参考までに。
+
+* SunSpider (Smaller is Faster)
+  * https://www2.webkit.org/perf/sunspider/sunspider.html
+    * Firefox 45 on SABRE: 1873.9ms
+    * Chromium 40 on SABRE: 2424.9ms
+* Octan
+  * http://octane-benchmark.googlecode.com/svn/latest/index.html
+    * Firefox 45 on SABRE: 2325
+    * Chromium 40 on SABRE: CRASH
+* Kraken (Smaller is Better)
+  * http://krakenbenchmark.mozilla.org/
+    * Firefox 45 on SABRE: 16920.9ms
+    * Chromium 40 on SABRE: 17495.6ms
+* JetStream (組込ボードでのベンチには重すぎる)
+  * http://browserbench.org/JetStream/
+
+#### asm.js ベンチマーク
+重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
+
+* MASSIVE
+  * http://kripken.github.io/Massive/
+
+### GUIMark3 (Canvas 系ベンチマーク)
+ゲーム的なコンテンツを作る場合じゃない限り重要性は高くないが、Canvas の描画安定性確認にも便利。
+
+* GUIMark3
+  * http://www.craftymind.com/guimark3/
+* GUIMark3 HTML5 Bitmap
+  * http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap.html
+* GUIMark3 HTML5 Bitmap Cache
+  * http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap_cache.html
+* GUIMark3 Vector
+  * http://www.craftymind.com/factory/guimark3/vector/GM3_JS_Vector.html
+* GUIMark3 Compute (Canvas)
+  * http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Compute.html
+
+#### HTML5test (参考)
+* [HTML5 test](http://html5test.com/)
+  * Firefox 45 = 456
+  * Firefox 40 = 429
+  * Chromium 50 = 489
+  * Chromium 40 = 456
+  * Edge 13 = 433
+  * Edge 12 = 377
+  * IE 11 = 312
+  * Safari 9.1 = 370
+  * Safari 9.0 = 360
+
+### B2G について
+Firefox ブラウザではなく B2G OS のビルドとすればスマホやテレビのホーム画面や設定画面 (Gaia) をデモに使うことも可能。その場合には以下の点に注意。B2G OS 自体がアーキテクチャや UI 変更の過渡期にあたるバージョンをベースにしているため製品として安定した UI を使ってのデモにはならない。
+
+* ホームボタン
+  * Gaia は画面下からのスクロールでホームボタンの代わり
+  * ホームボタン無しでは長押しできず、アプリ切り替え画面に遷移できない
+* ウィンドウ管理
+  * 画面端から左右スワイプでウィンドウの切替が正常動作しない？
