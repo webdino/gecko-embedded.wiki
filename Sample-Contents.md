@@ -13,15 +13,6 @@
   * [Live Demo](http://www.opcweb.com/)
   * デザイン的には結構古典的な組み込みデバイス向けなので参考程度
 
-### UI フレームワーク
-#### Polymer (Material Design)
-* Polymer Element Cagalog
-  * https://elements.polymer-project.org/
-* Home Assistant
-  * https://home-assistant.io/demo/
-* Polymer Mail (need Gmail sign-in)
-  * https://poly-mail.appspot.com/
-
 ### 単体技術デモ
 #### CSS Transitions & Animations
 組込機器で使われるアニメーション処理に一番重要な技術。GPU アクセラレーションの有効性確認のためにも大事。
@@ -58,6 +49,21 @@
 
 * JavaScript Piano - Audio 再生の反応性テストに
   * http://mrcoles.com/piano/
+
+### UI フレームワーク
+#### Polymer (Material Design)
+「スマホのような動作」を再現したい場合には Material Design の Polymer が便利
+
+* Polymer Element Cagalog
+  * https://elements.polymer-project.org/
+* Home Assistant
+  * https://home-assistant.io/demo/
+* Polymer Mail (need Gmail sign-in)
+  * https://poly-mail.appspot.com/
+
+#### ...
+ほかにもいろいろあるフレームワーク...
+
 
 ### グラフィックスライブラリ
 #### Processing.js
