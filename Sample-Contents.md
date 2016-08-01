@@ -9,6 +9,10 @@
   * ドイツの組込機器向けデザイン会社で HTML5 によるユーザインターフェイスで [iF DESIGN AWARD 2015](http://ifworlddesignguide.com/search?q=hmi#/pages/page/entry/177271-kamcos-20) などを授賞しているもののサンプルデモが公開されている
   * [**HMI System Showcase Demo**](http://demo.hmi-project.com/system/) - [Video-Screencast](https://player.vimeo.com/video/122581864)
 
+* [Home Assistant](https://home-assistant.io/)
+  * Python 3 で書かれた OSS のホームオートメーションプラットフォーム
+  * [**Home Assistant Demo**](https://home-assistant.io/demo/)
+
 * [OAS (Open Automation Software) Web HMI](https://www.openautomationsoftware.com/products/hmi-scada-for-web/web-hmi/)
   * [Live Demo](http://www.opcweb.com/)
   * デザイン的には結構古典的な組み込みデバイス向けなので参考程度
@@ -59,8 +63,6 @@
 
 * Polymer Element Cagalog
   * https://elements.polymer-project.org/
-* Home Assistant
-  * https://home-assistant.io/demo/
 * Polymer Mail (need Gmail sign-in)
   * https://poly-mail.appspot.com/
 
