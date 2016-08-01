@@ -38,7 +38,7 @@
 * Dodecahedron
   * http://codepen.io/wontem/full/PqYXop/
 
-### Multimedia
+#### Multimedia
 
 * GUIMark3 - ビデオコーデックテスト用
   * http://www.craftymind.com/factory/guimark3/video/
@@ -49,6 +49,9 @@
 
 * JavaScript Piano - Audio 再生の反応性テストに
   * http://mrcoles.com/piano/
+
+#### Web フォント
+... フォントのデモも ...
 
 ### UI フレームワーク
 #### Polymer (Material Design)
