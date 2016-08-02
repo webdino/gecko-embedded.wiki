@@ -28,7 +28,7 @@
 
 ### 単体技術デモ
 #### CSS Transitions & Animations
-組込機器で使われるアニメーション処理に一番重要な技術。GPU アクセラレーションの有効性確認のためにも大事。
+組込機器で使われるアニメーション処理で一番大事になる技術。GPU アクセラレーション (特に Composition) の効果が特に大きく表れる。
 
 * **Pure CSS Slides**
   * http://ondras.zarovi.cz/demos/nojs/
