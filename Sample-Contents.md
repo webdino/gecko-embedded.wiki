@@ -2,10 +2,12 @@
 
 ### サンプルコンテンツ
 
+* [HackerNews7](http://guillaumebiton.github.io/HackerNews7/)
+  * Framework7 を利用したニュースビューア。シンプルな UI 遷移例
 * [**Topeka - Quiz App**](https://polymer-topeka.appspot.com/)
-  * Polymer を利用したサンプルアプリ
-
+  * Polymer を利用したサンプルアプリ。ズームインアウトの UI 遷移例。キー入力必須なので注意
 * [Material Interaction](http://material.cmiscm.com/)
+  * Polymer を利用したサンプル。
 
 * [HMI Project](http://www.hmi-project.com/) by [HMI Logic](http://www.hmi-logic.com/?lang=de)
   * ドイツの組込機器向けデザイン会社で HTML5 によるユーザインターフェイスで [iF DESIGN AWARD 2015](http://ifworlddesignguide.com/search?q=hmi#/pages/page/entry/177271-kamcos-20) などを授賞しているもののサンプルデモが公開されている
