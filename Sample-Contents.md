@@ -2,10 +2,6 @@
 
 ### サンプルコンテンツ
 
-* [Material Interaction](http://material.cmiscm.com/)
-  * Material Design のシンプルなフルページデモ
-  * コンテンツ感の遷移は CSS Transitions/Animations で、個別のコンテンツは Canvas で描いている。
-
 * [HMI Project](http://www.hmi-project.com/) by [HMI Logic](http://www.hmi-logic.com/?lang=de)
   * ドイツの組込機器向けデザイン会社で HTML5 によるユーザインターフェイスで [iF DESIGN AWARD 2015](http://ifworlddesignguide.com/search?q=hmi#/pages/page/entry/177271-kamcos-20) などを授賞しているもののサンプルデモが公開されている
   * [**HMI System Showcase Demo**](http://demo.hmi-project.com/system/) - [Video-Screencast](https://player.vimeo.com/video/122581864)
@@ -70,6 +66,14 @@
   * https://elements.polymer-project.org/
 * Polymer Mail (need Gmail sign-in)
   * https://poly-mail.appspot.com/
+
+#### Material Design Samples
+* [Inbox by Gmail](https://www.google.com/inbox/)
+  * Material Design で作られたサイトの例として
+
+* [Material Interaction](http://material.cmiscm.com/)
+  * Material Design のフルページデモ
+  * コンテンツ感の遷移は CSS Transitions/Animations で、個別のコンテンツは Canvas で描いている。
 
 #### ...
 ほかにもいろいろあるフレームワーク...
