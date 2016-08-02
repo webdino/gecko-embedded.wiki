@@ -45,3 +45,6 @@
 
 * [ECHONET Lite tools for Node.js](https://github.com/futomi/ECHONET_Lite_tools_for_Node)
   * JavaScript (Node) から操作するライブラリ
+* [Kadecot - WebAPI](http://kadecot.net/category/web-api/)
+  * Android アプリが ECHONET デバイスと通信して Web API を提供する
+  * [Kadecot api の導入と電力データアクセス方法](http://www.slideshare.net/sonycsl/kadecot-api)
