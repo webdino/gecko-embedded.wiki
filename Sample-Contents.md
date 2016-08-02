@@ -33,6 +33,10 @@
 * **Pure CSS Slides**
   * http://ondras.zarovi.cz/demos/nojs/
   * 回転や平行移動を見やすい形で使っているので比較用に便利
+* WWDC 2015 Logo
+  * https://cssanimation.rocks/demo/wwdc15/
+* Pure CSS transition effects for off-canvas views
+  * http://mac81.github.io/pure-drawer/
 * Animation on Compositor thread demo
   * http://dbaron.org/log/20150916-compositor-animations-smoothness-demo
   * ref: http://dbaron.org/log/20150916-compositor-animations
@@ -40,16 +44,21 @@
   * http://codepen.io/pmk/full/ByXOOq
 * Swiper
   * http://idangero.us/swiper/demos/
-* Apple watch like Mickey watch
-  * http://codepen.io/jaysalvat/full/ogQbKB/
 * Star Wars: The Force Awakens in CSS
   * http://codepen.io/donovanh/full/pJzwEw/
 * Pure CSS 3D Synthesizer (mousedown for rotation) 
   * http://codepen.io/suez/full/GJKRPN/
 * Full CSS 3D Solar System
   * http://codepen.io/waynedunkley/full/YPJWaz/
-* Dodecahedron
-  * http://codepen.io/wontem/full/PqYXop/
+
+#### CSS 3D Transform
+* [Carousel](https://desandro.github.io/3dtransforms/examples/carousel-02-dynamic.html)
+* [Flux Slider](http://www.joelambert.co.uk/flux/)
+* [A sphere built with CSS 3D transforms](http://paulrhayes.com/experiments/sphere/)
+* [CSS 3D Earth](http://www.edankwan.com/lab/css3dEarth)
+* [CSS 3D Clouds](https://www.clicktorelease.com/code/css3dclouds/)
+* [CSS scroll effects](http://lab.hakim.se/scroll-effects/)
+  * スクロールするためには、各サンプルをクリックしてから上下キーで操作すればよい
 
 #### Multimedia
 
