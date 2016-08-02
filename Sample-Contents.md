@@ -2,6 +2,9 @@
 
 ### サンプルコンテンツ
 
+* [**Topeka - Quiz App**](https://polymer-topeka.appspot.com/)
+  * Polymer を利用したサンプルアプリ
+
 * [HMI Project](http://www.hmi-project.com/) by [HMI Logic](http://www.hmi-logic.com/?lang=de)
   * ドイツの組込機器向けデザイン会社で HTML5 によるユーザインターフェイスで [iF DESIGN AWARD 2015](http://ifworlddesignguide.com/search?q=hmi#/pages/page/entry/177271-kamcos-20) などを授賞しているもののサンプルデモが公開されている
   * [**HMI System Showcase Demo**](http://demo.hmi-project.com/system/) - [Video-Screencast](https://player.vimeo.com/video/122581864)
@@ -59,13 +62,18 @@
 ... フォントのデモも ...
 
 ### UI フレームワーク
-#### Polymer (Material Design)
+#### [Polymer](https://www.polymer-project.org/)
 「スマホのような動作」を再現したい場合には Material Design の Polymer が便利
 
-* Polymer Element Cagalog
-  * https://elements.polymer-project.org/
-* Polymer Mail (need Gmail sign-in)
-  * https://poly-mail.appspot.com/
+* デモコンテンツ
+  * [**Topeka - Quiz App**](https://polymer-topeka.appspot.com/) - [GitHub](https://github.com/Polymer/topeka)
+    * シンプルで非常に分かりやすい。
+  * [**Polymer Shop Demo**](https://shop.polymer-project.org/)
+
+* [Build with Polymer - Polymer 採用コンテンツ集](https://builtwithpolymer.org/)
+  * [Daily Stock Forecast](http://1.daily-stock-forecast.appspot.com/)
+  * [Polymer Mail (need Gmail sign-in)](https://poly-mail.appspot.com/)
+  * [Polymer Element Cagalog](https://elements.polymer-project.org/)
 
 #### Material Design Samples
 * [Inbox by Gmail](https://www.google.com/inbox/)
@@ -74,6 +82,9 @@
 * [Material Interaction](http://material.cmiscm.com/)
   * Material Design のフルページデモ
   * コンテンツ感の遷移は CSS Transitions/Animations で、個別のコンテンツは Canvas で描いている。
+
+### [Ionic](http://ionicframework.com)
+*
 
 #### ...
 ほかにもいろいろあるフレームワーク...
