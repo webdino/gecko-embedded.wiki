@@ -95,7 +95,8 @@ Angular JS ベースのフレームワーク。Cordova のように Android/iOS 
   * [Qiita の新着投稿表示デモ](http://hkusu.github.io/ionic-website-demo/dist/#/main/top)
     * [ionic でリッチなモバイルWEBサイトを実現する](http://qiita.com/hkusu/items/528b906320305b1f5be4)
 
-#### Onsen UI
+#### [Onsen UI](https://ja.onsen.io/)
+Monaca チームによるハイブリッドアプリ向けフレームワーク
 
 * サンプル
   * [花王 カタログ](http://hkusu.github.io/gp-kao-catalog/)
@@ -103,6 +104,7 @@ Angular JS ベースのフレームワーク。Cordova のように Android/iOS 
 #### ...
 ほかにもいろいろあるフレームワーク...
 
+ダメ絶対: アニメーションを JavaScript の setTimeout とかでやってしまう古典的フレームワークやライブラリ
 
 ### グラフィックスライブラリ
 #### Processing.js
