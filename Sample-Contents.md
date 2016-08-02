@@ -2,8 +2,12 @@
 
 ### デモ
 
+* [20 Things I learned About Browser and the Web](http://www.20thingsilearned.com/ja-JP/home)
+  * 絵本的なコンテンツサンプル
+
 * [Material Interaction](http://material.cmiscm.com/)
   * Material Design のシンプルなフルページデモ
+  * 但し個別のコンテンツは Canvas でガシガシ描いていて CSS Transitions/Animations での GPU 利用確認には不向き
 
 * [HMI Project](http://www.hmi-project.com/) by [HMI Logic](http://www.hmi-logic.com/?lang=de)
   * ドイツの組込機器向けデザイン会社で HTML5 によるユーザインターフェイスで [iF DESIGN AWARD 2015](http://ifworlddesignguide.com/search?q=hmi#/pages/page/entry/177271-kamcos-20) などを授賞しているもののサンプルデモが公開されている
