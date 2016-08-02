@@ -47,6 +47,7 @@
 * [Carousel](https://desandro.github.io/3dtransforms/examples/carousel-02-dynamic.html)
 * [Flux Slider](http://www.joelambert.co.uk/flux/)
 * [A sphere built with CSS 3D transforms](http://paulrhayes.com/experiments/sphere/)
+* [Webflow - 3D Transform](http://3d-transforms.webflow.com/)
 * [CSS 3D Earth](http://www.edankwan.com/lab/css3dEarth)
 * [CSS 3D Clouds](https://www.clicktorelease.com/code/css3dclouds/)
 * [CSS scroll effects](http://lab.hakim.se/scroll-effects/)
@@ -60,6 +61,8 @@
   * http://www.craftymind.com/factory/guimark3/video/html5_480p_base.html
   * http://www.craftymind.com/factory/guimark3/video/html5_720p_base.html
   * http://www.craftymind.com/factory/guimark3/video/html5_720p_high.html
+
+* [HTML5 Video Destruction (Video x Canvas)](http://craftymind.com/factory/html5video/CanvasVideo.html)
 
 * JavaScript Piano - Audio 再生の反応性テストに
   * http://mrcoles.com/piano/
