@@ -1,8 +1,9 @@
 ## HTML のサンプルコンテンツリンク集
+組込機器で動かすことを想定した書き方と内容のサンプルで公開されているものは見つからない (あれば是非追記してください) ので今後用意する必要がありますが、参考までにサンプルコンテンツや要素技術の動作確認ができるコンテンツのリンク集です。
 
 ### サンプルコンテンツ
 
-* [HackerNews7](http://guillaumebiton.github.io/HackerNews7/)
+* [**HackerNews7**](http://guillaumebiton.github.io/HackerNews7/)
   * Framework7 を利用したニュースビューア。シンプルな UI 遷移例
 * [**Topeka - Quiz App**](https://polymer-topeka.appspot.com/)
   * Polymer を利用したサンプルアプリ。ズームインアウトの UI 遷移例。キー入力必須なので注意
@@ -10,11 +11,11 @@
   * Polymer を利用したサンプル。
 
 * [HMI Project](http://www.hmi-project.com/) by [HMI Logic](http://www.hmi-logic.com/?lang=de)
-  * ドイツの組込機器向けデザイン会社で HTML5 によるユーザインターフェイスで [iF DESIGN AWARD 2015](http://ifworlddesignguide.com/search?q=hmi#/pages/page/entry/177271-kamcos-20) などを授賞しているもののサンプルデモが公開されている
+  * ドイツの組込機器向けデザイン会社で HTML5 によるユーザインターフェイスで [iF DESIGN AWARD 2015](http://ifworlddesignguide.com/search?q=hmi#/pages/page/entry/177271-kamcos-20) などを授賞しているもののサンプルデモが公開されている。コントローラの拡大時にはかなり広範囲にリペイントするため重たいなど、低スペック組込機器向けの実装ではない。
   * [**HMI System Showcase Demo**](http://demo.hmi-project.com/system/) - [Video-Screencast](https://player.vimeo.com/video/122581864)
 
 * [Home Assistant](https://home-assistant.io/)
-  * Python 3 で書かれた OSS のホームオートメーションプラットフォーム
+  * Python 3 で書かれた OSS のホームオートメーションプラットフォーム。読み込みが重たい。
   * [**Home Assistant Demo**](https://home-assistant.io/demo/)
 
 * [OAS (Open Automation Software) Web HMI](https://www.openautomationsoftware.com/products/hmi-scada-for-web/web-hmi/)
