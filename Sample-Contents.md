@@ -3,6 +3,8 @@
 
 ### サンプルコンテンツ
 
+* [Flux Slider](http://www.joelambert.co.uk/flux/)
+  * 2D/3D Transform でスライドをめくる処理のサンプル
 * [**HackerNews7**](http://guillaumebiton.github.io/HackerNews7/)
   * Framework7 を利用したニュースビューア。シンプルな UI 遷移例
 * [**Topeka - Quiz App**](https://polymer-topeka.appspot.com/)
@@ -30,26 +32,16 @@
 #### CSS Transitions & Animations
 組込機器で使われるアニメーション処理で一番大事になる技術。GPU アクセラレーション (特に Composition) の効果が特に大きく表れる。
 
-* **Pure CSS Slides**
-  * http://ondras.zarovi.cz/demos/nojs/
+* **[Pure CSS Slides](http://ondras.zarovi.cz/demos/nojs/)**
   * 回転や平行移動を見やすい形で使っているので比較用に便利
-* WWDC 2015 Logo
-  * https://cssanimation.rocks/demo/wwdc15/
-* Pure CSS transition effects for off-canvas views
-  * http://mac81.github.io/pure-drawer/
-* Animation on Compositor thread demo
-  * http://dbaron.org/log/20150916-compositor-animations-smoothness-demo
+* [WWDC 2015 Logo](https://cssanimation.rocks/demo/wwdc15/)
+* [Pure CSS transition effects for off-canvas views](http://mac81.github.io/pure-drawer/)
+* [Animation on Compositor thread demo](http://dbaron.org/log/20150916-compositor-animations-smoothness-demo)
+  * 裏で重たい JS を動かしつつ試すサンプル
   * ref: http://dbaron.org/log/20150916-compositor-animations
-* Dozing Bird
-  * http://codepen.io/pmk/full/ByXOOq
-* Swiper
-  * http://idangero.us/swiper/demos/
-* Star Wars: The Force Awakens in CSS
-  * http://codepen.io/donovanh/full/pJzwEw/
-* Pure CSS 3D Synthesizer (mousedown for rotation) 
-  * http://codepen.io/suez/full/GJKRPN/
-* Full CSS 3D Solar System
-  * http://codepen.io/waynedunkley/full/YPJWaz/
+* [Dozing Bird](http://codepen.io/pmk/full/ByXOOq)
+* [Swiper](http://idangero.us/swiper/demos/)
+* [Star Wars: The Force Awakens in CSS](http://codepen.io/donovanh/full/pJzwEw/)
 
 #### CSS 3D Transform
 * [Carousel](https://desandro.github.io/3dtransforms/examples/carousel-02-dynamic.html)
@@ -58,7 +50,7 @@
 * [CSS 3D Earth](http://www.edankwan.com/lab/css3dEarth)
 * [CSS 3D Clouds](https://www.clicktorelease.com/code/css3dclouds/)
 * [CSS scroll effects](http://lab.hakim.se/scroll-effects/)
-  * スクロールするためには、各サンプルをクリックしてから上下キーで操作すればよい
+  * サンプルをスクロールするためには、各サンプルをクリックしてから上下キーで操作
 
 #### Multimedia
 
