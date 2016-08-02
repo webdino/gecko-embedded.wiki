@@ -5,6 +5,8 @@
 * [**Topeka - Quiz App**](https://polymer-topeka.appspot.com/)
   * Polymer を利用したサンプルアプリ
 
+* [Material Interaction](http://material.cmiscm.com/)
+
 * [HMI Project](http://www.hmi-project.com/) by [HMI Logic](http://www.hmi-logic.com/?lang=de)
   * ドイツの組込機器向けデザイン会社で HTML5 によるユーザインターフェイスで [iF DESIGN AWARD 2015](http://ifworlddesignguide.com/search?q=hmi#/pages/page/entry/177271-kamcos-20) などを授賞しているもののサンプルデモが公開されている
   * [**HMI System Showcase Demo**](http://demo.hmi-project.com/system/) - [Video-Screencast](https://player.vimeo.com/video/122581864)
@@ -62,6 +64,8 @@
 ... フォントのデモも ...
 
 ### UI フレームワーク
+多くは PC やスマホ向けのフレームワークで組み込み系には重たすぎることが点には注意
+
 #### [Polymer](https://www.polymer-project.org/)
 「スマホのような動作」を再現したい場合には Material Design の Polymer が便利
 
@@ -83,8 +87,18 @@
   * Material Design のフルページデモ
   * コンテンツ感の遷移は CSS Transitions/Animations で、個別のコンテンツは Canvas で描いている。
 
-### [Ionic](http://ionicframework.com)
-*
+#### [Ionic](http://ionicframework.com)
+Angular JS ベースのフレームワーク。Cordova のように Android/iOS 向けアプリ作成が主用途のようだが Web アプリ作成も対象。
+
+* サンプルアプリ
+  * [Pocket Guide](http://ashpocketguides.hematology.org/#/app/home)
+  * [Qiita の新着投稿表示デモ](http://hkusu.github.io/ionic-website-demo/dist/#/main/top)
+    * [ionic でリッチなモバイルWEBサイトを実現する](http://qiita.com/hkusu/items/528b906320305b1f5be4)
+
+#### Onsen UI
+
+* サンプル
+  * [花王 カタログ](http://hkusu.github.io/gp-kao-catalog/)
 
 #### ...
 ほかにもいろいろあるフレームワーク...
