@@ -1,13 +1,10 @@
 ## HTML のサンプルコンテンツリンク集
 
-### デモ
-
-* [20 Things I learned About Browser and the Web](http://www.20thingsilearned.com/ja-JP/home)
-  * 絵本的なコンテンツサンプル
+### サンプルコンテンツ
 
 * [Material Interaction](http://material.cmiscm.com/)
   * Material Design のシンプルなフルページデモ
-  * 但し個別のコンテンツは Canvas でガシガシ描いていて CSS Transitions/Animations での GPU 利用確認には不向き
+  * コンテンツ感の遷移は CSS Transitions/Animations で、個別のコンテンツは Canvas で描いている。
 
 * [HMI Project](http://www.hmi-project.com/) by [HMI Logic](http://www.hmi-logic.com/?lang=de)
   * ドイツの組込機器向けデザイン会社で HTML5 によるユーザインターフェイスで [iF DESIGN AWARD 2015](http://ifworlddesignguide.com/search?q=hmi#/pages/page/entry/177271-kamcos-20) などを授賞しているもののサンプルデモが公開されている
@@ -20,6 +17,10 @@
 * [OAS (Open Automation Software) Web HMI](https://www.openautomationsoftware.com/products/hmi-scada-for-web/web-hmi/)
   * [Live Demo](http://www.opcweb.com/)
   * デザイン的には結構古典的な組み込みデバイス向けなので参考程度
+
+* [20 Things I learned About Browser and the Web](http://www.20thingsilearned.com/ja-JP/home)
+  * 絵本的なコンテンツサンプル
+  * ページめくり効果は CSS Transitions/Animations ではなく Canvas で描いている。
 
 ### 単体技術デモ
 #### CSS Transitions & Animations
