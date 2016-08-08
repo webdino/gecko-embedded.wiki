@@ -94,6 +94,12 @@
   * Material Design のフルページデモ
   * コンテンツ感の遷移は CSS Transitions/Animations で、個別のコンテンツは Canvas で描いている。
 
+* デバイスフォームファクタ別の Material Design について
+  * [Android Phone & Tablets](https://developer.android.com/design/handhelds/)
+  * [Android Wear](https://developer.android.com/design/wear/)
+  * [Android TV](https://developer.android.com/design/tv/)
+  * [Android Auto](https://developer.android.com/design/auto/)
+
 #### [Ionic](http://ionicframework.com)
 Angular JS ベースのフレームワーク。Cordova のように Android/iOS 向けアプリ作成が主用途のようだが Web アプリ作成も対象。
 
