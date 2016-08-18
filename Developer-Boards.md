@@ -34,6 +34,7 @@
     * このプロジェクトの i.MX シリーズ対応開発のメインで使用しているボードです
   * 評価ボード: [Wandboard (WBDUAL)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $99
     * WandBoard (WBDUAL) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBDUAL/1406-0004-ND/3900192) - 本プロジェクトではまだ利用していません (貢献者募集中)
+    * WiFi/Bluetooth にも対応しているが技適は通してないので注意 (技適通過ボードとしては [ConnectCore 6](http://www.digi-intl.co.jp/products/wireless-wired-embedded-solutions/solutions-on-module/connectcore/connectcore-imx6.html) などがあるが本プロジェクトでは未対応)
 
 * [i.MX6D: i.MX 6Dual](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-6-processors/i.mx6qp/i.mx-6dual-processors-dual-core-3d-graphics-hd-video-multimedia-arm-cortex-a9-core:i.MX6D)
   * CPU: 2x Cortex-A9 up to 1.2GHz
@@ -48,6 +49,7 @@
   * GPU 2D(Composition): Vivante GC320 - 600Mpxl/s, BLIT
   * 評価ボード: [Wandboard (WBQUAD)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $129
     * WandBoard (WBQUAD) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBQUAD/1406-0005-ND/4156518) - 本プロジェクトではまだ利用していません (貢献者募集中)
+    * WiFi/Bluetooth にも対応しているが技適は通してないので注意 (技適通過ボードとしては [ConnectCore 6](http://www.digi-intl.co.jp/products/wireless-wired-embedded-solutions/solutions-on-module/connectcore/connectcore-imx6.html) などがあるが本プロジェクトでは未対応)
 
 * [i.MX7S: i.MX 7Solo](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors/i.mx-7solo-processors-heterogeneous-processing-with-arm-cortex-a7-and-cortex-m4-cores:i.MX7S)
   * CPU: Cortex-A7 1GHz and Cortex-M4 266MHz
