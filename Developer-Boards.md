@@ -1,6 +1,6 @@
 ## 開発用の評価ボードとその入手先です
 
-現在このプロジェクトのメンバーで実際に使用している各 SoC とその評価ボードと入手先は以下の通りです。
+現在このプロジェクトのメンバーで実際に使用している各 SoC とその評価ボードと入手先は以下の通りです。基本的には各 SoC ベンダーで提供するリファレンスの評価ボードをメインに、広く使われていて入手性が高かったり価格が手ごろなボードも対象とする形です。
 
 ### NXP (Freescale) - i.MX シリーズ
 * [i.MX Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores:IMX_HOME)
