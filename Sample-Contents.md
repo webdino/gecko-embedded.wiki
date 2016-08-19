@@ -1,5 +1,10 @@
 ## HTML のサンプルコンテンツリンク集
-組込機器で動かすことを想定した書き方と内容のサンプルで公開されているものは見つからない (あれば是非追記してください) ので今後用意する必要がありますが、参考までにサンプルコンテンツや要素技術の動作確認ができるコンテンツのリンク集です。
+組込機器で動かすことを想定した書き方と内容のサンプルで公開されているものは見つからないので作ります。
+
+* [デモコンテンツ検討開始時のスライド](http://www.slideshare.net/dynamis/demo-for-gecko-embedded)
+* [デモコンテンツ作成関連 Issues](https://github.com/mozilla-japan/gecko-embedded/milestone/1)
+
+それができるまでは以下のサンプルコンテンツや要素技術の動作確認ができるコンテンツを参考までに。
 
 ### サンプルコンテンツ
 
@@ -34,6 +39,7 @@
 
 * **[Pure CSS Slides](http://ondras.zarovi.cz/demos/nojs/)**
   * 回転や平行移動を見やすい形で使っているので比較用に便利
+  * [:target 疑似クラス](https://developer.mozilla.org/ja/docs/Web/CSS/:target) を使ってクリックすると #anchor が切り替わり適用対象のスタイルが変化し各要素 (ページ) の Transition が発生するようにしている (ついでに :hover とかも)
 * [WWDC 2015 Logo](https://cssanimation.rocks/demo/wwdc15/)
 * [Pure CSS transition effects for off-canvas views](http://mac81.github.io/pure-drawer/)
 * [Animation on Compositor thread demo](http://dbaron.org/log/20150916-compositor-animations-smoothness-demo)
