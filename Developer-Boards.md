@@ -58,14 +58,14 @@
   * 採用ボード: [Armadillo-X1](http://armadillo.atmark-techno.com/armadillo-x1) - 製品向け量産ボード (開発中)
 
 ### Renesas Electronics - RZ/G シリーズ
-* [RZ シリーズ](http://japan.renesas.com/products/mpumcu/rz/rzg/)
+* [RZ シリーズ](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz.html)
   * FullHD サポート
   * 画像表示 + 3D、動画対応
   * Linux BSP: http://elinux.org/RZ-G
   * U-Boot、Kernel、ルートファイルシステムはYocto Projectを利用して提供されます
   * Kernelバージョン：LTSI-3.10
 
-* [**RZ/G1E**](http://japan.renesas.com/products/mpumcu/rz/rzg/rzg1e/)
+* [**RZ/G1E**](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1e.html)
   * CPU: CortexA7 1.0GHz dual
   * GPU: [PowerVR](Power-VR) SGX540 260MHz
   * **公式評価ボード (Starter Kit): [RZ/G1E-SK = ISLAY](http://elinux.org/RZ-G/Boards/SK-RZG1E)**
@@ -74,12 +74,12 @@
   * 外部タッチパネル: [LCD-KIT-B01](http://www.apnet.co.jp/product/xg/items/lcd_kit_b01.html) - 2.5 万円くらい
   * 廉価版ボード: [LCB SILK](http://elinux.org/R-Car/Boards/SILK) - 本プロジェクトではまだ利用していません (貢献者募集中)
 
-* [RZ/G1N](http://japan.renesas.com/products/mpumcu/rz/rzg/rzg1n/)
+* [RZ/G1N](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1n.html)
   * CPU: CortexA15 1.5GHz Dual
   * GPU: [PowerVR](Power-VR) SGX544MP2 312MHz
   * NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
 
-* [RZ/G1M](http://japan.renesas.com/products/mpumcu/rz/rzg/rzg1m/)
+* [RZ/G1M](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1m.html)
   * CPU: CortexA15 1.5GHz dual
   * GPU: [PowerVR](Power-VR) SGX544MP2 520MHz
   * NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
