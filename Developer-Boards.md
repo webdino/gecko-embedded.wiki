@@ -24,6 +24,7 @@
   * GPU 2D (Composition) - Vivante GC320 - 600Mpxl/s, BLIT
   * 評価ボード: [Wandboard (WBSOLO)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $79
     * WandBoard (WBSOLO) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBSOLO/1406-0001-ND/3900189)
+    * RAM 512MB
 
 * [**i.MX6DL: i.MX 6DualLite**](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors/i.mx-6-processors/i.mx6qp/i.mx-6duallite-processors-dual-core-3d-graphics-hd-video-arm-cortex-a9-core:i.MX6DL)
   * CPU: 2x Cortex-A9 up to 1GHz
@@ -34,6 +35,7 @@
     * このプロジェクトの i.MX シリーズ対応開発のメインで使用しているボードです
   * 評価ボード: [Wandboard (WBDUAL)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $99
     * WandBoard (WBDUAL) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBDUAL/1406-0004-ND/3900192) - 本プロジェクトではまだ利用していません (貢献者募集中)
+    * RAM 1GB
     * WiFi/Bluetooth にも対応しているが技適は通してないので注意 (技適通過ボードとしては [ConnectCore 6](http://www.digi-intl.co.jp/products/wireless-wired-embedded-solutions/solutions-on-module/connectcore/connectcore-imx6.html) などがあるが本プロジェクトでは未対応)
 
 * [i.MX6D: i.MX 6Dual](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-6-processors/i.mx6qp/i.mx-6dual-processors-dual-core-3d-graphics-hd-video-multimedia-arm-cortex-a9-core:i.MX6D)
@@ -49,6 +51,7 @@
   * GPU 2D(Composition): Vivante GC320 - 600Mpxl/s, BLIT
   * 評価ボード: [Wandboard (WBQUAD)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $129
     * WandBoard (WBQUAD) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBQUAD/1406-0005-ND/4156518) - 本プロジェクトではまだ利用していません (貢献者募集中)
+    * RAM 2GB
     * WiFi/Bluetooth にも対応しているが技適は通してないので注意 (技適通過ボードとしては [ConnectCore 6](http://www.digi-intl.co.jp/products/wireless-wired-embedded-solutions/solutions-on-module/connectcore/connectcore-imx6.html) などがあるが本プロジェクトでは未対応)
 
 * [i.MX7S: i.MX 7Solo](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors/i.mx-7solo-processors-heterogeneous-processing-with-arm-cortex-a7-and-cortex-m4-cores:i.MX7S)
@@ -56,6 +59,7 @@
 * [i.MX7D: i.MX 7Dual Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors/i.mx-7dual-processors-heterogeneous-processing-with-dual-arm-cortex-a7-cores-and-cortex-m4-core:i.MX7D)
   * CPU: Cortex-A7 1GHz dual and Cortex-M4 266MHz
   * 採用ボード: [Armadillo-X1](http://armadillo.atmark-techno.com/armadillo-x1) - 製品向け量産ボード (開発中)
+    * RAM 512MB
 
 ### Renesas Electronics - RZ/G シリーズ
 * [RZ シリーズ](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz.html)
@@ -72,6 +76,8 @@
     * このプロジェクトの RZ/G シリーズ対応開発のメインで使用しているボードです
     * Starter Kit 入手先: [Digi-Key](http://www.digikey.com/product-search/en?keywords=renesas%20rz%20G1E) - $300 程度
   * 外部タッチパネル: [LCD-KIT-B01](http://www.apnet.co.jp/product/xg/items/lcd_kit_b01.html) - 2.5 万円くらい
+  * 開発キット: [iWave RZ/G1E SODIMM 開発キット (iW-RainboW-G22D-SODIMM)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1e-dev-kit.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)
+    * Memory 512MB
   * 廉価版ボード: [LCB SILK](http://elinux.org/R-Car/Boards/SILK) - 本プロジェクトではまだ利用していません (貢献者募集中)
 
 * [RZ/G1N](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1n.html)
@@ -88,4 +94,5 @@
     * [Armadillo-EVA 1500 入手先リンク集](http://www.atmark-techno.com/purchase/onlineshop) - 10万円くらい
     * Armadillo シリーズは製品用の量産ボード、Armadillo-EVA シリーズは SoC の評価ボード
     * Yoctoレシピは[別途DVDを請求](http://armadillo.atmark-techno.com/news/20141212/yocto)する必要があるようです。
-  * 評価ボード: [iWave RZ/G1M Q7 開発キット](http://www.iwavejapan.co.jp/product/renesas%20rz-g1m-dev2.html) - 本プロジェクトではまだ利用していません (貢献者募集中)
+  * 開発キット: [iWave RZ/G1M Q7 開発キット (RainboW-G20D Q7)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1m-dev2.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)
+    * Memory 1GB
