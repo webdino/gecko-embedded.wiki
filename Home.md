@@ -28,7 +28,7 @@ Mozilla はもちろん、企業、大学、研究者、個人の貢献者が集
   * Upstream 先は [mozilla-central](http://hg.mozilla.org/mozilla-central) です
 * [meta-mozwayland](https://github.com/ashie/meta-mozwayland)
   * ルネサスRZシリーズ上のWaylandやGTK+等のライブラリを更新するためのYoctoレシピです。
-  * 標準で提供されているWaylandやGTK+はバージョンが古く、FirefoxのUIが正常に機能しません。
+  * 標準で提供されているWaylandやGTK+はバージョンが古く、FirefoxのUIが正常に機能しないため、できる限り最新のライブラリをこのレシピで提供しています。
 
 ## ビルド手順、設定手順、開発 Tips など
 こちらの Wiki ではプロジェクト全体のメモを中心にしています。各ボード向けのビルド手順などは [meta-browser リポジトリの Wiki](https://github.com/mozilla-japan/meta-browser/wiki) を参照してください。
