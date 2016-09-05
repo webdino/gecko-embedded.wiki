@@ -35,3 +35,5 @@ Mozilla はもちろん、企業、大学、研究者、個人の貢献者が集
   * https://dev.mozilla.jp/project/gecko-embedded/
 * Gecko Embedded ML (Google Group)
   * https://groups.google.com/d/forum/gecko-embedded
+* コミットメール: mozilla-japan@ml.commit-email.info
+  * 参加方法: http://www.commit-email.info/ を参考に、mozilla-japan@ml.commit-email.info にsubscribeメールを投げてください。
