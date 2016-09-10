@@ -1,8 +1,10 @@
 ## 開発用の評価ボードとその入手先です
 
-現在このプロジェクトのメンバーで実際に使用している各 SoC とその評価ボードと入手先は以下の通りです。基本的には各 SoC ベンダーで提供するリファレンスの評価ボードをメインに、広く使われていて入手性が高かったり価格が手ごろなボードも対象とする形です。
+現在このプロジェクトのメンバーで実際に使用している各 SoC (MPU, Application Processor) とその評価ボードと入手先は以下の通りです。基本的には各チップベンダーで提供するリファレンスの評価ボードをメインに、広く使われていて入手性が高かったり価格が手ごろなボードも対象とする形です。
 
 ### NXP (Freescale) - i.MX シリーズ
+組み込み製品で幅広く採用されている NXP (Freescale) の i.MX アプリケーションプロセッサの情報をまとめます。
+
 * [i.MX Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores:IMX_HOME)
   * [i.MX 6 Series Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-6-processors:IMX6X_SERIES?cof=0&am=0)
   * [i.MX 7 Series Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors:IMX7-SERIES)
@@ -63,6 +65,8 @@
   * 採用ボード: [i.MX7 96Boards](https://www.youtube.com/watch?v=F2EsjiLxGds) - 発表済みだが 2016/09 現在で未発売
 
 ### Renesas Electronics - RZ/G シリーズ
+Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビデオコーデックが必要な機器向けに設計した高機能プロセッサ RZ/G プロセッサの情報をまとめます。
+
 * [RZ シリーズ](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz.html)
   * FullHD サポート
   * 画像表示 + 3D、動画対応
@@ -99,3 +103,18 @@
     * Yoctoレシピは[別途DVDを請求](http://armadillo.atmark-techno.com/news/20141212/yocto)する必要があるようです。
   * 開発キット: [iWave RZ/G1M Q7 開発キット (RainboW-G20D Q7)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1m-dev2.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)
     * Memory 1GB
+
+### Linaro - 96Boards シリーズ
+* [Linaro](http://www.linaro.org/) がオープンな仕様に基づき各 ARM Cortex−A SoC を搭載した低コストでフットプリントの小さいボードとプラットフォームを提供している [96Boards](http://www.96boards.org/about/) についてまとめます。いわゆる組み込み製品向けの SoC の評価・開発ボードではありませんが、Linaro が用意していて技適を通しているボードがあったりスマホ系の SoC を利用する場合の開発ボードとして便利なボードになります。
+
+* [98Boards についてのスイッチサイエンスの説明](https://trac.switch-science.com/wiki/96Boards)
+* [HiKey Board (LeMaker)](http://www.96boards.org/product/hikey/) - with HiSilicon Kirin 620
+  * CPU: Cortex-A53 1.2GHz 8 core
+  * GPU: Mali 450MP4 GPU
+  * RAM: 1GB or 2GB
+  * [その他の端子類は QuickStart などを参照](http://www.96boards.org/documentation/ConsumerEdition/HiKey/Quickstart/README.md/)
+  * Huawei P8lite などスマホやタブレットなどで使われている SoC
+  * HiKey 96Board 入手先: [Switch Science](https://www.switch-science.com/catalog/2569/)
+  * WiFi は技適も通している！
+* [Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with Qualcomm Snapdragon 410
+  * CPU: Cortex A53 1.2GHz 4 core
