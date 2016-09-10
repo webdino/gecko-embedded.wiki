@@ -60,6 +60,7 @@
   * CPU: Cortex-A7 1GHz dual and Cortex-M4 266MHz
   * 採用ボード: [Armadillo-X1](http://armadillo.atmark-techno.com/armadillo-x1) - 製品向け量産ボード (開発中)
     * RAM 512MB
+  * 採用ボード: [i.MX7 96Boards](https://www.youtube.com/watch?v=F2EsjiLxGds) - 発表済みだが 2016/09 現在で未発売
 
 ### Renesas Electronics - RZ/G シリーズ
 * [RZ シリーズ](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz.html)
