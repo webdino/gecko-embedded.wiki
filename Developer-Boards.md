@@ -1,4 +1,4 @@
-## 開発用の評価ボードとその入手先です
+vvvvvvvvvvvvvvvvvv## 開発用の評価ボードとその入手先です
 
 現在このプロジェクトのメンバーで実際に使用している各 SoC (MPU, Application Processor) とその評価ボードと入手先は以下の通りです。基本的には各チップベンダーで提供するリファレンスの評価ボードをメインに、広く使われていて入手性が高かったり価格が手ごろなボードも対象とする形です。
 
@@ -106,7 +106,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
     * Memory 1GB
 
 
-### Qualcomm - Snapdragon シリーズ
+### Qualcomm - Snapdragon シリーズ (本プロジェクト未対応)
 一般には Qualcomm の SoC はスマホやタブレット市場向けですが、[一部 IoT や Embedded 向けと謳われているものがあり](https://developer.qualcomm.com/get-started/embedded-computing)、ここではそれらの情報をまとめます。
 
 * [Snapdragon 410](https://developer.qualcomm.com/hardware/snapdragon-410)
@@ -120,7 +120,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * 
 
 
-### Linaro - 96Boards シリーズ
+### Linaro - 96Boards シリーズ (本プロジェクト未対応)
 [Linaro](http://www.linaro.org/) がオープンな仕様に基づき各 ARM Cortex−A SoC を搭載した低コストでフットプリントの小さい[ボードとプラットフォームを提供](https://www.linaro.org/news/linaro-announces-96boards-initiative-accelerate-arm-software-development/)している [96Boards](http://www.96boards.org/about/) についてまとめます。いわゆる組み込み製品向けの SoC ではないこともありますが、Linaro が用意していて OpenEmbedded をサポートし、技適の工事設計認証も通しているボードがあったりする、スマホでも使われる比較的高性能の SoC を組み込み向けに使うための評価・開発ボードとして便利な Single Board Computer のシリーズです。
 
 製品ラインとしてはエディションが 2 つに分かれており、Consumer Edition は IoT、モバイル、組み込み系、デジタルホームをターゲットに含むクレジットカードサイズのボード、Enterprise Edition はネットワークやサーバ向けをターゲットにした mini ITX サイズのボードです。
