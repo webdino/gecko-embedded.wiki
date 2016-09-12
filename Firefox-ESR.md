@@ -7,5 +7,6 @@ Firefox の通常版は 6-8 週間毎にリリースされますが、約 1 年�
 * Firefox 52 ESR
   * 2017-03-07 リリース、2018 年夏頃までサポート継続見込み
 
+関連リンク:
 * [Firefox ESR について](https://www.mozilla.jp/business/#esr)
 * [Firefox リリースカレンダー](https://wiki.mozilla.org/RapidRelease/Calendar)
