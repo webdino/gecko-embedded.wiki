@@ -64,6 +64,7 @@
     * RAM 512MB
   * 採用ボード: [i.MX7 96Boards](https://www.youtube.com/watch?v=F2EsjiLxGds) - 発表済みだが 2016/09 現在で未発売
 
+
 ### Renesas Electronics - RZ/G シリーズ
 Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビデオコーデックが必要な機器向けに設計した高機能プロセッサ RZ/G プロセッサの情報をまとめます。
 
@@ -104,17 +105,44 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * 開発キット: [iWave RZ/G1M Q7 開発キット (RainboW-G20D Q7)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1m-dev2.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)
     * Memory 1GB
 
+
+### Qualcomm - Snapdragon シリーズ
+一般には Qualcomm の SoC はスマホやタブレット市場向けですが、[一部 IoT や Embedded 向けと謳われているものがあり](https://developer.qualcomm.com/get-started/embedded-computing)、ここではそれらの情報をまとめます。
+
+* [Snapdragon 410](https://developer.qualcomm.com/hardware/snapdragon-410)
+  * CPU: 
+  * GPU: 
+  * 
+  * Qualcomm のサイトでは紹介されていないが 96Boards にも Dragon Board 410c がある
+* [Snapdragon 600](https://developer.qualcomm.com/hardware/snapdragon-600)
+  * CPU: 
+  * GPU: 
+  * 
+
+
 ### Linaro - 96Boards シリーズ
-* [Linaro](http://www.linaro.org/) がオープンな仕様に基づき各 ARM Cortex−A SoC を搭載した低コストでフットプリントの小さいボードとプラットフォームを提供している [96Boards](http://www.96boards.org/about/) についてまとめます。いわゆる組み込み製品向けの SoC の評価・開発ボードではありませんが、Linaro が用意していて技適を通しているボードがあったりスマホ系の SoC を利用する場合の開発ボードとして便利なボードになります。
+[Linaro](http://www.linaro.org/) がオープンな仕様に基づき各 ARM Cortex−A SoC を搭載した低コストでフットプリントの小さい[ボードとプラットフォームを提供](https://www.linaro.org/news/linaro-announces-96boards-initiative-accelerate-arm-software-development/)している [96Boards](http://www.96boards.org/about/) についてまとめます。いわゆる組み込み製品向けの SoC ではないこともありますが、Linaro が用意していて OpenEmbedded をサポートし、技適の工事設計認証も通しているボードがあったりする、スマホでも使われる比較的高性能の SoC を組み込み向けに使うための評価・開発ボードとして便利な Single Board Computer のシリーズです。
+
+製品ラインとしてはエディションが 2 つに分かれており、Consumer Edition は IoT、モバイル、組み込み系、デジタルホームをターゲットに含むクレジットカードサイズのボード、Enterprise Edition はネットワークやサーバ向けをターゲットにした mini ITX サイズのボードです。
 
 * [98Boards についてのスイッチサイエンスの説明](https://trac.switch-science.com/wiki/96Boards)
+
 * [HiKey Board (LeMaker)](http://www.96boards.org/product/hikey/) - with HiSilicon Kirin 620
+  * Consumer Edition (クレジットカードサイズ)
   * CPU: Cortex-A53 1.2GHz 8 core
-  * GPU: Mali 450MP4 GPU
+  * GPU: Mali 450MP4 500MHz
   * RAM: 1GB or 2GB
-  * [その他の端子類は QuickStart などを参照](http://www.96boards.org/documentation/ConsumerEdition/HiKey/Quickstart/README.md/)
-  * Huawei P8lite などスマホやタブレットなどで使われている SoC
-  * HiKey 96Board 入手先: [Switch Science](https://www.switch-science.com/catalog/2569/)
-  * WiFi は技適も通している！
-* [Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with Qualcomm Snapdragon 410
+  * WiFi: 802.11b/g/n 2.4GHz (TI WL1835MOD, 技適通過)
+  * Other: Bluetooth 4.1LE、[その他の端子類は QuickStart などを参照](http://www.96boards.org/documentation/ConsumerEdition/HiKey/Quickstart/README.md/)
+  * HiSilicon Kirin 620 は Huawei P8lite などスマホやタブレットなどで使われている SoC で [Qualcomm Snapdragon 615 くらいの性能](http://laptopmedia.com/highlights/qualcomm-snapdragon-615-vs-huaweis-hisilicon-kirin-620-benchmark-performance-comparison/)
+  * HiKey 96Board 入手先: [Switch Science](https://www.switch-science.com/catalog/2569/) - 15000 円程度
+
+* [Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)
+  * Consumer Edition (クレジットカードサイズ)
   * CPU: Cortex A53 1.2GHz 4 core
+  * GPU: Adreno 306 400MHz
+  * RAM: 1GB
+  * WiFi: 802.11a/b/g/n 2.4GHz (技適通過)
+  * Other: Bluetooth 4.1, GPS
+  * Qualcomm Snapdragon 410 はミドルレンジスマホなどで採用されている SoC で Embedded 向けにも使えると謳われている。Qualcomm 初の 64bit SoC でもある。
+  * Dragon Board 410c の入手先: [Switch Science](https://www.switch-science.com/catalog/2577/) - 12000 円程度
