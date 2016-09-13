@@ -3,12 +3,22 @@ Gecko Embedded プロジェクトは、実際の商用組込製品で使い易�
 
 * [プロジェクト発表時に使用したスライド](http://www.slideshare.net/dynamis/project-gecko-embedded)
 
-## プロジェクトの目的と背景
+Project Gecko Embedded is an effort to port Gecko (Firefox’s browser engine) to an embedded platform so it can be used in commercial embedded products. This project will port the Gecko engine to standard SoCs and development boards commonly used in embedded, as well as stabilization and optimization. To make this easily accessible and usable for all, the project will also write recipes (layers) for Yocto (OpenEmbedded), the De Facto of embedded Linux.
+
+* [Project pitch slide (in Japanese)](http://www.slideshare.net/dynamis/project-gecko-embedded)
+
+
+## プロジェクトの目的と背景 / Goals and Background
 Gecko Embedded プロジェクトでは、誰もが簡単に組み込み製品の中で Web ブラウザエンジンを利用可能にすることを目指しています。特定の製品カテゴリ、特定のハードウェアに特化してしまったり、商用製品では使われない SoC などを用いたプロトタイピング向けのボードではなく、幅広い業界の実製品で利用しやすい形でブラウザエンジンを提供します。そうすることでオープンソース本来の、作者の許諾を得たり、ビジネス的な制限を受けることなく、自由に製品化に利用できることが活かされ、このプロジェクトに直接参加する企業による製品化はもちろん、参加していない企業による製品化も促進され、Web プラットフォームの適用範囲が広がることを期待しています。
 
 Mozilla はもちろん、企業、大学、研究者、個人の貢献者が集まるコミュニティ全体で協力していくことで、品質や開発速度を向上し、デザインやサービスも含めた幅広いアイデアや知見を集め、共通のベースラインとしてのブラウザエンジンを使い、製品開発はそれぞれの差別化要素に注力していくことでより魅力的な製品を世界に送り届けましょう。
 
-## ターゲットプラットフォーム
+The Gecko Embedded project strives to make Web browser engines accessible and easy to use for all embedded developers. We provide a browser engine that can be easily used in commercial products across a wide range of industries, unlike SoC prototyping boards that is bound to a certain product category or hardware, and/or can not be used for commercial purposes. This would bring the mere benefits of a open source development where anyone can use it to make products without the need to gain permission nor being bound by any business restrictions. Not only would this accelerate products by companies directly involved with this project, any other companies are also welcome to develop products with it, contributing as a whole to the expansion of Web platforms. 
+
+... (translation in progress) ...
+
+
+## ターゲットプラットフォーム / Target Platforms
 現在このプロジェクトでは次の SoC への移植を行っています (Alphabetical Order)
 
 * NXP (Freescale) - [i.MX シリーズ](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors:IMX_HOME)
@@ -17,9 +27,16 @@ Mozilla はもちろん、企業、大学、研究者、個人の貢献者が集
   * 開発ボード: [RZ/G1E Starter Kit (ISLAY)](http://elinux.org/RZ-G/Boards/SK-RZG1E), [Armadillo 1500 (RZ/G1M)]
 (http://armadillo.atmark-techno.com/armadillo-eva-1500) など
 
-それぞれのボードの入手方法については[評価ボードのページ](Developer-Boards)を参照して下さい。
+We are currently in the process of porting Gecko to the following SoCs (in alphabetical order)
+* NXP (Freescale) - [i.MX Series](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors:IMX_HOME)
+  * Development board: [SABRE Platform](http://www.nxp.com/ja/products/software-and-tools/hardware-development-tools/sabre-development-system/sabre-platform-for-smart-devices-based-on-the-i.mx-6-series:RDIMX6SABREPLAT?#MCIMX6Q-SDP), [Wandboard](http://www.wandboard.org/) etc.
+* Renesas Electronics - [RZ/G Series](http://elinux.org/RZ-G)
+  * Development board: [RZ/G1E Starter Kit (ISLAY)](http://elinux.org/RZ-G/Boards/SK-RZG1E), [Armadillo 1500 (RZ/G1M)]
+(http://armadillo.atmark-techno.com/armadillo-eva-1500) etc.
 
-## プロジェクトのリポジトリ
+You can look through the [Evaluation Board](Developer-Boards) page for further reference.
+
+## プロジェクトのリポジトリ / Project Repositories
 * [meta-browser](https://github.com/mozilla-japan/meta-browser)
   * Firefox の Yocto/OpenEmbedded 用レシピを開発するリポジトリです
   * Upstream 先は [OSSystems/meta-browser](https://github.com/OSSystems/meta-browser) です
@@ -30,13 +47,39 @@ Mozilla はもちろん、企業、大学、研究者、個人の貢献者が集
   * ルネサスRZ/Gシリーズ上のWaylandやGTK+等のライブラリを更新するためのYoctoレシピです。
   * 標準で提供されているWaylandやGTK+はバージョンが古く、FirefoxのUIが正常に機能しないため、できる限り最新のライブラリをこのレシピで提供しています。
 
-## ビルド手順、設定手順、開発 Tips など
+* [meta-browser](https://github.com/mozilla-japan/meta-browser)
+  * A repository for developing Yocto/OpenEmbedded recipes for Firefox
+  * Upstream to [OSSystems/meta-browser](https://github.com/OSSystems/meta-browser)
+* [gecko-dev](https://github.com/mozilla-japan/gecko-dev)
+  * Fork of Gecko (mozilla-central) repo for this project
+  * Upstream to [mozilla-central](http://hg.mozilla.org/mozilla-central)
+* [meta-mozwayland](https://github.com/ashie/meta-mozwayland)
+  * Yocto recipe for updating libraries including Wayland and GTK+ on the Renesas RZ/G series
+  * The standard library for provided for Wayland and GTK+ is out of date, and Firefox’s  UI does not function properly with it. We are working to provide the most recent libraries here.
+
+## ビルド手順、設定手順、開発 Tips など / How to build; How to configure; Developing Tips
 こちらの Wiki ではプロジェクト全体のメモを中心にしています。各ボード向けのビルド手順などは [meta-browser リポジトリの Wiki](https://github.com/mozilla-japan/meta-browser/wiki) を参照してください。
 
-## 最新情報＆参加するには
+This wiki is for documenting notes considering the whole projects. Reference [the meta-browser repository Wiki](https://github.com/mozilla-japan/meta-browser/wiki) for building steps specific to each board.
+
+## 最新情報＆参加するには / Update Info & How to Join
+* GitHub Issues 
+  * https://github.com/mozilla-japan/gecko-embedded/issues
+  * 現在、いわゆる Issue 以外にも開発の進捗記録、質問への回答、イベントの計画などにも Issues を利用しています。
 * Blog @ dev.mozilla.jp
   * https://dev.mozilla.jp/project/gecko-embedded/
+  * ブログ記事的なモノを書くときにはこちらが利用できます。
 * Gecko Embedded ML (Google Group)
   * https://groups.google.com/d/forum/gecko-embedded
 * コミットメール: mozilla-japan@ml.commit-email.info
   * 参加方法: http://www.commit-email.info/ を参考に、mozilla-japan@ml.commit-email.info にsubscribeメールを投げてください。
+
+* GitHub Issues 
+  * https://github.com/mozilla-japan/gecko-embedded/issues
+  * We currently use issues for development memo, Q&A, event planning etc too, not only issue tracking.
+* Blog @ dev.mozilla.jp
+  * https://dev.mozilla.jp/project/gecko-embedded/
+* Gecko Embedded ML (Google Group)
+  * https://groups.google.com/d/forum/gecko-embedded
+* Commit mail: mozilla-japan@ml.commit-email.info
+  * If you want to receive commit mail, please send subscribe mail to mozilla-japan@ml.commit-email.info. See http://www.commit-email.info/ for more information.
