@@ -137,6 +137,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * Other: Bluetooth 4.1LE、[その他の端子類は QuickStart などを参照](http://www.96boards.org/documentation/ConsumerEdition/HiKey/Quickstart/README.md/)
   * HiSilicon Kirin 620 は Huawei P8lite などスマホやタブレットなどで使われている SoC で [Qualcomm Snapdragon 615 くらいの性能](http://laptopmedia.com/highlights/qualcomm-snapdragon-615-vs-huaweis-hisilicon-kirin-620-benchmark-performance-comparison/)
   * HiKey 96Board 入手先: [Switch Science](https://www.switch-science.com/catalog/2569/) - 15000 円程度
+    * AC アダプタは別売りなので注意
 
 * [Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)
   * Consumer Edition (クレジットカードサイズ)
@@ -146,4 +147,5 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * WiFi: 802.11a/b/g/n 2.4GHz (技適通過)
   * Other: Bluetooth 4.1, GPS
   * Qualcomm Snapdragon 410 はミドルレンジスマホなどで採用されている SoC で Embedded 向けにも使えると謳われている。Qualcomm 初の 64bit SoC でもある。
-  * Dragon Board 410c の入手先: [Switch Science](https://www.switch-science.com/catalog/2577/) - 12000 円程度
+  * Dragon Board 410c の入手先: [チップワンストップ](http://www.chip1stop.com/dispDetail.do?partId=ARRD-0000033) が[日本独占販売中](http://sp.chip1stop.com/dragonboard410c/), [Switch Science のページはあるが入荷見込みなし](https://www.switch-science.com/catalog/2577/) - 10000 円くらい
+    * AC アダプタが別売りかつプラグが日本ではあまりない仕様なので [AC アダプタ](http://www.chip1stop.com/dispDetail.do?partId=AIKO-0000007) と[変換プラグ](http://www.chip1stop.com/dispDetail.do?partId=SUEL-0000001) もセットで購入が必要な点に注意
