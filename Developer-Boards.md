@@ -1,6 +1,6 @@
 ## 開発用の評価ボードとその入手先です
 
-現在このプロジェクトのメンバーで実際に使用している各 SoC (MPU, Application Processor) とその評価ボードと入手先は以下の通りです。基本的には各チップベンダーで提供するリファレンスの評価ボードをメインに、広く使われていて入手性が高かったり価格が手ごろなボードも対象とする形です。但し、Gecko エンジンを組み込み製品で採用しやすくすることが目的であるため、ボード自体は入手性が高く価格が安くても製品開発向けでは無く同じ SoC を利用した製品を作ることが難しいものについてはプロジェクトの対象外です。
+現在このプロジェクトのメンバーで実際に使用している各 SoC (MPU, Application Processor) とその評価ボードと入手先は以下の通りです。基本的には各チップベンダーで提供するリファレンスの評価ボードをメインに、広く使われていて入手性が高かったり価格が手ごろなボードも対象とする形です。但し、Gecko エンジンを組み込み製品で採用しやすくすることが目的であるため、ボード自体は入手性が高く価格が安くても製品開発向けでは無く同じ SoC を利用した製品を作ることが難しいものや、このプロジェクトでターゲットとしている Yocto Project (Open Embedded) の BSP が提供されていないボードについては対象外です。
 
 ### NXP (Freescale) - i.MX シリーズ
 組み込み製品で幅広く採用されている NXP (Freescale) の i.MX アプリケーションプロセッサの情報をまとめます。
@@ -76,7 +76,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * Kernelバージョン：LTSI-3.10
 
 * [**RZ/G1E**](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1e.html)
-  * CPU: CortexA7 1.0GHz dual
+  * CPU: Cortex-A7 1.0GHz dual
   * GPU: [PowerVR](Power-VR) SGX540 260MHz
   * **公式評価ボード (Starter Kit): [RZ/G1E-SK = ISLAY](http://elinux.org/RZ-G/Boards/SK-RZG1E)**
     * このプロジェクトの RZ/G シリーズ対応開発のメインで使用しているボードです
@@ -88,12 +88,12 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * 廉価版ボード: [LCB SILK](http://elinux.org/R-Car/Boards/SILK) - 本プロジェクトではまだ利用していません (貢献者募集中)
 
 * [RZ/G1N](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1n.html)
-  * CPU: CortexA15 1.5GHz Dual
+  * CPU: Cortex-A15 1.5GHz Dual
   * GPU: [PowerVR](Power-VR) SGX544MP2 312MHz
   * NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
 
 * [RZ/G1M](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1m.html)
-  * CPU: CortexA15 1.5GHz dual
+  * CPU: Cortex-A15 1.5GHz dual
   * GPU: [PowerVR](Power-VR) SGX544MP2 520MHz
   * NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
   * **公式評価ボード (スターターキット): [RZ/G1M-SK = HIGHLAND](http://elinux.org/RZ-G/Boards/SK-RZG1M)**
@@ -110,14 +110,15 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
 一般には Qualcomm の SoC はスマホやタブレット市場向けですが、[一部 IoT や Embedded 向けと謳われているものがあり](https://developer.qualcomm.com/get-started/embedded-computing)、ここではそれらの情報をまとめます。
 
 * [Snapdragon 410](https://developer.qualcomm.com/hardware/snapdragon-410)
-  * CPU: 
-  * GPU: 
-  * 
-  * Qualcomm のサイトでは紹介されていないが 96Boards にも Dragon Board 410c がある
-* [Snapdragon 600](https://developer.qualcomm.com/hardware/snapdragon-600)
-  * CPU: 
-  * GPU: 
-  * 
+  * CPU: Cortex-A53 1.2GHz quad core
+  * GPU: Adreno 306 400MHz
+  * 開発ボード: [Dragon Board 410c](https://developer.qualcomm.com/hardware/dragonboard-410c)
+    * Qualcomm Snapdragon 400 シリーズで最初にリリースされた開発ボード。Linaro 96Boards の一つであり、詳細はそちらの項目を参照。
+  * その他のボードは [Snapdragon 410 のページ](https://developer.qualcomm.com/hardware/snapdragon-410) を参照
+* [Snapdragon 600 (APQ8064)](https://developer.qualcomm.com/hardware/snapdragon-600)
+  * CPU: ~1.9GHz Krait 300 quad core (Cortex-A15 対抗のコア)
+  * GPU: Adreno 320 
+  * 開発ボードは [Snapdragon 600 のページ](https://developer.qualcomm.com/hardware/snapdragon-600) を参照
 
 
 ### Linaro - 96Boards シリーズ (本プロジェクト未対応)
@@ -139,7 +140,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
 
 * [Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)
   * Consumer Edition (クレジットカードサイズ)
-  * CPU: Cortex A53 1.2GHz 4 core
+  * CPU: Cortex-A53 1.2GHz 4 core
   * GPU: Adreno 306 400MHz
   * RAM: 1GB
   * WiFi: 802.11a/b/g/n 2.4GHz (技適通過)
