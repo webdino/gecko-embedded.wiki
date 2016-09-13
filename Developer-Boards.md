@@ -1,6 +1,6 @@
 ## 開発用の評価ボードとその入手先です
 
-現在このプロジェクトのメンバーで実際に使用している各 SoC (MPU, Application Processor) とその評価ボードと入手先は以下の通りです。基本的には各チップベンダーで提供するリファレンスの評価ボードをメインに、広く使われていて入手性が高かったり価格が手ごろなボードも対象とする形です。但し、Gecko エンジンを組み込み製品で採用しやすくすることが目的であるため、ボード自体は入手性が高く価格が安くても製品開発向けでは無く同じ SoC を利用した製品を作ることが難しいものや、このプロジェクトでターゲットとしている Yocto Project (Open Embedded) の BSP が提供されていないボードについては対象外です。
+現在このプロジェクトのメンバーで実際に使用している各 SoC (MPU, Application Processor) とその評価ボードと入手先は以下の通りです。基本的には各チップベンダーで提供するリファレンスの評価ボードをメインに、広く使われていて入手性が高かったり価格が手ごろなボードも対象とする形です。但し、Gecko エンジンを組み込み製品で採用しやすくすることが目的であるため、ボード自体は入手性が高く価格が安くてもプロトタイプやホビー用途向けで製品開発向けでは無く同じ SoC を利用した製品を作ることも難しいボードや、このプロジェクトでターゲットとしている Yocto Project (Open Embedded) の BSP が提供されていないボードについては対象外です。
 
 ### NXP (Freescale) - i.MX シリーズ
 組み込み製品で幅広く採用されている NXP (Freescale) の i.MX アプリケーションプロセッサの情報をまとめます。
@@ -128,6 +128,17 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
 
 * [98Boards についてのスイッチサイエンスの説明](https://trac.switch-science.com/wiki/96Boards)
 
+* [Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)
+  * Consumer Edition (クレジットカードサイズ)
+  * CPU: Cortex-A53 1.2GHz 4 core
+  * GPU: Adreno 306 400MHz
+  * RAM: 1GB
+  * WiFi: 802.11a/b/g/n 2.4GHz (技適通過)
+  * Other: Bluetooth 4.1, GPS
+  * Qualcomm Snapdragon 410 はミドルレンジスマホなどで採用されている SoC で Embedded 向けにも使えると謳われている ([代理店インタビュー記事](http://www.aps-web.jp/magazine/qualcomm/v12/)なども参照)。Qualcomm 初の 64bit SoC でもある。[Yocto のビルド手順は Linaro の該当リポジトリ](https://github.com/Linaro/documentation/blob/master/Reference-Platform/CECommon/OE.md)参照。
+  * Dragon Board 410c の入手先: [チップワンストップ](http://www.chip1stop.com/dispDetail.do?partId=ARRD-0000033) が[日本独占販売中](http://sp.chip1stop.com/dragonboard410c/), [Switch Science のページはあるが入荷見込みなし](https://www.switch-science.com/catalog/2577/) - 11000 円で販売開始、9800 円に値下げされた
+    * AC アダプタが別売りかつプラグが日本ではあまりない仕様なので [AC アダプタ](http://www.chip1stop.com/dispDetail.do?partId=AIKO-0000007) と[変換プラグ](http://www.chip1stop.com/dispDetail.do?partId=SUEL-0000001) もセットで購入が必要な点に注意
+
 * [HiKey Board (LeMaker)](http://www.96boards.org/product/hikey/) - with HiSilicon Kirin 620
   * Consumer Edition (クレジットカードサイズ)
   * CPU: Cortex-A53 1.2GHz 8 core
@@ -138,14 +149,3 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * HiSilicon Kirin 620 は Huawei P8lite などスマホやタブレットなどで使われている SoC で [Qualcomm Snapdragon 615 くらいの性能](http://laptopmedia.com/highlights/qualcomm-snapdragon-615-vs-huaweis-hisilicon-kirin-620-benchmark-performance-comparison/)
   * HiKey 96Board 入手先: [Switch Science](https://www.switch-science.com/catalog/2569/) - 15000 円程度
     * AC アダプタは別売りなので注意
-
-* [Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)
-  * Consumer Edition (クレジットカードサイズ)
-  * CPU: Cortex-A53 1.2GHz 4 core
-  * GPU: Adreno 306 400MHz
-  * RAM: 1GB
-  * WiFi: 802.11a/b/g/n 2.4GHz (技適通過)
-  * Other: Bluetooth 4.1, GPS
-  * Qualcomm Snapdragon 410 はミドルレンジスマホなどで採用されている SoC で Embedded 向けにも使えると謳われている。Qualcomm 初の 64bit SoC でもある。
-  * Dragon Board 410c の入手先: [チップワンストップ](http://www.chip1stop.com/dispDetail.do?partId=ARRD-0000033) が[日本独占販売中](http://sp.chip1stop.com/dragonboard410c/), [Switch Science のページはあるが入荷見込みなし](https://www.switch-science.com/catalog/2577/) - 10000 円くらい
-    * AC アダプタが別売りかつプラグが日本ではあまりない仕様なので [AC アダプタ](http://www.chip1stop.com/dispDetail.do?partId=AIKO-0000007) と[変換プラグ](http://www.chip1stop.com/dispDetail.do?partId=SUEL-0000001) もセットで購入が必要な点に注意
