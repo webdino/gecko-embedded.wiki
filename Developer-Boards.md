@@ -121,12 +121,37 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * 開発ボードは [Snapdragon 600 のページ](https://developer.qualcomm.com/hardware/snapdragon-600) を参照
 
 
+### Texas Instruments - Sitara シリーズ (本プロジェクト未対応)
+TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/products.page) が堅牢な ARM アプリケーション・プロセッサ製品ラインアップを提供。BeagleBoard.org と協働で BeagleBoard シリーズも展開しており開発ボードの人気と入手性も高い。
+
+* [AM335x](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a8/am335x/overview.page)
+  * CPU: Cortex-A8 300MHz ~ 1GHz single core
+  * GPU: [PowerVR](Power-VR) SGX530 200MHz (GPU 搭載しているのは AM3359, AM3358, AM3354)
+  * 開発ボード: [BeagleBone Black](https://beagleboard.org/black) - [eLinux ページも参照](http://elinux.org/Beagleboard:BeagleBoneBlack)
+    * CPU: AM3359 (Cortex-A8 1GHz) を搭載
+
+* [AM437x](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a9/am437x/overview.page)
+  * CPU: Cortex-A9 300MHz ~ 1GHz single core
+  * GPU: [PowerVR](Power-VR) SGX530 200MHz (GPU 搭載しているのは AM4379, AM4378)
+
+* [AM57x](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a15/am57x/overview.page)
+  * CPU: Cortex-A15 500MHz ~ 1.5GHz single/dual core
+  * GPU: [PowerVR](Power-VR) SGX544 532MHz dual core
+  * 開発ボード: [BeagleBoard X15](https://beagleboard.org/x15) [eLinux ページも参照](http://www.elinux.org/Beagleboard:BeagleBoard-X15)
+    * CPU: AM5728 (Coretex-A15 1.5GHz dual) を搭載
+
+* [AM5K2Ex](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a15/am5k2ex/overview.page) (対象外)
+  * CPU: Cortex-A15 1.25GHz ~ 1.4GHz dual/quad core
+  * GPU: なし
+  * 航空、通信、テレコム、産業用制御、プロセス制御、ミリタリーなどの用途想定でかなり高価 ($85.0~) だが GPU を搭載しておらずブラウザエンジンを用いたプラットフォーム向けではない
+
 ### Linaro - 96Boards シリーズ (本プロジェクト未対応)
-[Linaro](http://www.linaro.org/) がオープンな仕様に基づき各 ARM Cortex−A SoC を搭載した低コストでフットプリントの小さい[ボードとプラットフォームを提供](https://www.linaro.org/news/linaro-announces-96boards-initiative-accelerate-arm-software-development/)している [96Boards](http://www.96boards.org/about/) についてまとめます。いわゆる組み込み製品向けの SoC ではないこともありますが、Linaro が用意していて OpenEmbedded をサポートし、技適の工事設計認証も通しているボードがあったりする、スマホでも使われる比較的高性能の SoC を組み込み向けに使うための評価・開発ボードとして便利な Single Board Computer のシリーズです。
+[Linaro](http://www.linaro.org/) がオープンな仕様に基づき各 ARM Cortex−A SoC を搭載した低コストでフットプリントの小さい[ボードとプラットフォームを提供](https://www.linaro.org/news/linaro-announces-96boards-initiative-accelerate-arm-software-development/)している [96Boards](http://www.96boards.org/about/) についてまとめます。Linaro が用意していて OpenEmbedded をサポートし、技適の工事設計認証も通しているボードがあったりする、スマホなどでも使われる比較的高性能の SoC を組み込み向けに使うための評価・開発ボードとして便利な Single Board Computer のシリーズです。
 
 製品ラインとしてはエディションが 2 つに分かれており、Consumer Edition は IoT、モバイル、組み込み系、デジタルホームをターゲットに含むクレジットカードサイズのボード、Enterprise Edition はネットワークやサーバ向けをターゲットにした mini ITX サイズのボードです。
 
-* [98Boards についてのスイッチサイエンスの説明](https://trac.switch-science.com/wiki/96Boards)
+* [96Board プロジェクトのアナウンス](http://www.linaro.org/blog/96boards-open-source-hardware/)
+* [96Boards についてのスイッチサイエンスの説明](https://trac.switch-science.com/wiki/96Boards)
 
 * [Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)
   * Consumer Edition (クレジットカードサイズ)
@@ -147,5 +172,6 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * WiFi: 802.11b/g/n 2.4GHz (TI WL1835MOD, 技適通過)
   * Other: Bluetooth 4.1LE、[その他の端子類は QuickStart などを参照](http://www.96boards.org/documentation/ConsumerEdition/HiKey/Quickstart/README.md/)
   * HiSilicon Kirin 620 は Huawei P8lite などスマホやタブレットなどで使われている SoC で [Qualcomm Snapdragon 615 くらいの性能](http://laptopmedia.com/highlights/qualcomm-snapdragon-615-vs-huaweis-hisilicon-kirin-620-benchmark-performance-comparison/)
+  * [Clear Key の Chromium CDM で EME サポートした最初のプラットフォーム](http://www.linaro.org/blog/engineering-update-16-04/)
   * HiKey 96Board 入手先: [Switch Science](https://www.switch-science.com/catalog/2569/) - 15000 円程度
     * AC アダプタは別売りなので注意
