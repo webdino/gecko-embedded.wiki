@@ -66,6 +66,9 @@ This wiki is for documenting notes considering the whole projects. Reference [th
 * GitHub Issues 
   * https://github.com/mozilla-japan/gecko-embedded/issues
   * 現在、いわゆる Issue 以外にも開発の進捗記録、質問への回答、イベントの計画などにも Issues を利用しています。
+* Bugzilla
+  * [Bug 1305341 - Port Gecko/Firefox to Yocto](https://bugzilla.mozilla.org/show_bug.cgi?id=1305341)
+  * Mozilla 本体への Upstream 用には Bugzilla で議論をします。
 * Blog @ dev.mozilla.jp
   * https://dev.mozilla.jp/project/gecko-embedded/
   * ブログ記事的なモノを書くときにはこちらが利用できます。
@@ -77,6 +80,9 @@ This wiki is for documenting notes considering the whole projects. Reference [th
 * GitHub Issues 
   * https://github.com/mozilla-japan/gecko-embedded/issues
   * We currently use issues for development memo, Q&A, event planning etc too, not only issue tracking.
+* Bugzilla
+  * [Bug 1305341 - Port Gecko/Firefox to Yocto](https://bugzilla.mozilla.org/show_bug.cgi?id=1305341)
+  * We use Mozilla's bugzilla for upstream
 * Blog @ dev.mozilla.jp
   * https://dev.mozilla.jp/project/gecko-embedded/
 * Gecko Embedded ML (Google Group)
