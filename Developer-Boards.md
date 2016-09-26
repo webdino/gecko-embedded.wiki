@@ -111,11 +111,13 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
 ### Qualcomm - Snapdragon シリーズ (本プロジェクト未対応)
 一般には Qualcomm の SoC はスマホやタブレット市場向けですが、[一部 IoT や Embedded 向けと謳われているものがあり](https://developer.qualcomm.com/get-started/embedded-computing)、ここではそれらの情報をまとめます。
 
-* Snapdragon
-  * [Embedded Computing](https://www.qualcomm.com/products/snapdragon/embedded-computing) - 組み込み採用事例など
+* Snapdragon for Embedded
+  * [Qualcomm Snapdragon Embedded Solutions (紹介スライド)](https://www.ioeday.com/sites/default/files/Breakout_Embedded_TiaCassett_English.pdf)
+  * [Embedded Computing (組み込み採用事例など)](https://www.qualcomm.com/products/snapdragon/embedded-computing)
     * [LinkNYC (ニューヨークの WiFi キオスク端末のタブレット部分)](https://www.qualcomm.com/news/onq/2016/02/19/linknyc-officially-launches-free-gigabit-wi-fi-powered-qualcomm-solutions) や [Compulab Utilite 2 (ポータブルコンピュータ)](https://www.qualcomm.com/products/snapdragon/portable-computers/compulab-utilite2) など比較的小規模採用事例
-  * 2014 年当初は [Amazon Fire TV (STB)](https://www.qualcomm.com/news/snapdragon/2014/04/02/new-amazon-fire-tv-powered-snapdragon-600-processor), [LyveHome (Media Storage)](https://www.qualcomm.com/news/snapdragon/2014/02/07/lyvehome-demo-store-more-videos-and-photos) など AOSP ベースのモノから採用
+  * 2014 年当初は Snapdragon 410/600 が [Amazon Fire TV (STB)](https://www.qualcomm.com/news/snapdragon/2014/04/02/new-amazon-fire-tv-powered-snapdragon-600-processor), [LyveHome (Media Storage)](https://www.qualcomm.com/news/snapdragon/2014/02/07/lyvehome-demo-store-more-videos-and-photos) など AOSP ベースのモノから採用
   * [2014 年 6 月に Linaro と QR-Linux による Linux サポートも開始](https://www.qualcomm.com/news/snapdragon/2014/06/04/linux-now-available-embedded-snapdragon-processors)
+
 * [Snapdragon 410](https://developer.qualcomm.com/hardware/snapdragon-410)
   * CPU: Cortex-A53 1.2GHz quad core
   * GPU: Adreno 306 400MHz
