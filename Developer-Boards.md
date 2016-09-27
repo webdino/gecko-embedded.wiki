@@ -157,6 +157,10 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
   * GPU: なし
   * 航空、通信、テレコム、産業用制御、プロセス制御、ミリタリーなどの用途想定でかなり高価 ($85.0~) だが GPU を搭載しておらずブラウザエンジンを用いたプラットフォーム向けではない
 
+
+### MediaTek - xxx シリーズ (本プロジェクト未対応)
+
+
 ### Linaro - 96Boards シリーズ (本プロジェクト未対応)
 [Linaro](http://www.linaro.org/) がオープンな仕様に基づき各 ARM Cortex−A SoC を搭載した低コストでフットプリントの小さい[ボードとプラットフォームを提供](https://www.linaro.org/news/linaro-announces-96boards-initiative-accelerate-arm-software-development/)している [96Boards](http://www.96boards.org/about/) についてまとめます。Linaro が用意していて OpenEmbedded をサポートし、技適の工事設計認証も通しているボードがあったりする、スマホなどでも使われる比較的高性能の SoC を組み込み向けに使うための評価・開発ボードとして便利な Single Board Computer のシリーズです。
 
@@ -187,3 +191,11 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
   * [Clear Key の Chromium CDM で EME サポートした最初のプラットフォーム](http://www.linaro.org/blog/engineering-update-16-04/)
   * HiKey 96Board 入手先: [Switch Science](https://www.switch-science.com/catalog/2569/) - 15000 円程度
     * AC アダプタは別売りなので注意
+
+* [MediaTek X20 Development Board](http://www.96boards.org/product/mediatek-x20/) - with MediaTek X20 (対象外)
+  * Consumer Edition (54x85mm, クレジットカードサイズ)
+  * CPU: Cortex-A72 2.1GHz ~ 2.3GHz dual & Cortex-A53 1.85GHz quad & Cortex-A53 1.4GHz quad (合計10コア)
+  * GPU: Mali-T880 ~800MHz
+  * RAM: 2GB
+  * MediaTek のボードとしては良いのだけど今のところ Android のみサポートしているので対象外
+  * http://en.alpha-star.org/mediatek-x20-development-board
