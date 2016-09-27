@@ -83,7 +83,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * GPU: [PowerVR](Power-VR) SGX540 260MHz
   * **公式評価ボード (Starter Kit): [RZ/G1E-SK = ISLAY](http://elinux.org/RZ-G/Boards/SK-RZG1E)**
     * このプロジェクトの RZ/G シリーズ対応開発のメインで使用しているボードです
-    * Starter Kit 入手先: [Digi-Key](http://www.digikey.com/product-search/en?keywords=renesas%20rz%20G1E) - $300 程度
+    * Starter Kit 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/renesas-electronics-america/YR8A77450S000BE/YR8A77450S000BE-ND/5956305) - [English Page](http://www.digikey.com/product-search/en?keywords=renesas%20rz%20G1E) - $300 程度
     * ドライバが評価版になっており 3 時間以上連続起動できないことに注意 (issue #11)
   * 外部タッチパネル: [LCD-KIT-B01](http://www.apnet.co.jp/product/xg/items/lcd_kit_b01.html) - 2.5 万円くらい
   * 開発キット: [iWave RZ/G1E SODIMM 開発キット (iW-RainboW-G22D-SODIMM)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1e-dev-kit.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)
@@ -101,6 +101,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
   * **公式評価ボード (スターターキット): [RZ/G1M-SK = HIGHLAND](http://elinux.org/RZ-G/Boards/SK-RZG1M)**
     * ドライバが評価版になっており 3 時間以上連続起動できないことに注意 (issue #11)
+    * Starter Kit 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/renesas-electronics-america/YR8A77430S000BE/YR8A77430S000BE-ND/5956304) - [English Page](http://www.digikey.com/product-detail/en/renesas-electronics-america/YR8A77430S000BE/YR8A77430S000BE-ND/5956304) - $400 程度
   * **評価ボード: [Armadillo-EVA 1500](http://armadillo.atmark-techno.com/armadillo-eva-1500)**
     * [Armadillo-EVA 1500 入手先リンク集](http://www.atmark-techno.com/purchase/onlineshop) - 10万円くらい
     * Armadillo シリーズは製品用の量産ボード、Armadillo-EVA シリーズは SoC の評価ボード
