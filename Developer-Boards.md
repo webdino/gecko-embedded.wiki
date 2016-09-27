@@ -159,13 +159,13 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
 ### Linaro - 96Boards シリーズ (本プロジェクト未対応)
 [Linaro](http://www.linaro.org/) がオープンな仕様に基づき各 ARM Cortex−A SoC を搭載した低コストでフットプリントの小さい[ボードとプラットフォームを提供](https://www.linaro.org/news/linaro-announces-96boards-initiative-accelerate-arm-software-development/)している [96Boards](http://www.96boards.org/about/) についてまとめます。Linaro が用意していて OpenEmbedded をサポートし、技適の工事設計認証も通しているボードがあったりする、スマホなどでも使われる比較的高性能の SoC を組み込み向けに使うための評価・開発ボードとして便利な Single Board Computer のシリーズです。
 
-製品ラインとしてはエディションが 2 つに分かれており、Consumer Edition は IoT、モバイル、組み込み系、デジタルホームをターゲットに含むクレジットカードサイズのボード、Enterprise Edition はネットワークやサーバ向けをターゲットにした mini ITX サイズのボードです。
+製品ラインとしてはエディションが 2 つに分かれており、Consumer Edition は IoT、モバイル、組み込み系、デジタルホームをターゲットに含むクレジットカードサイズ (54x85mm, Raspberry Pi とほぼ同じ) のボード、Enterprise Edition はネットワークやサーバ向けをターゲットにした mini ITX サイズのボードです。
 
 * [96Board プロジェクトのアナウンス](http://www.linaro.org/blog/96boards-open-source-hardware/)
 * [96Boards についてのスイッチサイエンスの説明](https://trac.switch-science.com/wiki/96Boards)
 
 * [Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)
-  * Consumer Edition (54x85 mm, クレジットカードサイズ)
+  * Consumer Edition (54x85mm, クレジットカードサイズ)
   * CPU: Cortex-A53 1.2GHz 4 core
   * GPU: Adreno 306 400MHz
   * RAM: 1GB
@@ -176,7 +176,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
     * AC アダプタが別売りかつプラグが日本ではあまりない仕様なので [AC アダプタ](http://www.chip1stop.com/dispDetail.do?partId=AIKO-0000007) と[変換プラグ](http://www.chip1stop.com/dispDetail.do?partId=SUEL-0000001) もセットで購入が必要な点に注意
 
 * [HiKey Board (LeMaker)](http://www.96boards.org/product/hikey/) - with HiSilicon Kirin 620
-  * Consumer Edition (54x85 mm, クレジットカードサイズ)
+  * Consumer Edition (54x85mm, クレジットカードサイズ)
   * CPU: Cortex-A53 1.2GHz 8 core
   * GPU: Mali 450MP4 500MHz
   * RAM: 1GB or 2GB
