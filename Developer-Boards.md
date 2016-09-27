@@ -1,4 +1,4 @@
-## 開発用の評価ボードとその入手先です
+## 開発用の評価ボードとその入手先
 
 現在このプロジェクトのメンバーで実際に使用しているか対象として検討している各 SoC (MPU, Application Processor) とその評価ボードと入手先をまとめています。各チップベンダーで提供するリファレンス評価ボードをメインに、入手性や価格も考慮してそれ以外のボードも含めています。
 
@@ -165,7 +165,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
 * [96Boards についてのスイッチサイエンスの説明](https://trac.switch-science.com/wiki/96Boards)
 
 * [Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)
-  * Consumer Edition (クレジットカードサイズ)
+  * Consumer Edition (54x85 mm, クレジットカードサイズ)
   * CPU: Cortex-A53 1.2GHz 4 core
   * GPU: Adreno 306 400MHz
   * RAM: 1GB
@@ -176,7 +176,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
     * AC アダプタが別売りかつプラグが日本ではあまりない仕様なので [AC アダプタ](http://www.chip1stop.com/dispDetail.do?partId=AIKO-0000007) と[変換プラグ](http://www.chip1stop.com/dispDetail.do?partId=SUEL-0000001) もセットで購入が必要な点に注意
 
 * [HiKey Board (LeMaker)](http://www.96boards.org/product/hikey/) - with HiSilicon Kirin 620
-  * Consumer Edition (クレジットカードサイズ)
+  * Consumer Edition (54x85 mm, クレジットカードサイズ)
   * CPU: Cortex-A53 1.2GHz 8 core
   * GPU: Mali 450MP4 500MHz
   * RAM: 1GB or 2GB
