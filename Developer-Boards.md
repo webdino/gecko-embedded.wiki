@@ -26,7 +26,7 @@
   * GPU 3D: Vivante GC880 - 35Mtri/s 266Mpxl/s Open GL ES 2.0
   * GPU 2D (Vector Graphics) Emulated on GPU 3D
   * GPU 2D (Composition) - Vivante GC320 - 600Mpxl/s, BLIT
-  * 評価ボード: [Wandboard (WBSOLO)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $79
+  * 搭載ボード: [Wandboard (WBSOLO)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $79
     * WandBoard (WBSOLO) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBSOLO/1406-0001-ND/3900189)
     * RAM 512MB
 
@@ -36,8 +36,8 @@
   * GPU 2D(Vector Graphics) - Emulated on GPU 3D
   * GPU 2D(Composition) - Vivante GC320 - 600Mpxl/s, BLIT
   * **公式評価ボード: [SABRE Platform for Smart Devices](http://www.nxp.com/ja/products/software-and-tools/hardware-development-tools/sabre-development-system/sabre-platform-for-smart-devices-based-on-the-i.mx-6-series:RDIMX6SABREPLAT?#MCIMX6Q-SDP)**
-    * このプロジェクトの i.MX シリーズ対応開発のメインで使用しているボードです
-  * 評価ボード: [Wandboard (WBDUAL)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $99
+    * このプロジェクトの i.MX シリーズ対応開発のメインで使用しているボードです。
+  * 搭載ボード: [Wandboard (WBDUAL)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $99
     * WandBoard (WBDUAL) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBDUAL/1406-0004-ND/3900192) - 本プロジェクトではまだ利用していません (貢献者募集中)
     * RAM 1GB
     * WiFi/Bluetooth にも対応しているが技適は通してないので注意 (技適通過ボードとしては [ConnectCore 6](http://www.digi-intl.co.jp/products/wireless-wired-embedded-solutions/solutions-on-module/connectcore/connectcore-imx6.html) などがあるが本プロジェクトでは未対応)
@@ -53,7 +53,7 @@
   * GPU 3D: Vivante GC2000 - 200Mtri/s 1000Mpxl/s, OpenGL ES 3.0 & Halti, CL EP
   * GPU 2D(Vector Graphics): Vivante GC355 - 300Mpxl/s, OpenVG 1.1
   * GPU 2D(Composition): Vivante GC320 - 600Mpxl/s, BLIT
-  * 評価ボード: [Wandboard (WBQUAD)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $129
+  * 搭載ボード: [Wandboard (WBQUAD)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $129
     * WandBoard (WBQUAD) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBQUAD/1406-0005-ND/4156518) - 本プロジェクトではまだ利用していません (貢献者募集中)
     * RAM 2GB
     * WiFi/Bluetooth にも対応しているが技適は通してないので注意 (技適通過ボードとしては [ConnectCore 6](http://www.digi-intl.co.jp/products/wireless-wired-embedded-solutions/solutions-on-module/connectcore/connectcore-imx6.html) などがあるが本プロジェクトでは未対応)
@@ -62,9 +62,10 @@
   * CPU: Cortex-A7 1GHz and Cortex-M4 266MHz
 * [i.MX7D: i.MX 7Dual Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors/i.mx-7dual-processors-heterogeneous-processing-with-dual-arm-cortex-a7-cores-and-cortex-m4-core:i.MX7D)
   * CPU: Cortex-A7 1GHz dual and Cortex-M4 266MHz
-  * 採用ボード: [Armadillo-X1](http://armadillo.atmark-techno.com/armadillo-x1) - 製品向け量産ボード (開発中)
+  * 搭載ボード: [Armadillo-X1](http://armadillo.atmark-techno.com/armadillo-x1) - 製品向け量産ボード (開発中)
     * RAM 512MB
-  * 採用ボード: [i.MX7 96Boards](https://www.youtube.com/watch?v=F2EsjiLxGds) - 発表済みだが 2016/09 現在で未発売
+    * タッチパネル
+  * 搭載ボード: [i.MX7 96Boards](https://www.youtube.com/watch?v=F2EsjiLxGds) - 発表済みだが 2016/09 現在で未発売
 
 
 ### Renesas Electronics - RZ/G シリーズ
@@ -105,7 +106,8 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
     * Armadillo シリーズは製品用の量産ボード、Armadillo-EVA シリーズは SoC の評価ボード
     * Yoctoレシピは[別途DVDを請求](http://armadillo.atmark-techno.com/news/20141212/yocto)する必要があるようです。
   * 開発キット: [iWave RZ/G1M Q7 開発キット (RainboW-G20D Q7)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1m-dev2.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)
-    * Memory 1GB
+    * Memory 1GB, 7' タッチパネルの解像度は 800x480 と低め
+    * 展示会などでのデモを見せる
 
 
 ### Qualcomm - Snapdragon シリーズ (本プロジェクト未対応)
