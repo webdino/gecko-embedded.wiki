@@ -86,7 +86,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
     * Starter Kit 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/renesas-electronics-america/YR8A77450S000BE/YR8A77450S000BE-ND/5956305) - [English Page](http://www.digikey.com/product-search/en?keywords=renesas%20rz%20G1E) - $300 程度
     * ドライバが評価版になっており 3 時間以上連続起動できないことに注意 (issue #11)
   * 外部タッチパネル: [LCD-KIT-B01](http://www.apnet.co.jp/product/xg/items/lcd_kit_b01.html) - 2.5 万円くらい
-  * 開発キット: [iWave RZ/G1E SODIMM 開発キット (iW-RainboW-G22D-SODIMM)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1e-dev-kit.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)
+  * **開発キット: [iWave RZ/G1E SODIMM 開発キット (iW-RainboW-G22D-SODIMM)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1e-dev-kit.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)**
     * Memory 512MB
   * 廉価版ボード: [LCB SILK](http://elinux.org/R-Car/Boards/SILK) - 本プロジェクトではまだ利用していません (貢献者募集中)
 
@@ -106,9 +106,9 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
     * [Armadillo-EVA 1500 入手先リンク集](http://www.atmark-techno.com/purchase/onlineshop) - 10万円くらい
     * Armadillo シリーズは製品用の量産ボード、Armadillo-EVA シリーズは SoC の評価ボード
     * Yoctoレシピは[別途DVDを請求](http://armadillo.atmark-techno.com/news/20141212/yocto)する必要があるようです。
-  * 開発キット: [iWave RZ/G1M Q7 開発キット (RainboW-G20D Q7)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1m-dev2.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)
+  * **開発キット: [iWave RZ/G1M Q7 開発キット (RainboW-G20D Q7)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1m-dev2.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)**
     * Memory 1GB, 7' タッチパネルの解像度は 800x480 と低め
-    * 展示会などでのデモを見せる
+    * 展示会などでのデモを見せるためのボードとして利用
 
 
 ### Qualcomm - Snapdragon シリーズ (本プロジェクト未対応)
