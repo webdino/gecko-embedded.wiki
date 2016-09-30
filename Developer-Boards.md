@@ -29,6 +29,7 @@
   * 搭載ボード: [Wandboard (WBSOLO)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $79
     * WandBoard (WBSOLO) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBSOLO/1406-0001-ND/3900189)
     * RAM 512MB
+    * GPIO/I2C などのピン配置は[ユーザガイド](http://wandboard.org/images/downloads/wandboard-user-guide-20130208.pdf) の P7 に記載。GPIO ピンの配置は [Wiki にも記載あり](http://wiki.wandboard.org/External_gpios)
 
 * [**i.MX6DL: i.MX 6DualLite**](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors/i.mx-6-processors/i.mx6qp/i.mx-6duallite-processors-dual-core-3d-graphics-hd-video-arm-cortex-a9-core:i.MX6DL)
   * CPU: 2x Cortex-A9 up to 1GHz
@@ -57,6 +58,9 @@
     * WandBoard (WBQUAD) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBQUAD/1406-0005-ND/4156518) - 本プロジェクトではまだ利用していません (貢献者募集中)
     * RAM 2GB
     * WiFi/Bluetooth にも対応しているが技適は通してないので注意 (技適通過ボードとしては [ConnectCore 6](http://www.digi-intl.co.jp/products/wireless-wired-embedded-solutions/solutions-on-module/connectcore/connectcore-imx6.html) などがあるが本プロジェクトでは未対応)
+    * GPIO/I2C などのピン配置は[ユーザガイド (Quad 用)](http://www.wandboard.org/images/downloads/wbquad-revb1-userguide.pdf) の P7 に記載。GPIO ピンの配置は [Wiki にも記載あり](http://wiki.wandboard.org/External_gpios)
+    * 使い方やビルドなどが書かれた記事も参照: [Wandboard Quad Unboxing, Getting Started with Android and Linux (via The Yocto Project)](http://www.cnx-software.com/2013/07/25/wandboard-quad-unboxing-getting-started-with-android-and-linux-via-the-yocto-project/) 
+
 
 * [i.MX7S: i.MX 7Solo](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors/i.mx-7solo-processors-heterogeneous-processing-with-arm-cortex-a7-and-cortex-m4-cores:i.MX7S)
   * CPU: Cortex-A7 1GHz and Cortex-M4 266MHz
