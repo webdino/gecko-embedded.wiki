@@ -80,16 +80,25 @@
 
 
 #### WebGL
-ほぼ PC 向けのでもばかりで重たいが参考になりそうなモノを取捨選択していく
+以下、ほぼ PC 向けのでもばかりで重たいが参考になりそうなモノを取捨選択していく
 
+* MDN - [Web GL テクノロジーデモ](https://developer.mozilla.org/ja/docs/Web/Demos_of_open_web_technologies)
+  * 
 * [WebGL Samples](http://webglsamples.org/)
   * [WebGL Aauarium](http://webglsamples.org/aquarium/aquarium.html) - Web 伝統の水槽デモ
   * [Dynamic Cubemap](http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html)
   * [WebGL field](http://webglsamples.org/field/field.html)
+* [PlayCanvas](https://playcanvas.com/explore) - スマホゲームなどで使われること多く mozilla も支援・採用してるフレームワーク
+  * [TANK](https://tanx.playcanvas.com/?u=AiJQRoUJImhbENDP)
+  * [SWOOP](https://playcanv.as/p/JtL2iqIH/)
 * [Philo GL](http://www.senchalabs.org/philogl/demos.html) - WebGL のビジュアライゼーションフレームワーク
   * [WebGL Globe](https://www.chromeexperiments.com/globe)
     * [World Population](http://globe.chromeexperiments.com/) - これくらいが動くと格好いい
   * [GitHub リポジトリ](https://github.com/senchalabs/philogl)
+* [Reflective Ball](http://lab.aerotwist.com/webgl/reactive-ball/)
+* [Bookcase](http://bookcase.chromeexperiments.com/)
+* [Jenga](http://chandlerprall.github.io/Physijs/examples/jenga.html)
+* [Mother Earth](http://oos.moxiecode.com/js_webgl/world/)
 
 ### UI フレームワーク
 多くは PC やスマホ向けのフレームワークで組み込み系には重たすぎることが点には注意
