@@ -46,6 +46,8 @@ You can look through the [Evaluation Board](Developer-Boards) page for further r
 * [meta-mozwayland](https://github.com/ashie/meta-mozwayland)
   * ルネサスRZ/Gシリーズ上のWaylandやGTK+等のライブラリを更新するためのYoctoレシピです。
   * 標準で提供されているWaylandやGTK+はバージョンが古く、FirefoxのUIが正常に機能しないため、できる限り最新のライブラリをこのレシピで提供しています。
+* [gem-tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io)
+  * デモ用のサンプルコンテンツリポジトリです。[GitHub Pages](https://gem-tanzanite.github.io/) で読み込めます
 
 * [meta-browser](https://github.com/mozilla-japan/meta-browser)
   * A repository for developing Yocto/OpenEmbedded recipes for Firefox
@@ -56,6 +58,8 @@ You can look through the [Evaluation Board](Developer-Boards) page for further r
 * [meta-mozwayland](https://github.com/ashie/meta-mozwayland)
   * Yocto recipe for updating libraries including Wayland and GTK+ on the Renesas RZ/G series
   * The standard library for provided for Wayland and GTK+ is out of date, and Firefox’s  UI does not function properly with it. We are working to provide the most recent libraries here.
+* [gem-tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io)
+  * A repository for sample demo contents. You can load as [GitHub Pages](https://gem-tanzanite.github.io/).
 
 ## ビルド手順、設定手順、開発 Tips など / How to build; How to configure; Developing Tips
 こちらの Wiki ではプロジェクト全体のメモを中心にしています。各ボード向けのビルド手順などは [meta-browser リポジトリの Wiki](https://github.com/mozilla-japan/meta-browser/wiki) を参照してください。
