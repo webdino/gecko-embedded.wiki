@@ -70,6 +70,8 @@
 
 * [HTML5 Video Destruction (Video x Canvas)](http://craftymind.com/factory/html5video/CanvasVideo.html)
 
+* [HGML5 Video Effect](http://www.adobe.com/inspire-apps/video_effects_part2_examples-1113/examples_part2.html)
+
 * JavaScript Piano - Audio 再生の反応性テストに
   * http://mrcoles.com/piano/
 
