@@ -237,6 +237,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 #### HTML5test (参考)
 * [HTML5 test](http://html5test.com/)
+  * 一般的な PC 版でのスコア例 (組み込みボードでは一部 API が動かなかったりするとスコアが低くなる):
   * Firefox 45 = 456
   * Firefox 40 = 429
   * Chromium 50 = 489
