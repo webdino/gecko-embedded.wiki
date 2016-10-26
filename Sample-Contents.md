@@ -200,20 +200,20 @@ Monaca チームによるハイブリッドアプリ向けフレームワーク
 JavaScript 単体の速度はそんなに重要じゃないと思うが一応。レシピが公開されている Chromium 40 の結果との比較も参考までに。応答のないスクリプトのダイアログが出てしまう場合は dom.max_script_run_time の設定を変更しておく。
 
 * [SunSpider (Smaller is Faster)](https://www2.webkit.org/perf/sunspider/sunspider.html)
-  * Firefox 45 on Dragon Board 410c: 1336.9ms
+  * Firefox 45 (aarch32) on Dragon Board 410c: 1336.9ms
   * Firefox 45 on SABRE: 1873.9ms
   * Chromium 40 on SABRE: 2424.9ms
 * [Octan 2.0](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
-  * Firefox 45 on Dragon Board 410c: 2830
+  * Firefox 45 (aarch32) on Dragon Board 410c: 2830
 * [Octan (Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
   * Firefox 45 on SABRE: 2325
   * Chromium 40 on SABRE: CRASH
 * [Kraken (Smaller is Better)](http://krakenbenchmark.mozilla.org/)
-  * Firefox 45 on Dragon Board 410c: 13031.2ms
+  * Firefox 45 (aarch32) on Dragon Board 410c: 13031.2ms
   * Firefox 45 on SABRE: 16920.9ms
   * Chromium 40 on SABRE: 17495.6ms
 * [JetStream](http://browserbench.org/JetStream/) (組込ボードでのベンチには重すぎる)
-  * Firefox 45 on Dragon Board 410c: 18.464
+  * Firefox 45 (aarch32) on Dragon Board 410c: 18.464
 
 #### asm.js ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
@@ -226,13 +226,13 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 * [GUIMark3](http://www.craftymind.com/guimark3/)
   * [GUIMark3 HTML5 Bitmap](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap.html)
-    * Firefox 45 on Dragon Board 410c: 19.03fps
+    * Firefox 45 (aarch32) on Dragon Board 410c: 19.03fps
   * [GUIMark3 HTML5 Bitmap Cache](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap_cache.html)
-    * Firefox 45 on Dragon Board 410c: 20.05fps
+    * Firefox 45 (aarch32) on Dragon Board 410c: 20.05fps
   * [GUIMark3 Vector](http://www.craftymind.com/factory/guimark3/vector/GM3_JS_Vector.html)
-    * Firefox 45 on Dragon Board 410c: 6.36fps
+    * Firefox 45 (aarch32) on Dragon Board 410c: 6.36fps
   * [GUIMark3 Compute (Canvas)](http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Compute.html)
-    * Firefox 45 on Dragon Board 410c: 19.17fps
+    * Firefox 45 (aarch32) on Dragon Board 410c: 19.17fps
 
 #### HTML5test (参考)
 * [HTML5 test](http://html5test.com/)
