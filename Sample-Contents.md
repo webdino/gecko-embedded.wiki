@@ -197,20 +197,21 @@ Monaca チームによるハイブリッドアプリ向けフレームワーク
 
 ### ベンチマーク
 #### JavaScript ベンチマーク
-JavaScript 単体の速度はそんなに重要じゃないと思うが一応。レシピが公開されている Chromium 40 の結果との比較も参考までに。
+JavaScript 単体の速度はそんなに重要じゃないと思うが一応。レシピが公開されている Chromium 40 の結果との比較も参考までに。応答のないスクリプトのダイアログが出てしまう場合は dom.max_script_run_time の設定を変更しておく。
 
-* SunSpider (Smaller is Faster)
-  * https://www2.webkit.org/perf/sunspider/sunspider.html
-    * Firefox 45 on SABRE: 1873.9ms
-    * Chromium 40 on SABRE: 2424.9ms
-* Octan
-  * http://octane-benchmark.googlecode.com/svn/latest/index.html
-    * Firefox 45 on SABRE: 2325
-    * Chromium 40 on SABRE: CRASH
-* Kraken (Smaller is Better)
-  * http://krakenbenchmark.mozilla.org/
-    * Firefox 45 on SABRE: 16920.9ms
-    * Chromium 40 on SABRE: 17495.6ms
+* [SunSpider (Smaller is Faster)](https://www2.webkit.org/perf/sunspider/sunspider.html)
+  * Firefox 45 on Dragon Board 410c: 1336.9ms
+  * Firefox 45 on SABRE: 1873.9ms
+  * Chromium 40 on SABRE: 2424.9ms
+* [Octan 2.0](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
+  * Firefox 45 on Dragon Board 410c: 2664
+* [Octan (Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
+  * Firefox 45 on SABRE: 2325
+  * Chromium 40 on SABRE: CRASH
+* [Kraken (Smaller is Better)](http://krakenbenchmark.mozilla.org/)
+  * Firefox 45 on Dragon Board 410c: 
+  * Firefox 45 on SABRE: 16920.9ms
+  * Chromium 40 on SABRE: 17495.6ms
 * JetStream (組込ボードでのベンチには重すぎる)
   * http://browserbench.org/JetStream/
 
