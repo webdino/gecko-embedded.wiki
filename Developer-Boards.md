@@ -184,6 +184,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
   * Qualcomm Snapdragon 410 はミドルレンジスマホなどで採用されている SoC で Embedded 向けにも使えると謳われている ([代理店インタビュー記事](http://www.aps-web.jp/magazine/qualcomm/v12/)なども参照)。Qualcomm 初の 64bit SoC でもある。[Yocto のビルド手順は Linaro の該当リポジトリ](https://github.com/Linaro/documentation/blob/master/Reference-Platform/CECommon/OE.md)参照。
   * Dragon Board 410c の入手先: [チップワンストップ](http://www.chip1stop.com/dispDetail.do?partId=ARRD-0000033) が[日本独占販売中](http://sp.chip1stop.com/dragonboard410c/), [Switch Science のページはあるが入荷見込みなし](https://www.switch-science.com/catalog/2577/) - 11000 円で販売開始、9800 円に値下げされた
     * AC アダプタが別売りかつプラグが日本ではあまりない仕様なので [AC アダプタ](http://www.chip1stop.com/dispDetail.do?partId=AIKO-0000007) と[変換プラグ](http://www.chip1stop.com/dispDetail.do?partId=SUEL-0000001) もセットで購入が必要な点に注意
+  * 開発に関するメモは [Dragon Board 410c の個別ページ](Dragon-Board-410c)を参照してください
 
 * [HiKey Board (LeMaker)](http://www.96boards.org/product/hikey/) - with HiSilicon Kirin 620
   * Consumer Edition (54x85mm, クレジットカードサイズ)
