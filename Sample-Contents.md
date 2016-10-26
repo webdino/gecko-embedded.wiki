@@ -69,6 +69,7 @@
   * http://www.craftymind.com/factory/guimark3/video/html5_720p_high.html
 
 * [HTML5 Video Destruction (Video x Canvas)](http://craftymind.com/factory/html5video/CanvasVideo.html)
+  * 640x360 Ogg Video を Canvas でタイル状に分割表示、クリックでタイルを散らすことが出来るデモ
 
 * [HGML5 Video Effect](http://www.adobe.com/inspire-apps/video_effects_part2_examples-1113/examples_part2.html)
 
