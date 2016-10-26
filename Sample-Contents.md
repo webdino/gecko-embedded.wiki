@@ -204,16 +204,16 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
   * Firefox 45 on SABRE: 1873.9ms
   * Chromium 40 on SABRE: 2424.9ms
 * [Octan 2.0](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
-  * Firefox 45 on Dragon Board 410c: 2664
+  * Firefox 45 on Dragon Board 410c: 2830
 * [Octan (Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
   * Firefox 45 on SABRE: 2325
   * Chromium 40 on SABRE: CRASH
 * [Kraken (Smaller is Better)](http://krakenbenchmark.mozilla.org/)
-  * Firefox 45 on Dragon Board 410c: 
+  * Firefox 45 on Dragon Board 410c: 13031.2ms
   * Firefox 45 on SABRE: 16920.9ms
   * Chromium 40 on SABRE: 17495.6ms
-* JetStream (組込ボードでのベンチには重すぎる)
-  * http://browserbench.org/JetStream/
+* [JetStream](http://browserbench.org/JetStream/) (組込ボードでのベンチには重すぎる)
+  * Firefox 45 on Dragon Board 410c: 18.464
 
 #### asm.js ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
