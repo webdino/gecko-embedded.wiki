@@ -165,7 +165,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
 ### MediaTek - xxx シリーズ (本プロジェクト未対応)
 
 
-### Linaro - 96Boards シリーズ (本プロジェクト未対応)
+### Linaro - 96Boards シリーズ
 [Linaro](http://www.linaro.org/) がオープンな仕様に基づき各 ARM Cortex−A SoC を搭載した低コストでフットプリントの小さい[ボードとプラットフォームを提供](https://www.linaro.org/news/linaro-announces-96boards-initiative-accelerate-arm-software-development/)している [96Boards](http://www.96boards.org/about/) についてまとめます。Linaro が用意していて OpenEmbedded をサポートし、技適の工事設計認証も通しているボードがあったりする、スマホなどでも使われる比較的高性能の SoC を組み込み向けに使うための評価・開発ボードとして便利な Single Board Computer のシリーズです。
 
 製品ラインとしてはエディションが 2 つに分かれており、Consumer Edition は IoT、モバイル、組み込み系、デジタルホームをターゲットに含むクレジットカードサイズ (54x85mm, Raspberry Pi とほぼ同じ) のボード、Enterprise Edition はネットワークやサーバ向けをターゲットにした mini ITX サイズのボードです。
@@ -174,7 +174,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
 * [96Boards についてのスイッチサイエンスの説明](https://trac.switch-science.com/wiki/96Boards)
   * 96Boards を Grove のセンサー類と組み合わせて使う場合 [96Boards Sensors](https://www.switch-science.com/catalog/2852/) が便利。これに各種センサー類をセットにした [Starter Kit](https://www.amazon.co.jp/dp/B01EJHGVIY) もよいが、Seedstudioなどだと国内在庫がなく到着まで 2-3 週間かかることがあるので注意。
 
-* [Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)
+* **[Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)**
   * Consumer Edition (54x85mm, クレジットカードサイズ)
   * CPU: Cortex-A53 1.2GHz 4 core
   * GPU: Adreno 306 400MHz
