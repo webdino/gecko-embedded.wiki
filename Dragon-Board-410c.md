@@ -33,6 +33,11 @@
   * SSH 接続が出来るようになったら scp コマンドで送受信可能
   * 例えば scp filetocopy.zip root@10.11.12.146:~ とすることで Dragon Board の root ユーザホームディレクトリ (/home/root) にコピーされる
 
+* 96 Boards Sensors について
+  * Low Speed 端子に直接ジャンパピンで各種センサーを繋ぐことも出来るが、Grove シリーズのセンサーと 96 Boards Sensors というドーターボードを買うと非常に簡単に配線できるようになります (勿論直接繋ぐ方がコストもサイズも小さいですが)
+  * 回路図は [GitHub で公開されている PDF](https://github.com/96boards/96boards-sensors/blob/master/Sensors.pdf) を参照
+  * PDF 1 ページ目が 96 Boards 側に接続している端子の配線、2 ページ目が Ardunio 互換部分の配線
+
 * Hello Sensors World
   * Dragon Board に 96 Boards Sensors を連結
   * Grove のボタンを G1 (AB) 端子に、LED を G3 端子 (垂直、中央付近 USB ポートより) に接続
@@ -40,10 +45,6 @@
   * Node (Express) サーバ側のソースコードを scp でボードにコピー、unzip で展開
   * Dragon Board 上で node index.js してサーバを起動
   * パソコン側から http://10.11.12.123:3000/ に接続して各ページで動作を確認
-
-* Grove Sensors の接続
-  * 
-  * 
 
 * Node サーバの起動
   * 
