@@ -3,7 +3,7 @@
 このページは Dragon Board 410c を Firefox 搭載の Yocto Linux で使う場合のメモです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照。
 
 * 開発に必要な機材
-  * Dragon Board 410c
+  * Dragon Board 410c、AC アダプタ、コネクタ変換ケーブル
   * HDMI ディスプレイ、HDMI ケーブル
   * USB マウス、USB キーボード
   * 任意周辺デバイス (Grove 向けには 96 Boards Sensors があると便利)
