@@ -224,16 +224,15 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 ### GUIMark3 (Canvas 系ベンチマーク)
 ゲーム的なコンテンツを作る場合じゃない限り重要性は高くないが、Canvas の描画安定性確認にも便利。
 
-* GUIMark3
-  * http://www.craftymind.com/guimark3/
-* GUIMark3 HTML5 Bitmap
-  * http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap.html
-* GUIMark3 HTML5 Bitmap Cache
-  * http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap_cache.html
-* GUIMark3 Vector
-  * http://www.craftymind.com/factory/guimark3/vector/GM3_JS_Vector.html
-* GUIMark3 Compute (Canvas)
-  * http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Compute.html
+* [GUIMark3](http://www.craftymind.com/guimark3/)
+  * [GUIMark3 HTML5 Bitmap](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap.html)
+    * Firefox 45 on Dragon Board 410c: 19.03fps
+  * [GUIMark3 HTML5 Bitmap Cache](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap_cache.html)
+    * Firefox 45 on Dragon Board 410c: 20.05fps
+  * [GUIMark3 Vector](http://www.craftymind.com/factory/guimark3/vector/GM3_JS_Vector.html)
+    * Firefox 45 on Dragon Board 410c: 6.36fps
+  * [GUIMark3 Compute (Canvas)](http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Compute.html)
+    * Firefox 45 on Dragon Board 410c: 19.17fps
 
 #### HTML5test (参考)
 * [HTML5 test](http://html5test.com/)
