@@ -34,9 +34,10 @@
   * 例えば scp filetocopy.zip root@10.11.12.146:~ とすることで Dragon Board の root ユーザホームディレクトリ (/home/root) にコピーされる
 
 * Hello Sensors World
-  * Node (Express) サーバ側のソースコードを scp でボードにコピー、unzip で展開
+  * Dragon Board に 96 Boards Sensors を連結
   * Grove のボタンを G1 (AB) 端子に、LED を G3 端子 (垂直、中央付近 USB ポートより) に接続
   * Grove のジェスチャーセンサーを P8 端子 (水平、HDMI ボートの上)、OLED を P11 端子 (垂直、P8 端子の隣) に接続
+  * Node (Express) サーバ側のソースコードを scp でボードにコピー、unzip で展開
   * Dragon Board 上で node index.js してサーバを起動
   * パソコン側から http://10.11.12.123:3000/ に接続して各ページで動作を確認
 
