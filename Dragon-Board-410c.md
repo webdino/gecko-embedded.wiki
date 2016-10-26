@@ -51,3 +51,11 @@
 * Web ページからハードを制御
   * 
   * 
+
+* 動作確認＆サンプルコードのある Grove デバイス
+  * Button
+  * LED
+  * Buzzer
+  * Gesture
+  * OLED
+  * ...
