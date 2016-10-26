@@ -24,6 +24,22 @@
 * Workspace の切り替え
   * デスクトップ (マウスポインタがウィンドウ上に無い状態) で縦スクロールをすると 4 つのワークスペースが切り変わります。ホイール操作などに注意。
 
+* SSH 接続
+  * デスクトップ右クリック ⇒ Teriminals ⇒ Xterm を起動し、passwd コマンドで root パスワードを設定
+  * パソコン側から ssh root@10.11.12.123 コマンドで接続 (ボードの IP アドレスはボード側で ip addr コマンドで確認)
+  * 先ほど設定した root パスワードを入力して接続完了
+
+* ファイルの転送
+  * SSH 接続が出来るようになったら scp コマンドで送受信可能
+  * 例えば scp filetocopy.zip root@10.11.12.146:~ とすることで Dragon Board の root ユーザホームディレクトリ (/home/root) にコピーされる
+
+* Hello Sensors World
+  * Node (Express) サーバ側のソースコードを scp でボードにコピー、unzip で展開
+  * Grove のボタンを G1 (AB) 端子に、LED を G3 端子 (垂直、中央付近 USB ポートより) に接続
+  * Grove のジェスチャーセンサーを P8 端子 (水平、HDMI ボートの上)、OLED を P11 端子 (垂直、P8 端子の隣) に接続
+  * Dragon Board 上で node index.js してサーバを起動
+  * パソコン側から http://10.11.12.123:3000/ に接続して各ページで動作を確認
+
 * Grove Sensors の接続
   * 
   * 
