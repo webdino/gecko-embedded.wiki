@@ -1,0 +1,24 @@
+## Dragon Board 410c での利用について
+
+このページは Dragon Board 410c を Firefox 搭載の Yocto Linux で使う場合のメモです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照。
+
+* ビルド済みイメージの取得と書き換え
+  * [@naobsd さんがビルドしたイメージ](https://github.com/naobsd/oe-rpb-manifest/releases) が公開されています。
+    * - ボタンを押しながら電源ボタンで Fastboot モードで起動させる
+    * bootloader を ./flashall で書き換え
+    * fastboot flash で boot と rootfs のイメージを書き換え
+    * 詳しい手順は[イメージ配布ページ](https://github.com/naobsd/oe-rpb-manifest/releases) を参照。
+
+* アプリケーションの起動
+  * デスクトップの右クリックメニューから起動する。Firefox は Internet ⇒ Firefox、ターミナルは Terninals ⇒ Xterm を起動。他のアプリケーションの殆どは実際にはビルドがなくて起動できないことに注意。
+
+* WiFi の設定
+  * デスクトップ右クリック ⇒ Teriminals ⇒ Xterm を起動し、nmtui コマンドを実行
+  * Activate a connection を選択、接続したい SSID を選択、パスワードを入力、Quit を選択
+  * デスクトップ右クリック ⇒ Internet ⇒ Firefox を起動して外部への接続を確認
+
+* Workspace の切り替え
+  * デスクトップ (マウスポインタがウィンドウ上に無い状態) で縦スクロールをすると 4 つのワークスペースが切り変わります。ホイール操作などに注意。
+
+* WiFi 設定
+  * 
