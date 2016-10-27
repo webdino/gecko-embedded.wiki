@@ -61,9 +61,11 @@
   * 
 
 * 動作確認＆サンプルコードのある Grove デバイス
-  * Button
-  * LED
-  * Buzzer
-  * Gesture
-  * OLED
-  * ...
+  * GPIO
+    * [Button](https://www.switch-science.com/catalog/801/)
+    * [LED](https://www.switch-science.com/catalog/1254/)
+    * [Buzzer](https://www.switch-science.com/catalog/804/)
+  * I2C
+    * [Gesture](https://www.switch-science.com/catalog/2645/)
+    * [OLCD](https://www.switch-science.com/catalog/829/)
+    * ...
