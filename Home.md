@@ -48,6 +48,8 @@ You can look through the [Evaluation Board](Developer-Boards) page for further r
   * 標準で提供されているWaylandやGTK+はバージョンが古く、FirefoxのUIが正常に機能しないため、できる限り最新のライブラリをこのレシピで提供しています。
 * [gem-tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io)
   * デモ用のサンプルコンテンツリポジトリです。[GitHub Pages](https://gem-tanzanite.github.io/) で読み込めます
+* [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts)
+  * Gecko と共に Node を使ってローカルハードの制御などを行う場合に使うスクリプト集です
 
 * [meta-browser](https://github.com/mozilla-japan/meta-browser)
   * A repository for developing Yocto/OpenEmbedded recipes for Firefox
@@ -60,6 +62,8 @@ You can look through the [Evaluation Board](Developer-Boards) page for further r
   * The standard library for provided for Wayland and GTK+ is out of date, and Firefox’s  UI does not function properly with it. We are working to provide the most recent libraries here.
 * [gem-tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io)
   * A repository for sample demo contents. You can load as [GitHub Pages](https://gem-tanzanite.github.io/).
+* [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts)
+  * Collections of Node script to control local hardware devices along with Gecko.
 
 ## ビルド手順、設定手順、開発 Tips など / How to build; How to configure; Developing Tips
 こちらの Wiki ではプロジェクト全体のメモを中心にしています。各ボード向けのビルド手順などは [meta-browser リポジトリの Wiki](https://github.com/mozilla-japan/meta-browser/wiki) を参照してください。
