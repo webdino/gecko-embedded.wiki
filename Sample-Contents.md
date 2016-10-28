@@ -10,6 +10,8 @@
 
 * [Flux Slider](http://www.joelambert.co.uk/flux/)
   * 2D/3D Transform でスライドをめくる処理のサンプル
+* **[HTML5 Video Effect](http://www.adobe.com/inspire-apps/video_effects_part2_examples-1113/examples_part2.html)**
+  * HTML5 動画の再生＋Transform などを行うビデオデモ
 * [**HackerNews7**](http://guillaumebiton.github.io/HackerNews7/)
   * Framework7 を利用したニュースビューア。シンプルな UI 遷移例
 * [**Topeka - Quiz App**](https://polymer-topeka.appspot.com/)
@@ -71,7 +73,8 @@
 * **[HTML5 Video Destruction (Video x Canvas)](http://craftymind.com/factory/html5video/CanvasVideo.html)**
   * 640x360 Ogg Video を Canvas でタイル状に分割表示、クリックでタイルを散らすことが出来るデモ
 
-* [HGML5 Video Effect](http://www.adobe.com/inspire-apps/video_effects_part2_examples-1113/examples_part2.html)
+* **[HTML5 Video Effect](http://www.adobe.com/inspire-apps/video_effects_part2_examples-1113/examples_part2.html)**
+  * ビデオを動かしたり変形させたり、CSS の効果と組み合わせられるデモ。あと CSS Filter があればなお良いが…
 
 * JavaScript Piano - Audio 再生の反応性テストに
   * http://mrcoles.com/piano/
