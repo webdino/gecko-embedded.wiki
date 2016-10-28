@@ -220,10 +220,13 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
   * Chromium 40 on SABRE: 17495.6ms
 * [MotionMark](http://browserbench.org/MotionMark/)
   * Firefox 45 (aarch32) on Dragon Board 410c: 
-* [Speedometer](http://browserbench.org/MotionMark/)
+    * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド):
+* [Speedometer](http://browserbench.org/Speedometer/)
   * Firefox 45 (aarch32) on Dragon Board 410c: 
+    * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド):
 * [JetStream](http://browserbench.org/JetStream/)
   * Firefox 45 (aarch32) on Dragon Board 410c: 18.464
+    * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド):
 
 #### asm.js ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
