@@ -204,6 +204,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 * [SunSpider (Smaller is Faster)](https://www2.webkit.org/perf/sunspider/sunspider.html)
   * Firefox 45 (aarch32) on Dragon Board 410c: 1336.9ms
+    * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド): 1239.0ms
+    * 参考: Chromium 56 for Android (aarch64) on Dragon Board 410c: 1716.1ms
   * Firefox 45 on SABRE: 1873.9ms
   * Chromium 40 on SABRE: 2424.9ms
 * [Octan 2.0](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
