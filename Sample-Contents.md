@@ -208,16 +208,21 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
     * 参考: Chromium 56 for Android (aarch64) on Dragon Board 410c: 1716.1ms
   * Firefox 45 on SABRE: 1873.9ms
   * Chromium 40 on SABRE: 2424.9ms
-* [Octan 2.0](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
+* [Octan 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
   * Firefox 45 (aarch32) on Dragon Board 410c: 2830
-* [Octan (Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
+    * 参考: Chromium 56 for Android (aarch64) on Dragon Board 410c: 2672
+* [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
   * Firefox 45 on SABRE: 2325
   * Chromium 40 on SABRE: CRASH
 * [Kraken (Smaller is Better)](http://krakenbenchmark.mozilla.org/)
   * Firefox 45 (aarch32) on Dragon Board 410c: 13031.2ms
   * Firefox 45 on SABRE: 16920.9ms
   * Chromium 40 on SABRE: 17495.6ms
-* [JetStream](http://browserbench.org/JetStream/) (組込ボードでのベンチには重すぎる)
+* [MotionMark](http://browserbench.org/MotionMark/)
+  * Firefox 45 (aarch32) on Dragon Board 410c: 
+* [Speedometer](http://browserbench.org/MotionMark/)
+  * Firefox 45 (aarch32) on Dragon Board 410c: 
+* [JetStream](http://browserbench.org/JetStream/)
   * Firefox 45 (aarch32) on Dragon Board 410c: 18.464
 
 #### asm.js ベンチマーク
