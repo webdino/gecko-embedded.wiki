@@ -11,11 +11,18 @@ Dragon Board を Yocto Project の Linux に Firefox を搭載した環境で使
   * HDMI ディスプレイ、HDMI ケーブル、USB マウス、USB キーボード (開発時にはリモート接続すればこれらは不要)
   * 任意の周辺デバイス (Grove 向けには拡張ボード [96 Boards Sensors](https://www.switch-science.com/catalog/2852/) があると便利)
 
+* 開発マシン側のセットアップ
+  * ビルドイメージの書き換え: fastboot コマンドが必須、adb もあると便利です。
+  * HDMI ディスプレイでの開発: Firefox Developer Edition やエディタの他に ssh/scp コマンドなどが使えるようにしてください。
+  * リモート接続での開発: シリアルコンソールのクライアントや ssh/scp コマンドが使えるようにしてください。X11 があると便利なこともあるかも知れません。
+
 * ビルド済みイメージの取得と書き換え
   * [@naobsd さんがビルドしたイメージ](https://github.com/naobsd/oe-rpb-manifest/releases) が公開されています。
     * - ボタンを押しながら電源ボタンで Fastboot モードで起動させます。
+      * Android が起動してしまう場合には `adb reboot bootloader` で Fastboot モードに再起動させます
+    * `fastboot devices` コマンドで Fastboot モードでの起動と接続を確認します。
     * `./flashall` コマンドで bootloader を書き換えます。
-    * `fastboot flash` コマンドで boot と rootfs のイメージを書き換えます。
+    * `fastboot flash ...` コマンドで boot と rootfs のイメージを書き換えます。
     * 詳しい手順は[イメージ配布ページ](https://github.com/naobsd/oe-rpb-manifest/releases) を参照してください。
 
 * 電源のオンオフについて
@@ -57,13 +64,15 @@ HDMI ディスプレイ、マウス、キーボードを用意できない時な
   * `ssh root@10.11.12.123` のように root ユーザでボードの IP アドレスに ssh 接続します。
     * ボードの IP アドレスは事前にボード上で `ip addr` コマンドを使って確認しておいてください
     * root パスワードを設定している場合はパスワードが聞かれるので入力します
-
+  * パソコン側に X11 をインストールしていれば `ssh -X root@10.11.12.123` のようにして X11 フォワーディングが可能です。
+    * xterm などはしっかり動きますが、現状のビルドでは firefox は非常に重たいなど実用的ではありません
+    * localhost のファイルを Firefox で読み込んだ場合の表示結果確認程度なら `firefox http://localhost:3000/` のように URL を指定して起動することで表示結果を確認できます (かなり時間がかかります)。
 
 ### ファイルの送受信とサーバの起動
 開発中に頻繁に行うことになる基本操作についての説明です。
 
 * シリアルコンソールでファイルを送受信する
-  * 
+  * see http://d.hatena.ne.jp/hirose31/20060910/1157901142 etc.
 
 * scp コマンドでファイルを送受信する
   * SSH 接続が出来るようになったら scp コマンドで cp コマンド同様に簡単にファイルを転送可能です
@@ -74,16 +83,25 @@ HDMI ディスプレイ、マウス、キーボードを用意できない時な
 
 
 ### Grove デバイスを使ってみる
+Grove システムの拡張ボードやセンサーを使うことで、簡単に各種ハードウェアの制御が可能です。まずは Dragon Board に 96 Boards Sensors を連結し、必要なセンサーを接続し、あとは JavaScript から自由に制御してブラウザの HTML で書く GUI と組み合わせてください。
+
+* デバイス単体テスト
+  * 
+  * 
 
 * Hello Sensors World
-  * Dragon Board に 96 Boards Sensors を連結
-  * Grove のボタンを G1 (AB) 端子に、LED を G3 端子 (垂直、中央付近 USB ポートより) に接続
-  * Grove のジェスチャーセンサーを P8 端子 (水平、HDMI ボートの上)、OLED を P11 端子 (垂直、P8 端子の隣) に接続
-  * Node (Express) サーバ側のソースコードを scp でボードにコピー、unzip で展開
-  * Dragon Board 上で node index.js してサーバを起動
-  * パソコン側から http://10.11.12.123:3000/ に接続して各ページで動作を確認
+  * Grove のボタンを G1 (AB) 端子に、LED を G3 端子 (垂直、中央付近 USB ポートより) に接続します
+  * Grove のジェスチャーセンサーを P8 端子 (水平、HDMI ボートの上)、OLED を P11 端子 (垂直、P8 端子の隣) に接続します
+  * Node (Express) サーバ側のソースコードを scp でボードにコピー、unzip で展開します
+  * Dragon Board 上で `node index.js` コマンドを実行してサーバを起動します
+  * パソコン側から http://10.11.12.123:3000/ に接続して各ページで動作を確認します
+    * ボードでは avahi-daemon も動作しており mdns での名前解決も可能です。同一ネットワーク上に複数のボードがない環境であれば http://dragonboard-410c-32.local:3000/ などで接続することも可能瀬宇。
 
 * Web ページからハードを制御
+  * 
+  * 
+
+* Node 側のコードについて
   * 
   * 
 
