@@ -1,49 +1,79 @@
 ## Dragon Board 410c での利用について
 
-このページは Dragon Board 410c を Firefox 搭載の Yocto Linux で使う場合のメモです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照。
+このページは Dragon Board 410c を Firefox 搭載の Yocto Linux で使う場合のメモです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。
+
+
+### 事前準備、初期設定、基本操作
+Dragon Board を Yocto Project の Linux に Firefox を搭載した環境で使用するための基本です。
 
 * 開発に必要な機材
-  * Dragon Board 410c、AC アダプタ、コネクタ変換ケーブル
-  * HDMI ディスプレイ、HDMI ケーブル
-  * USB マウス、USB キーボード
-  * 任意周辺デバイス (Grove 向けには 96 Boards Sensors があると便利)
-
-* 電源オンオフ
-  * 電源オンにするには、電源ケーブルを刺してください。Firefox on Yocto Project (Linux) のイメージは電源ケーブルを挿したら自動的に起動します。
-  * 電源オフにするには、電源ケーブルを抜いてください。終了させても自動再起動するので、Firefox や Node を終了させて RAM/SD への書き込みが行われない状態で電源ケーブルを抜いてください。
+  * [Dragon Board 410c](http://www.96boards.org/product/dragonboard410c/)、AC アダプタ、コネクタ変換ケーブル
+  * HDMI ディスプレイ、HDMI ケーブル、USB マウス、USB キーボード (開発時にはリモート接続すればこれらは不要)
+  * 任意の周辺デバイス (Grove 向けには拡張ボード [96 Boards Sensors](https://www.switch-science.com/catalog/2852/) があると便利)
 
 * ビルド済みイメージの取得と書き換え
   * [@naobsd さんがビルドしたイメージ](https://github.com/naobsd/oe-rpb-manifest/releases) が公開されています。
-    * - ボタンを押しながら電源ボタンで Fastboot モードで起動させる
-    * bootloader を ./flashall で書き換え
-    * fastboot flash で boot と rootfs のイメージを書き換え
-    * 詳しい手順は[イメージ配布ページ](https://github.com/naobsd/oe-rpb-manifest/releases) を参照。
+    * - ボタンを押しながら電源ボタンで Fastboot モードで起動させます。
+    * `./flashall` コマンドで bootloader を書き換えます。
+    * `fastboot flash` コマンドで boot と rootfs のイメージを書き換えます。
+    * 詳しい手順は[イメージ配布ページ](https://github.com/naobsd/oe-rpb-manifest/releases) を参照してください。
 
-* アプリケーションの起動
-  * デスクトップの右クリックメニューから起動する。Firefox は Internet ⇒ Firefox、ターミナルは Terninals ⇒ Xterm を起動。他のアプリケーションの殆どは実際にはビルドがなくて起動できないことに注意。
+* 電源のオンオフについて
+  * 電源オンにするには、電源ケーブルを刺してください。Firefox on Yocto Project (Linux) のイメージは電源ケーブルを挿したら自動的に起動します。
+  * 電源オフにするには、電源ケーブルを抜いてください。終了させても自動再起動するので、Firefox や Node を終了させて RAM/SD への書き込みが行われない状態で電源ケーブルを抜いてください。
 
-* WiFi の設定
-  * デスクトップ右クリック ⇒ Teriminals ⇒ Xterm を起動し、nmtui コマンドを実行
-    * Activate a connection を選択、接続したい SSID を選択、パスワードを入力、Quit を選択
-  * デスクトップ右クリック ⇒ Internet ⇒ Firefox を起動して外部への接続を確認
-  * 割り当てられたアドレスは ip addr コマンドで確認できる (wlan0 の inet 行に出力される)
+* HDMI ディスプレイとマウス、キーボードを繋いで使用する
+  * 電源をオンにすると root ユーザでログインした Linux のデスクトップが表示されます。
+  * アプリケ-本はデスクトップの右クリックメニューから起動します。Firefox は Internet ⇒ Firefox、ターミナルは Terninals ⇒ Xterm を起動してください。他のアプリケーションの殆どは実際にはビルドがなくて起動できません。
 
 * Workspace の切り替え
-  * デスクトップ (マウスポインタがウィンドウ上に無い状態) で縦スクロールをすると 4 つのワークスペースが切り変わります。ホイール操作などに注意。
+  * デスクトップ (マウスポインタがウィンドウ上に無い状態) で縦スクロールをすると 4 つのワークスペースが切り変わります。ホイール操作などで意図せず切り変わることがあるので注意してください。
 
-* SSH 接続
-  * デスクトップ右クリック ⇒ Teriminals ⇒ Xterm を起動し、passwd コマンドで root パスワードを設定
-  * パソコン側から ssh root@10.11.12.123 コマンドで接続 (ボードの IP アドレスはボード側で ip addr コマンドで確認)
-  * 先ほど設定した root パスワードを入力して接続完了
+* WiFi の設定
+  * `nmtui` コマンドを実行します。
+    * Activate a connection を選択、接続したい SSID を選択、パスワードを入力、Quit を選択
+  * `ip addr` コマンドで割り当てられたアドレスを確認できます (wlan0 の inet 行に出力される)
+  * `ping github.com` コマンドや Firefox を起動するなどしてインターネットへの接続を確認してください
 
-* ファイルの転送
-  * SSH 接続が出来るようになったら scp コマンドで送受信可能
-  * 例えば scp filetocopy.zip root@10.11.12.146:~ とすることで Dragon Board の root ユーザホームディレクトリ (/home/root) にコピーされる
+* root パスワードの設定
+  * `passwd` コマンドで root ユーザのパスワードを設定すれば (初期値はパスワードなし) 他の人が勝手にログインできないようにできます。もちろん SSH 公開鍵をインストールして公開鍵認証にしても構いません。
 
-* 96 Boards Sensors について
-  * Low Speed 端子に直接ジャンパピンで各種センサーを繋ぐことも出来るが、Grove シリーズのセンサーと 96 Boards Sensors というドーターボードを買うと非常に簡単に配線できるようになります (勿論直接繋ぐ方がコストもサイズも小さいですが)
-  * 回路図は [GitHub で公開されている PDF](https://github.com/96boards/96boards-sensors/blob/master/Sensors.pdf) を参照
-  * PDF 1 ページ目が 96 Boards 側に接続している端子の配線、2 ページ目が Ardunio 互換部分の配線
+
+### デバイスへのリモート接続、ログイン
+HDMI ディスプレイ、マウス、キーボードを用意できない時などは USB や WiFi 経由でログインして操作することもできます。
+
+* USB ケーブルを使ってシリアルコンソールでログインする
+  * [96 Boards Sensors](https://www.switch-science.com/catalog/2852/) を使用している場合、拡張ボード上の Micro USB コネクタを USB シリアルコンソールとして使用できます。
+  * 拡張ボード上の Micro USB コネクタとパソコンを接続してください
+  * `ls /dev/tty.*` で tty デバイスのリストを確認 (Mac では `/dev/tty.usbserial-DACRG7O` がリストに出てくる)
+  * `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` でシリアルコンソールに接続します
+    * -s オプション指定しないと一見繋がってるけどログインプロンプトが出ません
+  * `dragonboard-410c-32 login:` のように表示されるのでログインするユーザ名を `root` と入力します
+    * root パスワードを設定している場合はパスワードが聞かれるので入力します
+  * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
+
+* WiFi を使って SSH でログインする
+  * WiFi 接続設定完了後であれば、同じ WiFi ネットワークから ssh でログインできます。
+  * `ssh root@10.11.12.123` のように root ユーザでボードの IP アドレスに ssh 接続します。
+    * ボードの IP アドレスは事前にボード上で `ip addr` コマンドを使って確認しておいてください
+    * root パスワードを設定している場合はパスワードが聞かれるので入力します
+
+
+### ファイルの送受信とサーバの起動
+開発中に頻繁に行うことになる基本操作についての説明です。
+
+* シリアルコンソールでファイルを送受信する
+  * 
+
+* scp コマンドでファイルを送受信する
+  * SSH 接続が出来るようになったら scp コマンドで cp コマンド同様に簡単にファイルを転送可能です
+  * 例えば `scp filetocopy.zip root@10.11.12.146:~` コマンドで root ユーザのホームディレクトリ (/home/root) にファイルがコピーされます。
+
+* Node の起動
+  * 端末上の Xterm、シリアルコンソール、SSH いずれであっても `node index.js` のように動作させたいスクリプトやサーバプログラムの js ファイルを引数に実行するだけです。
+
+
+### Grove デバイスを使ってみる
 
 * Hello Sensors World
   * Dragon Board に 96 Boards Sensors を連結
@@ -53,13 +83,17 @@
   * Dragon Board 上で node index.js してサーバを起動
   * パソコン側から http://10.11.12.123:3000/ に接続して各ページで動作を確認
 
-* Node サーバの起動
-  * 
-  * 
-
 * Web ページからハードを制御
   * 
   * 
+
+
+### そのほか
+
+* 96 Boards Sensors について
+  * Low Speed 端子に直接ジャンパピンで各種センサーを繋ぐことも出来るが、Grove シリーズのセンサーと 96 Boards Sensors というドーターボードを買うと非常に簡単に配線できるようになります (勿論直接繋ぐ方がコストもサイズも小さいですが)
+  * 回路図は [GitHub で公開されている PDF](https://github.com/96boards/96boards-sensors/blob/master/Sensors.pdf) を参照
+  * PDF 1 ページ目が 96 Boards 側に接続している端子の配線、2 ページ目が Ardunio 互換部分の配線
 
 * 既知の問題
   * 現時点でのビルドでは WebGL, WebRTC は使用できません
