@@ -53,9 +53,17 @@ HDMI ディスプレイ、マウス、キーボードを用意できない時な
 * USB ケーブルを使ってシリアルコンソールでログインする
   * [96 Boards Sensors](https://www.switch-science.com/catalog/2852/) を使用している場合、拡張ボード上の Micro USB コネクタを USB シリアルコンソールとして使用できます。
   * 拡張ボード上の Micro USB コネクタとパソコンを接続してください
-  * Windows の場合:
-    * ターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) などを利用します (以下 Tera Term での解説)
-    * 
+  * Windows でターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) を使用する場合:
+    * まずはドライバのインストールが必要です。
+      * [ドライバ配布ページ](http://www.ftdichip.com/Drivers/VCP.htm) から [Windows 用のデバイスドライバ](http://www.ftdichip.com/Drivers/CDM/CDM%20v2.12.24%20WHQL%20Certified.zip) をダウンロードしてください
+      * デバイスマネージャ (コントロールパネル ⇒ ハードウェアとサウンドから開けます) で FT230X 96Boards Console を右クリックしてドライバーソフトウェアの更新、コンピュータ上のドライバを選択から先ほどの ZIP ファイルを展開したディレクトリを選択してください。
+      * USB Serial Converter として認識され、同時に新しく USB Serial Port が発見されているのでそれを右クリックして同様にドライバーソフトウェアの更新をしてください。
+      * USB Serial Port が認識されポート番号 (COM3 など) が割り当てられればドライバのインストールは完了です。
+    * ttermpro.exe を起動し Serial で Port に `COM3: USB Serial Port (COM3)` などとなっているものを選択します。
+    * Setup メニューの Serial port... を開き Baud Rate を 115200 に変更します。
+    * `dragonboard-410c-32 login:` のように表示されるのでログインするユーザ名を `root` と入力します
+      * 表示されない場合は USB ケーブルを挿したままで Dragon Board を再起動 (電源ケーブル抜き差し) してください。Linux 起動プロセスのログメッセージが表示された後、ログインプロンプトが表示されます (プロセスが表示されるがプロンプトが出ない場合は一度エンターキーを押してください)。
+    * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
   * Mac の場合:
     * `ls /dev/tty.*` で tty デバイスのリストを確認 (Mac では `/dev/tty.usbserial-DACRG7O` がリストに出てくる)
     * `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` でシリアルコンソールに接続します
