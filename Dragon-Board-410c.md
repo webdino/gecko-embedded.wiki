@@ -38,9 +38,10 @@ Dragon Board を Yocto Project の Linux に Firefox を搭載した環境で使
 
 * WiFi の設定
   * `nmtui` コマンドを実行します。
-    * Activate a connection を選択、接続したい SSID を選択、パスワードを入力、Quit を選択
-  * `ip addr` コマンドで割り当てられたアドレスを確認できます (wlan0 の inet 行に出力される)
-  * `ping github.com` コマンドや Firefox を起動するなどしてインターネットへの接続を確認してください
+    * `Activate a connection` を選択、接続したい SSID を選択、パスワードを入力、Quit を選択します。
+    * ローカルネットワーク内で mdns により `dragonboard-410c-32.local` などで認識できるようになるホスト名を変更したい場合は `Set system hostname` を選択、ホスト名を書き換えて OK を選択してください。
+  * `ip addr` コマンドで割り当てられたアドレスを確認できます (wlan0 の inet 行に出力されます)。
+  * `ping github.com` コマンドや Firefox を起動するなどしてインターネットへの接続を確認してください。
 
 * root パスワードの設定
   * `passwd` コマンドで root ユーザのパスワードを設定すれば (初期値はパスワードなし) 他の人が勝手にログインできないようにできます。もちろん SSH 公開鍵をインストールして公開鍵認証にしても構いません。
@@ -52,21 +53,32 @@ HDMI ディスプレイ、マウス、キーボードを用意できない時な
 * USB ケーブルを使ってシリアルコンソールでログインする
   * [96 Boards Sensors](https://www.switch-science.com/catalog/2852/) を使用している場合、拡張ボード上の Micro USB コネクタを USB シリアルコンソールとして使用できます。
   * 拡張ボード上の Micro USB コネクタとパソコンを接続してください
-  * `ls /dev/tty.*` で tty デバイスのリストを確認 (Mac では `/dev/tty.usbserial-DACRG7O` がリストに出てくる)
-  * `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` でシリアルコンソールに接続します
-    * -s オプション指定しないと一見繋がってるけどログインプロンプトが出ません
-  * `dragonboard-410c-32 login:` のように表示されるのでログインするユーザ名を `root` と入力します
-    * root パスワードを設定している場合はパスワードが聞かれるので入力します
-  * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
+  * Windows の場合:
+    * ターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) などを利用します (以下 Tera Term での解説)
+    * 
+  * Mac の場合:
+    * `ls /dev/tty.*` で tty デバイスのリストを確認 (Mac では `/dev/tty.usbserial-DACRG7O` がリストに出てくる)
+    * `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` でシリアルコンソールに接続します
+      * -s オプション指定しないと一見繋がってるけどログインプロンプトが出ません
+    * `dragonboard-410c-32 login:` のように表示されるのでログインするユーザ名を `root` と入力します
+      * root パスワードを設定している場合はパスワードが聞かれるので入力します
+    * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
 
 * WiFi を使って SSH でログインする
   * WiFi 接続設定完了後であれば、同じ WiFi ネットワークから ssh でログインできます。
-  * `ssh root@10.11.12.123` のように root ユーザでボードの IP アドレスに ssh 接続します。
-    * ボードの IP アドレスは事前にボード上で `ip addr` コマンドを使って確認しておいてください
-    * root パスワードを設定している場合はパスワードが聞かれるので入力します
-  * パソコン側に X11 をインストールしていれば `ssh -X root@10.11.12.123` のようにして X11 フォワーディングが可能です。
-    * xterm などはしっかり動きますが、現状のビルドでは firefox は非常に重たいなど実用的ではありません
-    * localhost のファイルを Firefox で読み込んだ場合の表示結果確認程度なら `firefox http://localhost:3000/` のように URL を指定して起動することで表示結果を確認できます (かなり時間がかかります)。
+  * コマンドラインを使用する場合 (Windows で MSYS や Cygwin を使っていたり Mac/Linux の場合)
+    * `ssh root@10.11.12.123` のように root ユーザでボードの IP アドレスに ssh 接続します。
+      * ボードの IP アドレスは事前にボード上で `ip addr` コマンドを使って確認しておいてください
+      * root パスワードを設定している場合はパスワードが聞かれるので入力します
+    * パソコン側に X11 をインストールしていれば `ssh -X root@10.11.12.123` のようにして X11 フォワーディングが可能です。
+      * xterm などはしっかり動きますが、現状のビルドでは firefox は非常に重たいなど実用的ではありません
+      * localhost のファイルを Firefox で読み込んだ場合の表示結果確認程度なら `firefox http://localhost:3000/` のように URL を指定して起動することで表示結果を確認できます (かなり時間がかかります)。
+  * Windows でターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) を使用する場合:
+    * ttermpro.exe を起動し TCP/IP の Host にボードの IP アドレスを入力します。
+      * Service が SSH になっていることを確認してください
+    * 初回は SECURITY WARNING としてサーバホストのフィンガープリントが表示されますので Continue してください
+    * ユーザ名とパスワード (設定している場合) を入力して OK をクリックします。
+    * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です
 
 ### ファイルの送受信とサーバの起動
 開発中に頻繁に行うことになる基本操作についての説明です。
