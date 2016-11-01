@@ -105,25 +105,31 @@ HDMI ディスプレイ、マウス、キーボードを用意できない時な
 ### Grove デバイスを使ってみる
 Grove システムの拡張ボードやセンサーを使うことで、簡単に各種ハードウェアの制御が可能です。まずは Dragon Board に 96 Boards Sensors を連結し、必要なセンサーを接続し、あとは JavaScript から自由に制御してブラウザの HTML で書く GUI と組み合わせてください。
 
-* デバイス単体テスト
-  * 
-  * 
+* はじめに
+  * サンプルスクリプト集は [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts/) リポジトリの [grove-samples ディレクトリ](https://github.com/mozilla-japan/gecko-embedded-scripts/tree/master/grove-samples) に入っています。
+  * git clone などするか、[リポジトリをまとめて ZIP としてダウンロード](https://github.com/mozilla-japan/gecko-embedded-scripts/archive/master.zip)してください。
+  * ZIP ファイルを scp などでボードに転送、ボード上で unzip するか、scp で grove-samples ディレクトリをボードに転送してください。
+  * あとはボード上で grove-samples のディレクトリに移動し、Grove デバイスを接続した上で `node index.js` や `node test/gpio-input.js` などとテスト用のスクリプトを起動します。
+
+* デバイステスト
+  * test/button-led.js
+    * GPIO 端子のボタンを押すと GPIO 端子の LED が光るテストコードです
+  * gesture-oled.js
+    * I2C 端子のジェスチャーセンサーに応じて GPIO 端子の LED が光るテストコードです
+  * test/gpio-input.js
+    * GPIO 端子の入力値をループ出力するテストコードです
+  * test/gpio-output.js
+    * GPIO 端子の出力をオンオフ繰り返すテストコードです
 
 * Hello Sensors World
-  * Grove のボタンを G1 (AB) 端子に、LED を G3 端子 (垂直、中央付近 USB ポートより) に接続します
+  * Grove の LED を G2 (EF) 端子 (垂直、中央付近 USB ポート上)に、ボタンを G3 端子 (垂直、中央付近 USB ポートより) に接続します
   * Grove のジェスチャーセンサーを P8 端子 (水平、HDMI ボートの上)、OLED を P11 端子 (垂直、P8 端子の隣) に接続します
   * Node (Express) サーバ側のソースコードを scp でボードにコピー、unzip で展開します
   * Dragon Board 上で `node index.js` コマンドを実行してサーバを起動します
   * パソコン側から http://10.11.12.123:3000/ に接続して各ページで動作を確認します
     * ボードでは avahi-daemon も動作しており mdns での名前解決も可能です。同一ネットワーク上に複数のボードがない環境であれば http://dragonboard-410c-32.local:3000/ などで接続することも可能瀬宇。
 
-* Web ページからハードを制御
-  * 
-  * 
 
-* Node 側のコードについて
-  * 
-  * 
 
 
 ### そのほか
