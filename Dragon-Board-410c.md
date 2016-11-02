@@ -1,6 +1,63 @@
 ## Dragon Board 410c メモ
 
-このページは Dragon Board 410c を Firefox 搭載の Yocto Linux で使う場合のメモです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。基本操作については [WoT チュートリアル](Dragon-Board-410c-WoT-Tutorial) の冒頭部分も参考にしてください。
+このページは Dragon Board 410c を Firefox 搭載の Yocto Linux で使うためのメモです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。基本操作については [WoT チュートリアル](Dragon-Board-410c-WoT-Tutorial) も参考にしてください。
+
+
+## Dragon Board の OS イメージ書き換え
+出荷時に Dragon Board には Android OS が搭載されていますが、これを Yocto の Linux 環境に書き換えます。 [@naobsd さんがビルドしたイメージ](https://github.com/naobsd/oe-rpb-manifest/releases) をダウンロードして、次の手順で OS イメージを書き換えます (イメージ配布ページの記載で理解できる人はそちらを読んでこのセクションでの詳細説明はスキップしてください)。
+
+この作業を行う場合 fastboot コマンドが使える環境、一般的には Android SDK がインストールされているマシンと micro USB ケーブルが必要です。
+
+### Fastboot モードで起動
+OS イメージを書き換えるにはまず Dragon Board を Fastboot モードで起動させます。
+
+* Dragon Board の micro USB 端子をパソコンに繋ぎます
+* Dragon Board の HDMI 端子を HDMI ディスプレイに繋ぎます
+* - ボタンを押しながら電源ボタンを押し、Dragon Board を Fastboot モードで起動させます
+  * HDMI ディスプレイに Android の起動画面が出てしまう場合、Fastboot ではなく通常モードで起動されています。その場合は `adb reboot bootloader` コマンドで Fastboot モードに切り替えて再起動させます
+* `fastboot devices` コマンドで Fastboot モードでの起動と接続を確認します
+  * 次のように認識したデバイスが表示されれば問題ありません
+
+    ```
+    bbd22d18	fastboot
+    ```
+  * 何も出力されない場合、通常モードで Android が起動していないか `adb devices` コマンドで確認できます
+    * Android が起動している場合、次のようにデバイス一覧に表示されます。その場合は `adb reboot bootloader` コマンドで Fastboot モードに切り替えて再起動させます
+
+      ```
+      List of devices attached
+      bbd22d18	device
+      ```
+    * List of devices attached の行しか表示されない場合、Dragon Board を認識できていません。micro USB ケーブルが充電専用 (通信できないもの) ではないか確認してください。
+
+### OS イメージを書き換え
+[@naobsd さんがビルドしたイメージ](https://github.com/naobsd/oe-rpb-manifest/releases) をダウンロードし、同梱されているスクリプトと fastboot コマンドを使用して OS イメージを書き換えます
+
+* rpb-desktop-image-dragonboard-410c-32.zip を展開
+
+  ```
+  unzip rpb-desktop-image-dragonboard-410c-32.zip
+  cd rpb-desktop-image-dragonboard-410c-32
+  ```
+* dragonboard410c_bootloader_emmc_linux-72.zip を展開
+
+  ```
+  unzip dragonboard410c_bootloader_emmc_linux-72.zip
+  cd dragonboard410c_bootloader_emmc_linux-72
+  ```
+* 同梱されているスクリプトで OS イメージを書き換え
+
+  ```
+  ./flashall
+  cd ..
+  ```
+* fastboot コマンドで boot と rootfs のイメージを書き換え
+
+  ```
+  fastboot flash boot boot-Image--4.4-r0-dragonboard-410c-20160920202827-22-22.img
+  fastboot flash rootfs rpb-desktop-image-dragonboard-410c-32.img
+  ```
+
 
 ### 初期設定
 右クリックメニューから Terminals ⇒ Xterm を起動してターミナルで初期設定を行います。
