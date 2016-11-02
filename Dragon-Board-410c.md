@@ -1,40 +1,8 @@
-## Dragon Board 410c での利用について
+## Dragon Board 410c メモ
 
-このページは Dragon Board 410c を Firefox 搭載の Yocto Linux で使う場合のメモです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。
+このページは Dragon Board 410c を Firefox 搭載の Yocto Linux で使う場合のメモです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。基本操作については [WoT チュートリアル](Dragon-Board-410c-WoT-Tutorial) の冒頭部分も参考にしてください。
 
-
-### 事前準備、初期設定、基本操作
-Dragon Board を Yocto Project の Linux に Firefox を搭載した環境で使用するための基本です。
-
-* 開発に必要な機材
-  * [Dragon Board 410c](http://www.96boards.org/product/dragonboard410c/)、AC アダプタ、コネクタ変換ケーブル
-  * HDMI ディスプレイ、HDMI ケーブル、USB マウス、USB キーボード (開発時にはリモート接続すればこれらは不要)
-  * 任意の周辺デバイス (Grove 向けには拡張ボード [96 Boards Sensors](https://www.switch-science.com/catalog/2852/) があると便利)
-
-* 開発マシン側のセットアップ
-  * ビルドイメージの書き換え: fastboot コマンドが必須、adb もあると便利です。
-  * HDMI ディスプレイでの開発: Firefox Developer Edition やエディタの他に ssh/scp コマンドなどが使えるようにしてください。
-  * リモート接続での開発: シリアルコンソールのクライアントや ssh/scp コマンドが使えるようにしてください。X11 があると便利なこともあるかも知れません。
-
-* ビルド済みイメージの取得と書き換え
-  * [@naobsd さんがビルドしたイメージ](https://github.com/naobsd/oe-rpb-manifest/releases) が公開されています。
-    * - ボタンを押しながら電源ボタンで Fastboot モードで起動させます。
-      * Android が起動してしまう場合には `adb reboot bootloader` で Fastboot モードに再起動させます
-    * `fastboot devices` コマンドで Fastboot モードでの起動と接続を確認します。
-    * `./flashall` コマンドで bootloader を書き換えます。
-    * `fastboot flash ...` コマンドで boot と rootfs のイメージを書き換えます。
-    * 詳しい手順は[イメージ配布ページ](https://github.com/naobsd/oe-rpb-manifest/releases) を参照してください。
-
-* 電源のオンオフについて
-  * 電源オンにするには、電源ケーブルを刺してください。Firefox on Yocto Project (Linux) のイメージは電源ケーブルを挿したら自動的に起動します。
-  * 電源オフにするには、電源ケーブルを抜いてください。終了させても自動再起動するので、Firefox や Node を終了させて RAM/SD への書き込みが行われない状態で電源ケーブルを抜いてください。
-
-* HDMI ディスプレイとマウス、キーボードを繋いで使用する
-  * 電源をオンにすると root ユーザでログインした Linux のデスクトップが表示されます。
-  * アプリケ-本はデスクトップの右クリックメニューから起動します。Firefox は Internet ⇒ Firefox、ターミナルは Terninals ⇒ Xterm を起動してください。他のアプリケーションの殆どは実際にはビルドがなくて起動できません。
-
-* Workspace の切り替え
-  * デスクトップ (マウスポインタがウィンドウ上に無い状態) で縦スクロールをすると 4 つのワークスペースが切り変わります。ホイール操作などで意図せず切り変わることがあるので注意してください。
+### 初期セットアップ
 
 * WiFi の設定
   * `nmtui` コマンドを実行します。
@@ -127,9 +95,7 @@ Grove システムの拡張ボードやセンサーを使うことで、簡単�
   * Node (Express) サーバ側のソースコードを scp でボードにコピー、unzip で展開します
   * Dragon Board 上で `node index.js` コマンドを実行してサーバを起動します
   * パソコン側から http://10.11.12.123:3000/ に接続して各ページで動作を確認します
-    * ボードでは avahi-daemon も動作しており mdns での名前解決も可能です。同一ネットワーク上に複数のボードがない環境であれば http://dragonboard-410c-32.local:3000/ などで接続することも可能瀬宇。
-
-
+    * ボードでは avahi-daemon も動作しており mdns での名前解決も可能です。同一ネットワーク上に複数のボードがない環境であれば http://dragonboard-410c-32.local:3000/ などで接続することも可能です。
 
 
 ### そのほか
@@ -137,7 +103,7 @@ Grove システムの拡張ボードやセンサーを使うことで、簡単�
 * 96 Boards Sensors について
   * Low Speed 端子に直接ジャンパピンで各種センサーを繋ぐことも出来るが、Grove シリーズのセンサーと 96 Boards Sensors というドーターボードを買うと非常に簡単に配線できるようになります (勿論直接繋ぐ方がコストもサイズも小さいですが)
   * 回路図は [GitHub で公開されている PDF](https://github.com/96boards/96boards-sensors/blob/master/Sensors.pdf) を参照
-  * PDF 1 ページ目が 96 Boards 側に接続している端子の配線、2 ページ目が Ardunio 互換部分の配線
+  * PDF 1 ページ目が 96 Boards 側に接続している端子の配線、2 ページ目が Arduino 互換部分の配線
 
 * 既知の問題
   * 現時点でのビルドでは WebGL, WebRTC は使用できません
