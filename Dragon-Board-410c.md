@@ -2,7 +2,8 @@
 
 このページは Dragon Board 410c を Firefox 搭載の Yocto Linux で使う場合のメモです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。基本操作については [WoT チュートリアル](Dragon-Board-410c-WoT-Tutorial) の冒頭部分も参考にしてください。
 
-### 初期セットアップ
+### 初期設定
+右クリックメニューから Terminals ⇒ Xterm を起動してターミナルで初期設定を行います。
 
 * WiFi の設定
   * `nmtui` コマンドを実行します。
@@ -90,7 +91,7 @@ Grove システムの拡張ボードやセンサーを使うことで、簡単�
     * GPIO 端子の出力をオンオフ繰り返すテストコードです
 
 * Hello Sensors World
-  * Grove の LED を G2 (EF) 端子 (垂直、中央付近 USB ポート上)に、ボタンを G3 端子 (垂直、中央付近 USB ポートより) に接続します
+  * Grove の LED を G2 (EF) 端子 (水平、中央付近 USB ポート上)に、ボタンを G3 端子 (垂直、中央付近 USB ポートより) に接続します
   * Grove のジェスチャーセンサーを P8 端子 (水平、HDMI ボートの上)、OLED を P11 端子 (垂直、P8 端子の隣) に接続します
   * Node (Express) サーバ側のソースコードを scp でボードにコピー、unzip で展開します
   * Dragon Board 上で `node index.js` コマンドを実行してサーバを起動します
