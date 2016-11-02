@@ -31,7 +31,7 @@ Project GEM (Gecko Embedded) で対象としている、ブラウザ技術だけ
   * 充電専用のケーブルと間違えないように注意してください
 
 ## 事前準備 
-Dragon Board は出荷時に Android OS が搭載されていますが、本チュートリアルでは Yocto Linux のビルドに書き換えたものを使用します。[Dragon Board 410c のメモ](https://github.com/mozilla-japan/gecko-embedded/wiki/Dragon-Board-410c] ページ記載の [OS イメージ書き換え手順](https://github.com/mozilla-japan/gecko-embedded/wiki/Dragon-Board-410c#dragon-board-%E3%81%AE-os-%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E6%9B%B8%E3%81%8D%E6%8F%9B%E3%81%88) に従って事前に書き換えます。
+Dragon Board は出荷時に Android OS が搭載されていますが、本チュートリアルでは Yocto Linux のビルドに書き換えたものを使用します。[Dragon Board 410c のメモ](https://github.com/mozilla-japan/gecko-embedded/wiki/Dragon-Board-410c) ページ記載の [OS イメージ書き換え手順](https://github.com/mozilla-japan/gecko-embedded/wiki/Dragon-Board-410c#dragon-board-%E3%81%AE-os-%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E6%9B%B8%E3%81%8D%E6%8F%9B%E3%81%88) に従って事前に書き換えます。
 
 
 ## 基本操作
