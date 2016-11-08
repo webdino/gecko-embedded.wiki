@@ -211,12 +211,6 @@ Windows で MSYS や Cygwin を使っていたり Mac/Linux 環境でコマン�
   * Dragon Board の root ユーザにパスワードを設定している場合はパスワードを聞かれるので入力します
   * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
 
-### SSH で X11 フォワーディングを使用する (参考)
-パソコン側に X11 をインストールしていれば `ssh -X root@10.11.12.123` のようにして X11 フォワーディングが可能ですが、現状のビルドではあまり実用的に使えないので注意してください。
-
-* xterm などはしっかり動きますが、現状のビルドでは firefox は非常に重たいなど実用的ではありません
-* localhost のファイルを Firefox で読み込んだ場合の表示結果確認程度なら `firefox http://localhost:3000/` のように URL を指定して起動することで表示結果を確認できます (但しかなり時間がかかります)。
-
 ### SSH で Dragon Board に接続する (Tera Term を使う場合)
 Windows でターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) を使用する場合です。
 
@@ -233,14 +227,30 @@ Windows でターミナルエミュレータ [Tera Term](https://ja.osdn.net/pro
 
 ### WiFi 経由で scp を使って転送する場合 (推奨)
 
-### USB ケーブルのシリアルコンソールで転送する場合
+* サンプルスクリプト集は [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts/) リポジトリの [grove-samples ディレクトリ](https://github.com/mozilla-japan/gecko-embedded-scripts/tree/master/grove-samples) に入っています。
+* [リポジトリをまとめて ZIP としてダウンロード](https://github.com/mozilla-japan/gecko-embedded-scripts/archive/master.zip)してください。(git clone する場合、ZIP にまとめるか以下のファイル転送を単一ファイルではなくディレクトリ全体のコピーとしてください)
+* パソコンで新しいターミナルウィンドウまたはタブを起動してください。Dragon Board のシェルにシリアルコンソールや SSH で接続しているターミナルではありません。
+* `scp gecko-embedded-scripts-master.zip root@192.168.11.3:~` コマンドで ZIP ファイルをパソコンから Dragon Board のホームディレクトリに転送します。
+  * scp コマンドは cp コマンド同様にコピー元とコピー先を引数に取りますが、ファイルパスの前に `root@192.168.11.3:` のように、リモートサーバのユーザ名と IP アドレスと `:` を付けることで、ローカルマシンでは無くリモートサーバ上のファイルやディレクトリを指定できます。この例の場合コピー先のディレクトリは `~` つまりホームディレクトリを指定しています。
 
+  ```
+  $ scp gecko-embedded-scripts-master.zip root@192.168.11.3:~
+  gecko-embedded-scripts-master.zip          100% 9802     9.6KB/s   00:00
+  ```
+
+
+### USB ケーブルのシリアルコンソールで転送する場合
+micro USB ケーブルでのシリアルコンソール接続でもファイルの転送は可能です。但しここでは説明を省略します。WiFi 接続が使えない場合などは例えば http://d.hatena.ne.jp/hirose31/20060910/1157901142 などの説明を参考にしてください。
 
 ## Dragon Board 上で Node を動かす
 
 ### サンプルスクリプトを展開する
 
+
+
 ### node module のインストール
+
+
 
 ### node サーバの起動 (index.js)
 
