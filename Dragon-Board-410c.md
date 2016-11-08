@@ -128,14 +128,14 @@ HDMI ディスプレイ、マウス、キーボードを用意できない時な
   * 端末上の Xterm、シリアルコンソール、SSH いずれであっても `node index.js` のように動作させたいスクリプトやサーバプログラムの js ファイルを引数に実行するだけです。
 
 
-## Grove デバイスを使ってみる
+## Grove モジュールを使ってみる
 Grove システムの拡張ボードやセンサーを使うことで、簡単に各種ハードウェアの制御が可能です。まずは Dragon Board に 96 Boards Sensors を連結し、必要なセンサーを接続し、あとは JavaScript から自由に制御してブラウザの HTML で書く GUI と組み合わせてください。
 
 * はじめに
   * サンプルスクリプト集は [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts/) リポジトリの [grove-samples ディレクトリ](https://github.com/mozilla-japan/gecko-embedded-scripts/tree/master/grove-samples) に入っています。
   * git clone などするか、[リポジトリをまとめて ZIP としてダウンロード](https://github.com/mozilla-japan/gecko-embedded-scripts/archive/master.zip)してください。
   * ZIP ファイルを scp などでボードに転送、ボード上で unzip するか、scp で grove-samples ディレクトリをボードに転送してください。
-  * あとはボード上で grove-samples のディレクトリに移動し、Grove デバイスを接続した上で `node index.js` や `node test/gpio-input.js` などとテスト用のスクリプトを起動します。
+  * あとはボード上で grove-samples のディレクトリに移動し、Grove モジュールを接続した上で `node index.js` や `node test/gpio-input.js` などとテスト用のスクリプトを起動します。
 
 * デバイステスト
   * test/button-led.js
@@ -166,7 +166,7 @@ Grove システムの拡張ボードやセンサーを使うことで、簡単�
   * 現時点でのビルドでは WebGL, WebRTC は使用できません
   * node モジュールの追加インストールは出来ないことがあります (ボード上でコンパイルできない)
 
-* 動作確認＆サンプルコードのある Grove デバイス
+* 動作確認＆サンプルコードのある Grove モジュール
   * GPIO
     * [Button](https://www.switch-science.com/catalog/801/)
     * [LED](https://www.switch-science.com/catalog/1254/)
