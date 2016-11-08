@@ -48,8 +48,8 @@ Dragon Board は出荷時に Android OS が搭載されていますが、本チ�
   * 電源オンにするには、AC アダプタの電源ケーブルを刺してください。Firefox on Yocto Project (Linux) のイメージではケーブルを挿したら自動的に起動します。
   * 電源オフにするには、AC アダプタの電源ケーブルを抜いてください。終了させても自動再起動するので、Firefox や Node を終了させて RAM/SD への書き込みが行われない状態でケーブルを抜いてください。
 
-### シリアルコンソールや WiFi 経由でリモートログインする場合
-* ログインプロンプトでは root ユーザを指定して起動してください。簡単のため全て root で動作させます。
+### シリアルコンソールや SSH でリモートログインする場合
+* micro USB ケーブルを使ってシリアルコンソールからログインする場合や、WiFi 経由で SSH を使ってログインする場合、`dragonboard-410c-32 login:` の用に表示されるログインプロンプトでは root ユーザを指定して起動してください。セキュリティ上は良くない設定ですが、今回は簡単のため全て root で動作させます。
 
 ### ディスプレイ、キーボード、マウスを繋いで使用する場合
 * 電源をオンにすると root ユーザでログインした Linux のデスクトップが表示されます。
@@ -80,7 +80,7 @@ Dragon Board に Grove の拡張ボードを載せ、使いたいモジュール
 
 
 ## 開発マシン側の準備
-シリアルコンソールのクライアントと ssh/scp コマンドが使えるように準備します。
+micro USB ケーブルや WiFi 経由で Dragon Board のシェルにログインできるようにするため、シリアルコンソールのクライアントと ssh/scp コマンドが使えるように準備します。[ssh コマンド](http://www.atmarkit.co.jp/ait/articles/1503/23/news004.html) は安全に端末のシェル (ターミナル) にログインするために使い、[scp コマンド](http://www.atmarkit.co.jp/ait/articles/1505/13/news006.html) は SSH を利用して cp コマンドのように端末間でのファイル転送を行うために使うコマンドです。
 
 * macOS
   * OS 標準の cu コマンド、ssh/scp コマンドを使用します。インストールが必要なものはありません
@@ -91,7 +91,7 @@ Dragon Board に Grove の拡張ボードを載せ、使いたいモジュール
   * シリアルコンソールのドライバをインストールしてください
     * [ドライバ配布ページ](http://www.ftdichip.com/Drivers/VCP.htm) から [Windows 用のデバイスドライバ](http://www.ftdichip.com/Drivers/CDM/CDM%20v2.12.24%20WHQL%20Certified.zip) をダウンロードしてください
     * Dragon Board に 96 Boards Sensors を搭載して電源を入れてください
-    * 96 Boards Sensors の micro USB 端子とパソコンを接続してください
+    * 96 Boards Sensors の micro USB 端子 (拡張ボードの方) とパソコンを接続してください
     * 新しいデバイスが検出しドライバをインストールするウィザードが表示されたら、コンピュータ上のドライバを選択してインストールする方を選択し、先ほどの ZIP ファイルを展開したディレクトリを選択してください
       * ウィザードが表示されない場合や閉じてしまった場合、デバイスマネージャ (コントロールパネル ⇒ ハードウェアとサウンドから開けます) で FT230X 96Boards Console を右クリックしてドライバーソフトウェアの更新、コンピュータ上のドライバを選択から先ほどの ZIP ファイルを展開したディレクトリを選択してください。
     * USB Serial Converter として認識され、同時に新しく USB Serial Port が発見されます。それを右クリックし、同様にドライバーソフトウェアの更新をしてください。
@@ -99,13 +99,13 @@ Dragon Board に Grove の拡張ボードを載せ、使いたいモジュール
 
 
 ## Dragon Board のターミナルに接続
-まずはターミナルに接続してコマンドラインでボードの操作ができるようにします。
+まずはターミナルに接続してコマンドラインシェルでボードの操作をできるようにします。
 
-### ディスプレイがある場合
-右クリックメニューから Terminals ⇒ Xterm を起動します。以上、終わり。
+### ボード単体でターミナルに接続 (ディスプレイがある場合)
+HDMI ディスプレイを繋いでいる場合、タスクバーなどが無いシンプルなデスクトップですが通常の Linux にログインしている状態と同じです (電源を入れると自動的に root ユーザとしてログインします)。マウスの右クリックメニューから Terminals ⇒ Xterm を起動します。
 
-### ディスプレイがない場合
-96 Boards Sensors の micro USB コネクタとパソコンを繋ぐと USB シリアルコンソールとして使用できます。
+### USB シリアルコンソールでターミナルに接続 (ディスプレイがない場合)
+96 Boards Sensors の micro USB コネクタとパソコンを繋ぐと USB シリアルコンソールとして使用できます。Dragon Board 本体の micro USB 端子はシリアルコンソールとして使用できません。96 Boards Sensors が無い場合は既に WiFi 設定が完了していて SSH 接続出来るか HDMI ディスプレイを使って直接操作できる必要があります。
 
 * 96 Boards Sensors の Micro USB コネクタとパソコンを接続してください
   * 拡張ボード側です。Dragon Board 側の micro USB はシリアルコンソールとしては利用できません
@@ -113,39 +113,139 @@ Dragon Board に Grove の拡張ボードを載せ、使いたいモジュール
   * ttermpro.exe を起動し Serial で Port に `COM3: USB Serial Port (COM3)` などとなっているものを選択します。
   * Setup メニューの Serial port... を開き Baud Rate を 115200 に変更します。
   * `dragonboard-410c-32 login:` のように表示されるのでログインするユーザ名を `root` と入力します
-    * 表示されない場合は USB ケーブルを挿したままで Dragon Board を再起動 (電源ケーブル抜き差し) してください。Linux 起動プロセスのログメッセージが表示された後、ログインプロンプトが表示されます (プロセスが表示されるがプロンプトが出ない場合は一度エンターキーを押してください)。
+    * 表示されない場合は USB ケーブルを挿したままで Dragon Board を再起動 (電源ケーブル抜き差し) してください。Linux 起動プロセスのログメッセージが表示された後、ログインプロンプトが表示されます (プロセスが表示されるがプロンプトが出ない場合は一度エンターキーを押すと表示されることがあります)。
   * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
 * Mac の場合:
-  * `ls /dev/tty.*` で tty デバイスのリストを確認 (Mac では `/dev/tty.usbserial-DACRG7O` がリストに出てくる)
-  * `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` でシリアルコンソールに接続します
+  * `ls /dev/tty.*` で tty デバイスのリストを確認
+    * Mac では `/dev/tty.usbserial-DACRG7O` などがリストに出てきますが、この値はマシンによって異なります。各自の端末で実際に表示された tty デバイス名を使用してください。
+  * `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` のように通信速度を 115200 ボー、デバイス名を先ほどのパスで指定してシリアルコンソールに接続します
     * -s オプションで通信速度を指定しないと一見繋がってるように見えても正しく通信できません
+  * `Password:` というプロンプトが表示されるため Mac のログイン時に使用しているパスワードを入力してください。
+    * このコマンドの実行には Mac の管理者権限が必要であり `sudo` コマンドを使用するため Mac の管理権限を持つユーザのパスワード入力が求められます。
   * `dragonboard-410c-32 login:` のように表示されるのでログインするユーザ名を `root` と入力します
   * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
 
 
 ## Dragon Board の初期設定
+まずは WiFi に接続して IP アドレスを確認します。
 
 ### WiFi に接続する
+nmtui コマンドを使って WiFi に接続します。WiFi ネットワークは SSID が公開されており、接続している端末間での通信のフィルタリングがされていないものを用意してください。スマートフォンでテザリングしてそのネットワークに接続しても構いません。
+
+* (上記手順で Dragon Board のターミナルに接続します)
+* `nmtui` コマンドを実行します。テキストベースの GUI で簡単に WiFi に接続できます。
+* `Activate a connection` を選択、接続したい SSID を選択します。
+* `Authentication required by wireless network` ダイアログで WiFi ネットワークのパスワードを入力、Quit を選択します。
+* `nmcli device status` コマンドで接続しているネットワーク一覧を確認できます。wlan0 の STATE が connected になっていれば接続完了です。
+
+  ```
+  root@dragonboard-410c-32:~# nmcli device status
+  DEVICE  TYPE      STATE      CONNECTION
+  wlan0   wifi      connected  mozilla1
+  lo      loopback  unmanaged  --
+  sit0    sit       unmanaged  --
+  ```
+
+* 実際に外部ネットワークへの接続を確認したい場合は `ping github.com` などのコマンドで疎通確認してください。
+
 
 ### IP アドレスを確認する
+* `ip addr` コマンドを実行してください。次のように IP ネットワーク情報が表示されるので、WiFi ネットワーク (wlan0) の IPv4 アドレス (inet の値) を読み取ります。以下の出力例の場合では `192.168.11.3` の部分です。それに続く `/24` などの部分はサブネットマスク、`brd 192.168.11.255` などはブロードキャストアドレスです。
+
+   ```
+  root@dragonboard-410c-32:~# ip addr
+  1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue qlen 1
+      link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+      inet 127.0.0.1/8 scope host lo
+         valid_lft forever preferred_lft forever
+      inet6 ::1/128 scope host
+         valid_lft forever preferred_lft forever
+  2: sit0@NONE: <NOARP> mtu 1480 qdisc noop qlen 1
+      link/sit 0.0.0.0 brd 0.0.0.0
+  3: wlan0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq qlen 1000
+      link/ether 02:00:27:ed:2d:20 brd ff:ff:ff:ff:ff:ff
+      inet 192.168.11.3/24 brd 192.168.11.255 scope global dynamic wlan0
+         valid_lft 172295sec preferred_lft 172295sec
+      inet6 fe80::27ff:feed:2d20/64 scope link
+         valid_lft forever preferred_lft forever
+  ```
+
+### root ユーザのパスワードを設定する (optional)
+Dragon Board を他の人と同じネットワーク (WiFi) に接続する場合、他の人が勝手に (もしくは誤って) 接続しないよう、自分のボードの root ユーザにパスワードを設定します。設定後はシリアルコンソールや SSH で接続するときにそのパスワードが求められるので注意してください。
+
+* `passwd` コマンドを実行します
+* 新しく設定するパスワードの入力が 2 回求められるため、同じパスワードを入力します。
+  ```
+  root@dragonboard-410c-32:~# passwd
+  Enter new UNIX password:
+  Retype new UNIX password:
+  passwd: password updated successfully
+  ```
 
 
-## WiFi 経由で Dragon Board に接続する
+## SSH (WiFi 経由)で Dragon Board に接続する
+パソコンから SSH コマンドを使って WiFi 経由で Dragon Board のターミナルに接続できます。両方の端末が同じネットワークに接続している必要があるので注意してください。
 
-### SSH で Dragon Board に接続する
+### Dragon Board と Mac を同じネットワークに接続する
+* 上記手順で Dragon Board を WiFi に接続します。
+* パソコン側も同じ WiFi ネットワークに接続します。
+
+### SSH で Dragon Board に接続する (コマンドライン接続する場合)
+Windows で MSYS や Cygwin を使っていたり Mac/Linux 環境でコマンドラインの ssh を使用する場合です。
+
+* パソコンで新しいターミナルウィンドウまたはタブを起動してください。Dragon Board のシェルに接続しているターミナルではありません。
+* `ssh root@192.168.11.3` のように @ の前後に Dragon Board のユーザ名と IP アドレスを指定して接続します。
+  * ボードのユーザ名は `root` です。ボードの IP アドレスは上記のように事前に Dragon Board 上で `ip addr` コマンドを使って確認します。
+* SSH 初回接続時はサーバ (ボード) 側のフィンガープリントが表示されるので `yes` と入力します。IP アドレスが変わる毎に同じ確認が表示されますが、同じ IP アドレスで 2 度目以降の接続をするときには表示されません。
+
+  ```
+  $ ssh root@192.168.11.3
+  The authenticity of host '192.168.11.3 (192.168.11.3)' can't be established.
+  ECDSA key fingerprint is SHA256:VIHbNtrjqWmp3iC27tZtqhAvC3ZSLQ/8GXiKuRZYnJ0.
+  Are you sure you want to continue connecting (yes/no)? yes
+  Warning: Permanently added '192.168.11.3' (ECDSA) to the list of known hosts.
+  Last login: Tue Nov  8 02:17:52 2016 from 192.168.11.2
+  root@dragonboard-410c-32:~#
+  ```
+
+  * Dragon Board の root ユーザにパスワードを設定している場合はパスワードを聞かれるので入力します
+  * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
+
+### SSH で X11 フォワーディングを使用する (参考)
+パソコン側に X11 をインストールしていれば `ssh -X root@10.11.12.123` のようにして X11 フォワーディングが可能ですが、現状のビルドではあまり実用的に使えないので注意してください。
+
+* xterm などはしっかり動きますが、現状のビルドでは firefox は非常に重たいなど実用的ではありません
+* localhost のファイルを Firefox で読み込んだ場合の表示結果確認程度なら `firefox http://localhost:3000/` のように URL を指定して起動することで表示結果を確認できます (但しかなり時間がかかります)。
+
+### SSH で Dragon Board に接続する (Tera Term を使う場合)
+Windows でターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) を使用する場合です。
+
+* ターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) をインストールしてください。
+* エクスプローラなどから ttermpro.exe を起動し TCP/IP の Host に上記で調べた Dragon Board の IP アドレスを入力します。
+* Service が SSH になっていることを確認してください
+  * 初回は SECURITY WARNING としてサーバホストのフィンガープリントが表示されますので Continue してください
+* Dragon Board 上のユーザ名 (root) とパスワード (初期設定では空。自分で設定した場合はそれ) を入力して `OK` をクリックします。
+* `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
+
 
 ## サンプルスクリプトを転送する
+パソコンから SSH (WiFi) やシリアルコンソール (USB) を使ってファイルを転送できます。
 
-### WiFi 経由で scp を使って転送する場合
+### WiFi 経由で scp を使って転送する場合 (推奨)
 
 ### USB ケーブルのシリアルコンソールで転送する場合
 
 
 ## Dragon Board 上で Node を動かす
 
+### サンプルスクリプトを展開する
+
 ### node module のインストール
 
-### 
+### node サーバの起動 (index.js)
 
 
 
+
+
+## Dragon Board 上で L チカをする
