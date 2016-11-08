@@ -246,16 +246,52 @@ micro USB ケーブルでのシリアルコンソール接続でもファイル�
 
 ### サンプルスクリプトを展開する
 
+* 前述の手順でスクリプトの ZIP ファイルが転送できたら Dragon Board のターミナルにログインします (すでに SSH もしくはシリアルコンソールでログイン済みであればそのターミナルを開きます
+* `unzip gecko-embedded-scripts-master.zip` で [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts/) リポジトリのファイルを展開します。
+* `cd gecko-embedded-scripts-master/grove-samples` で Grove を使ったサンプルスクリプトのディレクトリに移動します
+
+[サンプルスクリプトのディレクトリ](https://github.com/mozilla-japan/gecko-embedded-scripts/tree/master/grove-samples) には以下のファイルが含まれています
+
+* index.js
+  * ボタン、LED、ジェスチャーセンサー、OLCD パネルを使ったサンプルコードを動かすサーバスクリプトです。
+* package.json
+  * express など依存ライブラリを管理するためのパッケージ情報ファイルです。
+* lib/
+  * ライブラリの JavaScript ファイルを収めたディレクトリです。
+* public/
+  * index.js でホストする、localhost サーバの静的コンテンツを収めたディレクトリです。
+* test/
+  * 各デバイスのテストコードが収められたディレクトリです
+  * test/button-led.js
+    * GPIO 端子のボタンを押すと GPIO 端子の LED が光るテストコードです
+  * test/gesture-oled.js
+    * I2C 端子のジェスチャーセンサーに応じて GPIO 端子の LED が光るテストコードです
+  * test/gpio-input.js
+    * GPIO 端子の入力値をループ出力するテストコードです
+  * test/gpio-output.js
+    * GPIO 端子の出力をオンオフ繰り返すテストコードです
 
 
 ### node module のインストール
 
-
+* (上記手順で Dragon Board のターミナルに接続して grove-samples ディレクトリに移動します)
+* `npm install` コマンドを package.json ファイルの存在する grove-samples ディレクトリで実行すると、必要となる依存ライブラリが自動的にインストールされます。
 
 ### node サーバの起動 (index.js)
 
-
-
+* (上記手順で Dragon Board のターミナルに接続して grove-samples ディレクトリに移動します)
+* `node index.js` コマンドを実行すると Node サーバが起動します
+* HDMI ディスプレイを接続している場合は Dragon Board のデスクトップを右クリックして Internet ⇒ Firefox を起動して http://localhost:3000/ にアクセスすることでサーバにアクセスできます。
+* 同一ネットワークのパソコンからは http://192.168.11.3:3000/ でアクセスできるようになります。
+* ボードでは avahi-daemon も動作しており mdns での名前解決も可能です。同一ネットワーク上に複数のボードがない環境であれば http://dragonboard-410c-32.local:3000/ などで接続することも可能です。
+* ブラウザに public ディレクトの中身が表示されることを確認してください
+* Ctrl+C キーで node サーバを終了させます
 
 
 ## Dragon Board 上で L チカをする
+
+* Hello Sensors World
+  * Grove の LED を G2 (EF) 端子 (水平、中央付近 USB ポート上)に、ボタンを G3 端子 (垂直、中央付近 USB ポートより) に接続します
+  * Grove のジェスチャーセンサーを P8 端子 (水平、HDMI ボートの上)、OLED を P11 端子 (垂直、P8 端子の隣) に接続します
+  * 前述の通り Dragon Board 上で node index.js を実行し、サーバを起動させます。
+  * パソコン側から http://10.11.12.123:3000/ に接続して各ページで動作を確認します
