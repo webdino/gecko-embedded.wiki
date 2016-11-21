@@ -4,7 +4,7 @@
 
 
 ## Dragon Board の OS イメージ書き換え
-出荷時に Dragon Board には Android OS が搭載されていますが、これを Yocto の Linux 環境に書き換えます。 [@naobsd さんがビルドしたイメージ](https://github.com/naobsd/oe-rpb-manifest/releases) をダウンロードして、次の手順で OS イメージを書き換えます (イメージ配布ページの記載で理解できる人はそちらを読んでこのセクションでの詳細説明はスキップしてください)。Linaro で配布されているリファレンスとの違いは [Firefox のビルドの入れ替え](https://github.com/naobsd/oe-rpb-manifest/commit/5d0ff83f97fd7c47faa367fd808a9a8a879e57fb) と [Node や最小限のビルドツールの追加](https://github.com/naobsd/oe-rpb-manifest/commit/741ea277e09716538370c885c87f0bd5a11abc49) を行ったものです。
+出荷時に Dragon Board には Android OS が搭載されていますが、これを OpenEmbedded/Yocto の Linux 環境 (Reference Platform Build) に書き換えます。 [@naobsd さんがビルドしたイメージ](https://github.com/naobsd/oe-rpb-manifest/releases) をダウンロードして、次の手順で OS イメージを書き換えます (イメージ配布ページの記載で理解できる人はそちらを読んでこのセクションでの詳細説明はスキップしてください)。Linaro から 96 Boards 向けに提供されている[リファレンス](https://github.com/96boards/oe-rpb-manifest)との違いは [Firefox のビルドの入れ替え](https://github.com/naobsd/oe-rpb-manifest/commit/5d0ff83f97fd7c47faa367fd808a9a8a879e57fb) と [Node や最小限のビルドツールの追加](https://github.com/naobsd/oe-rpb-manifest/commit/741ea277e09716538370c885c87f0bd5a11abc49) を行ったものです。
 
 この作業を行う場合 fastboot コマンドが使える環境、一般的には Android SDK がインストールされているマシンと micro USB ケーブルが必要です。
 
