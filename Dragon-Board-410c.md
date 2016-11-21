@@ -4,7 +4,7 @@
 
 
 ## Dragon Board の OS イメージ書き換え
-出荷時に Dragon Board には Android OS が搭載されていますが、これを Yocto の Linux 環境に書き換えます。 [@naobsd さんがビルドしたイメージ](https://github.com/naobsd/oe-rpb-manifest/releases) をダウンロードして、次の手順で OS イメージを書き換えます (イメージ配布ページの記載で理解できる人はそちらを読んでこのセクションでの詳細説明はスキップしてください)。
+出荷時に Dragon Board には Android OS が搭載されていますが、これを Yocto の Linux 環境に書き換えます。 [@naobsd さんがビルドしたイメージ](https://github.com/naobsd/oe-rpb-manifest/releases) をダウンロードして、次の手順で OS イメージを書き換えます (イメージ配布ページの記載で理解できる人はそちらを読んでこのセクションでの詳細説明はスキップしてください)。Linaro で配布されているリファレンスとの違いは [Firefox のビルドの入れ替え](https://github.com/naobsd/oe-rpb-manifest/commit/5d0ff83f97fd7c47faa367fd808a9a8a879e57fb) と [Node や最小限のビルドツールの追加](https://github.com/naobsd/oe-rpb-manifest/commit/741ea277e09716538370c885c87f0bd5a11abc49) を行ったものです。
 
 この作業を行う場合 fastboot コマンドが使える環境、一般的には Android SDK がインストールされているマシンと micro USB ケーブルが必要です。
 
@@ -163,8 +163,9 @@ Grove システムの拡張ボードやセンサーを使うことで、簡単�
   * PDF 1 ページ目が 96 Boards 側に接続している端子の配線、2 ページ目が Arduino 互換部分の配線
 
 * 既知の問題
-  * 現時点でのビルドでは WebGL, WebRTC は使用できません
-  * node モジュールの追加インストールは出来ないことがあります (ボード上でコンパイルできない)
+  * 現時点での Firefox のビルドでは WebGL, WebRTC は使用できません
+  * wget コマンドは BusyBox のビルドが入っているが HTTPS (SSL/TLS) に対応していない
+  * node モジュールの追加インストールは出来ないことがあります (ボード上でコンパイルが通らないことがある)
 
 * 動作確認＆サンプルコードのある Grove モジュール
   * GPIO
