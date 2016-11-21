@@ -172,6 +172,8 @@ Grove システムの拡張ボードやセンサーを使うことで、簡単�
     * [LED](https://www.switch-science.com/catalog/1254/)
     * [Buzzer](https://www.switch-science.com/catalog/804/)
   * I2C
+    * [ADC](https://www.switch-science.com/catalog/1445/)
+      * ADC 経由で様々なアナログセンサーにも対応
     * [Gesture](https://www.switch-science.com/catalog/2645/)
     * [OLCD](https://www.switch-science.com/catalog/829/)
     * ...
