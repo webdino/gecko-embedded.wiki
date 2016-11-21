@@ -169,9 +169,12 @@ Grove システムの拡張ボードやセンサーを使うことで、簡単�
 
 * 動作確認＆サンプルコードのある Grove モジュール
   * GPIO
-    * [Button](https://www.switch-science.com/catalog/801/)
-    * [LED](https://www.switch-science.com/catalog/1254/)
-    * [Buzzer](https://www.switch-science.com/catalog/804/)
+    * Input
+      * [Button](https://www.switch-science.com/catalog/801/)
+      * [タッチセンサ](https://www.switch-science.com/catalog/811/)
+    * Output
+      * [Buzzer](https://www.switch-science.com/catalog/804/)
+      * [LED](https://www.switch-science.com/catalog/1254/)
   * I2C
     * [ADC](https://www.switch-science.com/catalog/1445/)
       * ADC 経由で様々なアナログセンサーにも対応
