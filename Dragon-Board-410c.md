@@ -175,6 +175,12 @@ Grove システムの拡張ボードやセンサーを使うことで、簡単�
   * I2C
     * [ADC](https://www.switch-science.com/catalog/1445/)
       * ADC 経由で様々なアナログセンサーにも対応
+      * [傾きセンサ](https://www.switch-science.com/catalog/803/) - 角度ではなく転倒検出など
+      * [温度センサ](https://www.switch-science.com/catalog/806/)
+      * [水分センサ](https://www.switch-science.com/catalog/814/) - 水深など
+      * [光センサ](https://www.switch-science.com/catalog/815/)
+      * [水センサ](https://www.switch-science.com/catalog/817/) - 濡れ検出 (上手く動かないかも)
+      * [赤外線反射型センサ](https://www.switch-science.com/catalog/1321/) - 黒い線の検出
     * [Gesture](https://www.switch-science.com/catalog/2645/)
     * [OLCD](https://www.switch-science.com/catalog/829/)
     * ...
