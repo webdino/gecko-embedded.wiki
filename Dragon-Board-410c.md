@@ -177,7 +177,7 @@ Grove システムの拡張ボードやセンサーを使うことで、簡単�
       * [LED](https://www.switch-science.com/catalog/1254/)
   * I2C
     * [ADC](https://www.switch-science.com/catalog/1445/)
-      * ADC 経由で様々なアナログセンサーにも対応
+      * ADC 経由で様々なアナログセンサーを利用可能。複数同時に使う場合は [I2C ハブ](https://www.switch-science.com/catalog/796/) でコネクタを増やした上でそれぞれ異なるアドレスを設定した ADC モジュールを接続する。ADC モジュールのアドレス変更について詳しくは [Seeed の製品ページ](http://wiki.seeed.cc/Grove-I2C_ADC/) を参照
       * [傾きセンサ](https://www.switch-science.com/catalog/803/) - 角度ではなく転倒検出など
       * [温度センサ](https://www.switch-science.com/catalog/806/)
       * [水分センサ](https://www.switch-science.com/catalog/814/) - 水深など
