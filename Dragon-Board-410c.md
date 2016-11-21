@@ -187,3 +187,6 @@ Grove システムの拡張ボードやセンサーを使うことで、簡単�
     * [Gesture](https://www.switch-science.com/catalog/2645/)
     * [OLCD](https://www.switch-science.com/catalog/829/)
     * ...
+* 動作確認済みの非 Grove 周辺機器
+  * GPIO
+    * [人体感知センサーモジュール HC-SR501](http://www.marutsu.co.jp/pc/i/238993/) - 駆動電圧は 4.5-20V だが出力電圧が 3.3V であるため、電源は 5V の端子に、信号は 3.3V の端子に繋ぐ必要が靇ことに注意 [モジュール解説の参考ページ](http://www.kayaba.org/pd/hc-sr501/)
