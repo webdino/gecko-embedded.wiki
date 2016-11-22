@@ -135,7 +135,16 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * CPU: ~1.9GHz Krait 300 quad core (Cortex-A15 対抗のコア)
   * GPU: Adreno 320 
   * 開発ボードは [Snapdragon 600 のページ](https://developer.qualcomm.com/hardware/snapdragon-600) を参照
-
+* Snapdragon 800
+  * CPU: ~2.3GHz Krait 400 quad-core
+  * GPU: Adreno330
+  * 開発ボードは [Dragon Board 800 のページ](https://developer.qualcomm.com/hardware/dragonboard-800) を参照
+* Snapdragon 810
+  * CPU: octa-core
+  * GPU: Adreno 430
+  * 開発ボードは [Dragon Board 800 のページ](https://developer.qualcomm.com/hardware/dragonboard-810) を参照
+* [Additional Board](https://developer.qualcomm.com/hardware/additional-snapdragon)
+  * Snapdragon 800, 810 以外にも 805, 820 などのボードがある。なお、Qualcomm の SoC は他のベンダーのものに比べて組み込みでも比較的ハイエンド向けの需要が高い (というかハイエンド向けの需要は Snapdragon に集中している)。
 
 ### Texas Instruments - Sitara シリーズ (本プロジェクト未対応)
 TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/products.page) が堅牢な ARM アプリケーション・プロセッサ製品ラインアップを提供。BeagleBoard.org と協働で BeagleBoard シリーズも展開しており開発ボードの人気と入手性も高い。
@@ -170,9 +179,12 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
 
 製品ラインとしてはエディションが 2 つに分かれており、Consumer Edition は IoT、モバイル、組み込み系、デジタルホームをターゲットに含むクレジットカードサイズ (54x85mm, Raspberry Pi とほぼ同じ) のボード、Enterprise Edition はネットワークやサーバ向けをターゲットにした mini ITX サイズのボードです。
 
+96Boards シリーズのボード向けの移植や WoT プラットフォーム開発などについては [Project Onyx](Project-Onyx) のページを参照。
+
 * [96Boards プロジェクトのアナウンス](http://www.linaro.org/blog/96boards-open-source-hardware/)
 * [96Boards についてのスイッチサイエンスの説明](https://trac.switch-science.com/wiki/96Boards)
-  * 96Boards を Grove のセンサー類と組み合わせて使う場合 [96Boards Sensors](https://www.switch-science.com/catalog/2852/) が便利。これに各種センサー類をセットにした [Starter Kit](https://www.amazon.co.jp/dp/B01EJHGVIY) もよいが、Seedstudioなどだと国内在庫がなく到着まで 2-3 週間かかることがあるので注意。
+* [96Boards mezzanine products](https://www.96boards.org/products/mezzanine/)
+  * IoT などの用途向けにインターフェイスを拡張するドーターボードを Mezzanine 製品としてラインナップしている。例えば Grove のセンサー類と組み合わせて使う場合 [96Boards Sensors](https://www.switch-science.com/catalog/2852/) が便利。これに各種センサー類をセットにした [Starter Kit](https://www.amazon.co.jp/dp/B01EJHGVIY) もありだが、販売元が Seedstudio などだと国内在庫ではなく到着まで 2-3 週間かかることがあるので注意 (急ぐ場合はキットではなく本体とセンサー類を個別に国内在庫のあるところから買う)。
 
 * **[Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)**
   * Consumer Edition (54x85mm, クレジットカードサイズ)
@@ -182,7 +194,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
   * WiFi: 802.11a/b/g/n 2.4GHz (技適通過)
   * Other: Bluetooth 4.1, GPS
   * Qualcomm Snapdragon 410 はミドルレンジスマホなどで採用されている SoC で Embedded 向けにも使えると謳われている ([代理店インタビュー記事](http://www.aps-web.jp/magazine/qualcomm/v12/)なども参照)。Qualcomm 初の 64bit SoC でもある。[Yocto のビルド手順は Linaro の該当リポジトリ](https://github.com/Linaro/documentation/blob/master/Reference-Platform/CECommon/OE.md)参照。
-  * Dragon Board 410c の入手先: [チップワンストップ](http://www.chip1stop.com/dispDetail.do?partId=ARRD-0000033) が[日本独占販売中](http://sp.chip1stop.com/dragonboard410c/), [Switch Science のページはあるが入荷見込みなし](https://www.switch-science.com/catalog/2577/) - 11000 円で販売開始、9800 円に値下げされた
+  * Dragon Board 410c の入手先: [チップワンストップ](http://www.chip1stop.com/dispDetail.do?partId=ARRD-0000033) が[日本独占販売中](http://sp.chip1stop.com/dragonboard410c/), [Switch Science のページはあるが入荷見込みなし](https://www.switch-science.com/catalog/2577/) - 11000 円で販売開始、9800 円に値下げされた (アメリカでは $75 とさらに安い)
     * AC アダプタが別売りかつプラグが日本ではあまりない仕様なので [AC アダプタ](http://www.chip1stop.com/dispDetail.do?partId=AIKO-0000007) と[変換プラグ](http://www.chip1stop.com/dispDetail.do?partId=SUEL-0000001) もセットで購入が必要な点に注意
   * 開発に関するメモは [Dragon Board 410c の個別ページ](Dragon-Board-410c)を参照してください
 
