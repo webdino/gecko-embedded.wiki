@@ -77,7 +77,7 @@ OS イメージを書き換えるにはまず Dragon Board を Fastboot モー�
 HDMI ディスプレイ、マウス、キーボードを用意できない時などは USB や WiFi 経由でログインして操作することもできます。
 
 * USB ケーブルを使ってシリアルコンソールでログインする
-  * [96 Boards Sensors](https://www.switch-science.com/catalog/2852/) を使用している場合、拡張ボード上の Micro USB コネクタを USB シリアルコンソールとして使用できます。
+  * [96 Boards Sensors](https://www.switch-science.com/catalog/2852/) を使用している場合、拡張ボード上の Micro USB コネクタを USB シリアルコンソールとして使用できます。Grove モジュールは使わないがシリアルコンソールだけ手軽に使いたい場合は [96Boards UART Adapter Board](http://www.96boards.org/product/uarts/) の方が安くて便利です。
   * 拡張ボード上の Micro USB コネクタとパソコンを接続してください
   * Windows でターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) を使用する場合:
     * まずはドライバのインストールが必要です。
