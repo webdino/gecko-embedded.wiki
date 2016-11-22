@@ -236,6 +236,7 @@ Windows でターミナルエミュレータ [Tera Term](https://ja.osdn.net/pro
 * パソコンで新しいターミナルウィンドウまたはタブを起動してください。Dragon Board のシェルにシリアルコンソールや SSH で接続しているターミナルではありません。
 * `scp gecko-embedded-scripts-master.zip root@192.168.11.3:~` コマンドで ZIP ファイルをパソコンから Dragon Board のホームディレクトリに転送します。
   * scp コマンドは cp コマンド同様にコピー元とコピー先を引数に取りますが、ファイルパスの前に `root@192.168.11.3:` のように、リモートサーバのユーザ名と IP アドレスと `:` を付けることで、ローカルマシンでは無くリモートサーバ上のファイルやディレクトリを指定できます。この例の場合コピー先のディレクトリは `~` つまりホームディレクトリを指定しています。
+  * ZIP ファイル単体では無く ZIP 展開済みもしくは git clone したフォルダをコピーしたい場合は `scp -r gecko-embedded-scripts-master/grove-samples root@192.168.11.3:~/gecko-embedded-scripts-master` のようにコピー元のファイルを含むディレクトリとコピー先のディレクトリを -r オプション付きで指定します。
 
   ```
   $ scp gecko-embedded-scripts-master.zip root@192.168.11.3:~
