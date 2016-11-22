@@ -9,17 +9,20 @@ Project GEM (Gecko Embedded) で対象としている、ブラウザ技術だけ
 
 
 ## 必要機材
-* [Dragon Board 410c](http://www.96boards.org/product/dragonboard410c/)
+* [Dragon Board 410c](http://www.96boards.org/product/dragonboard410c/) - [Chip1Stop](http://sp.chip1stop.com/dragonboard410c/)
   * [AC アダプタ](http://www.chip1stop.com/web/USA/en/dispDetail.do?partId=AIKO-0000007)
     * AC アダプタは仕様上は 12V/2A が要求されているが、このチュートリアルの範囲では [12V/1.5A のもの](https://www.switch-science.com/catalog/1410/) などでも動作します (接続デバイスが増えたりすると電力不足になる可能性があります)
   * [コネクタ変換ケーブル](http://www.chip1stop.com/web/USA/en/dispDetail.do?partId=SUEL-0000001)
-* [Grove 拡張ボード (96 Boards Sensors)](https://www.switch-science.com/catalog/2852/)
-* Grove GPIO 入力モジュール
-  * [Button](https://www.switch-science.com/catalog/801/)
+* [Grove 拡張 (Mezzanine) ボード (96 Boards Sensors)](http://www.96boards.org/product/sensors-mezzanine/) - [Switch Science](https://www.switch-science.com/catalog/2852/)
+* Grove GPIO 入力モジュール (いずれか)
+  * 本チュートリアルではボタンを使う場合で説明します。傾きセンサやタッチセンサを使う場合はボタンを押すところを傾けるとかセンサにタッチするなどと読み替えてください。
+  * [ボタン](https://www.switch-science.com/catalog/801/)
+  * [傾きセンサ](https://www.switch-science.com/catalog/803/) - 角度ではなく転倒検出など
+  * [タッチセンサ](https://www.switch-science.com/catalog/811/)
 * Grove GPIO 出力モジュール (いずれか)
+  * 本チュートリアルでは LED を使う場合で説明します。ブザーを使う場合は LED が点灯するところをブザーが鳴ると読み替えてください。
   * [LED](https://www.switch-science.com/catalog/1254/)
-  * [Buzzer](https://www.switch-science.com/catalog/804/)
-    * 本チュートリアルでは LED を使う場合で説明します。ブザーを使う場合は LED が点灯するところをブザーが鳴ると読み替えてください。
+  * [ブザー (Buzzer)](https://www.switch-science.com/catalog/804/)
 * Grove I2C 入力モジュール
   * [Gesture](https://www.switch-science.com/catalog/2645/)
 * Grove I2C 出力モジュール
@@ -45,7 +48,7 @@ Dragon Board は出荷時に Android OS が搭載されていますが、本チ�
 * 電源のオンオフについて
   * ボードの起動には AC アダプタの接続が必要です。micro USB ケーブルなどからの電源供給では起動しません。
     * 通常の AC アダプタは系の大きさが異なるため、変換ケーブルを使って接続してください。
-  * 電源オンにするには、AC アダプタの電源ケーブルを刺してください。Firefox on Yocto Project (Linux) のイメージではケーブルを挿したら自動的に起動します。
+  * 電源オンにするには、AC アダプタの電源ケーブルを刺してください。Firefox on Yocto Project (Linux) のイメージではケーブルを挿したら自動的に起動します。電源が入ると PWR, RESET などの LED が点灯します。何も LED が点灯しない場合は電源やを確認してください。
   * 電源オフにするには、AC アダプタの電源ケーブルを抜いてください。終了させても自動再起動するので、Firefox や Node を終了させて RAM/SD への書き込みが行われない状態でケーブルを抜いてください。
 
 ### シリアルコンソールや SSH でリモートログインする場合
@@ -119,6 +122,7 @@ HDMI ディスプレイを繋いでいる場合、タスクバーなどが無い
   * `ls /dev/tty.*` で tty デバイスのリストを確認
     * Mac では `/dev/tty.usbserial-DACRG7O` などがリストに出てきますが、この値はマシンによって異なります。各自の端末で実際に表示された tty デバイス名を使用してください。
   * `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` のように通信速度を 115200 ボー、デバイス名を先ほどのパスで指定してシリアルコンソールに接続します
+    * 接続出来ているかどうかに関わらず `Connected.` と表示されますが
     * -s オプションで通信速度を指定しないと一見繋がってるように見えても正しく通信できません
   * `Password:` というプロンプトが表示されるため Mac のログイン時に使用しているパスワードを入力してください。
     * このコマンドの実行には Mac の管理者権限が必要であり `sudo` コマンドを使用するため Mac の管理権限を持つユーザのパスワード入力が求められます。
@@ -291,7 +295,17 @@ micro USB ケーブルでのシリアルコンソール接続でもファイル�
 ## Dragon Board 上で L チカをする
 
 * Hello Sensors World
-  * Grove の LED を G2 (EF) 端子 (水平、中央付近 USB ポート上)に、ボタンを G3 端子 (垂直、中央付近 USB ポートより) に接続します
-  * Grove のジェスチャーセンサーを P8 端子 (水平、HDMI ボートの上)、OLED を P11 端子 (垂直、P8 端子の隣) に接続します
-  * 前述の通り Dragon Board 上で node index.js を実行し、サーバを起動させます。
+  * Grove のボタン (GPIO Input) モジュールを G3 (G pin) 端子 (垂直、中央付近 USB ポートより) に接続します。
+  * Grove の LED (GPIO Output) モジュールを G2 (E pin) 端子 (水平、中央付近 USB ポート上) に接続します。
+  * 前述の通り Dragon Board 上の grove-samples ディレクトリで `node test/button-led.js` を実行し node スクリプトを起動させます。
+  * Grove ボタンを押したら LED が点灯することを確認します。
+  * Dragon Board 上で Ctrl+C キーを押して node を停止させます。
+
+* Express を使ったサーバスクリプトの確認
+  * Grove のボタン (GPIO Input) モジュールを G3 (G pin) 端子 (垂直、中央付近 USB ポートより) に接続します。
+  * Grove の LED (GPIO Output) モジュールを G2 (E pin) 端子 (水平、中央付近 USB ポート上) に接続します。
+  * Grove のジェスチャーセンサーモジュールを P8 端子 (水平、HDMI ボートの上) に接続します。
+  * Grove の OLED モジュールを P11 端子 (垂直、P8 端子の隣) に接続します。
+  * 前述の通り Dragon Board 上の grove-samples ディレクトリで `node index.js` を実行し、node サーバを起動させます。
   * パソコン側から http://10.11.12.123:3000/ に接続して各ページで動作を確認します
+  * Dragon Board 上で Ctrl+C キーを押して node を停止させます。
