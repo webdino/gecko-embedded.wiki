@@ -24,3 +24,6 @@ Frequently asked question and answers about Project GEM (Gecko Embedded):
   * A: It depends on the devices. Some devices will use Gecko just for HMI, not connect to the Web. Some will connect only to reviewed contents made by partners of the device provider. Device makers will select appropriate frequency (from no update to every 6-8 weeks updates) and timing depending on their usage of Gecko engine.
 * Q: How about development support for device makers?
   * A: There are some companies who join the community and can support development both for initial development and long-term support. Mozilla need not support every single device makers directly. It's the eco-system we'll create with the industry and community.
+
+### Your Question
+* If you have any question, you can file new [issues](https://github.com/mozilla-japan/gecko-embedded/issues) to ask about it. Project members can answer to your question.
