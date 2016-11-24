@@ -120,43 +120,18 @@ HDMI ディスプレイ、マウス、キーボードを用意できない時な
   * see http://d.hatena.ne.jp/hirose31/20060910/1157901142 etc.
 
 * scp コマンドでファイルを送受信する
-  * SSH 接続が出来るようになったら scp コマンドで cp コマンド同様に簡単にファイルを転送可能です
-  * 例えば `scp filetocopy.zip root@10.11.12.146:~` コマンドで root ユーザのホームディレクトリ (/home/root) にファイルがコピーされます。
+  * WiFi に接続して SSH 接続が出来るようになったら scp コマンドで cp コマンド同様に簡単にファイルを転送可能です
+  * 例えば `scp filetocopy.zip root@10.11.12.146:~` コマンドで root ユーザのホームディレクトリ (/home/root) に filetocopy.zip がコピーされます。
 
 * Node の起動
-  * 端末上の Xterm、シリアルコンソール、SSH いずれであっても `node index.js` のように動作させたいスクリプトやサーバプログラムの js ファイルを引数に実行するだけです。
+  * 端末上の Xterm、シリアルコンソール、SSH いずれであっても `node index.js` のように動作させたいスクリプトやサーバプログラムの .js ファイルを引数に実行するだけです。
 
 
-## Grove モジュールを使ってみる
-Grove システムの拡張ボードやセンサーを使うことで、簡単に各種ハードウェアの制御が可能です。まずは Dragon Board に 96 Boards Sensors を連結し、必要なセンサーを接続し、あとは JavaScript から自由に制御してブラウザの HTML で書く GUI と組み合わせてください。
-
-* はじめに
-  * サンプルスクリプト集は [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts/) リポジトリの [grove-samples ディレクトリ](https://github.com/mozilla-japan/gecko-embedded-scripts/tree/master/grove-samples) に入っています。
-  * git clone などするか、[リポジトリをまとめて ZIP としてダウンロード](https://github.com/mozilla-japan/gecko-embedded-scripts/archive/master.zip)してください。
-  * ZIP ファイルを scp などでボードに転送、ボード上で unzip するか、scp で grove-samples ディレクトリをボードに転送してください。
-  * あとはボード上で grove-samples のディレクトリに移動し、Grove モジュールを接続した上で `node index.js` や `node test/gpio-input.js` などとテスト用のスクリプトを起動します。
-
-* デバイステスト
-  * test/button-led.js
-    * GPIO 端子のボタンを押すと GPIO 端子の LED が光るテストコードです
-  * gesture-oled.js
-    * I2C 端子のジェスチャーセンサーに応じて GPIO 端子の LED が光るテストコードです
-  * test/gpio-input.js
-    * GPIO 端子の入力値をループ出力するテストコードです
-  * test/gpio-output.js
-    * GPIO 端子の出力をオンオフ繰り返すテストコードです
-
-* Hello Sensors World
-  * Grove の LED を G2 (EF) 端子 (水平、中央付近 USB ポート上)に、ボタンを G3 端子 (垂直、中央付近 USB ポートより) に接続します
-  * Grove のジェスチャーセンサーを P8 端子 (水平、HDMI ボートの上)、OLED を P11 端子 (垂直、P8 端子の隣) に接続します
-  * Node (Express) サーバ側のソースコードを scp でボードにコピー、unzip で展開します
-  * Dragon Board 上で `node index.js` コマンドを実行してサーバを起動します
-  * パソコン側から http://10.11.12.123:3000/ に接続して各ページで動作を確認します
-    * ボードでは avahi-daemon も動作しており mdns での名前解決も可能です。同一ネットワーク上に複数のボードがない環境であれば http://dragonboard-410c-32.local:3000/ などで接続することも可能です。
+## Grove モジュールを使う
+[Grove システム](Grove)の拡張ボードやセンサーを使うことで、簡単に各種ハードウェアの制御が可能です。Grove モジュールを使った L チカなど[サンプルコード](https://github.com/mozilla-japan/gecko-embedded-scripts/tree/master/grove-samples) を使って試してみる手順は [WoT チュートリアル](Dragon-Board-410c-WoT-Tutorial) を参考にしてください。
 
 
 ## そのほか
-
 * 96 Boards Sensors について
   * 回路図は [GitHub で公開されている PDF](https://github.com/96boards/96boards-sensors/blob/master/Sensors.pdf) を参照
   * PDF 1 ページ目が 96 Boards 側に接続している端子の配線、2 ページ目が Arduino 互換部分の配線
@@ -166,26 +141,7 @@ Grove システムの拡張ボードやセンサーを使うことで、簡単�
   * wget コマンドは BusyBox のビルドが入っているが HTTPS (SSL/TLS) に対応していない
   * node モジュールの追加インストールは出来ないことがあります (ボード上でコンパイルが通らないことがある)
 
-* 動作確認＆サンプルコードのある Grove モジュール
-  * GPIO
-    * Input
-      * [Button](https://www.switch-science.com/catalog/801/)
-      * [傾きセンサ](https://www.switch-science.com/catalog/803/) - 角度ではなく転倒検出など
-      * [タッチセンサ](https://www.switch-science.com/catalog/811/)
-      * [水センサ](https://www.switch-science.com/catalog/817/) - 濡れ検出 (上手く動かないかも)
-    * Output
-      * [Buzzer](https://www.switch-science.com/catalog/804/)
-      * [LED](https://www.switch-science.com/catalog/1254/)
-  * I2C
-    * [ADC](https://www.switch-science.com/catalog/1445/)
-      * ADC 経由で様々なアナログセンサーを利用可能。複数同時に使う場合は [I2C ハブ](https://www.switch-science.com/catalog/796/) でコネクタを増やした上でそれぞれ異なるアドレスを設定した ADC モジュールを接続する。ADC モジュールのアドレス変更について詳しくは [Seeed の製品ページ](http://wiki.seeed.cc/Grove-I2C_ADC/) を参照
-      * [温度センサ](https://www.switch-science.com/catalog/806/)
-      * [水分センサ](https://www.switch-science.com/catalog/814/) - 水深など
-      * [光センサ](https://www.switch-science.com/catalog/815/)
-      * [赤外線反射型センサ](https://www.switch-science.com/catalog/1321/) - 黒い線の検出。ADC など使わずとも GPIO で使えそうなのだが AB 端子では上手く動かなかった。
-    * [Gesture](https://www.switch-science.com/catalog/2645/)
-    * [OLCD](https://www.switch-science.com/catalog/829/)
-    * ...
-* 動作確認済みの非 Grove 周辺機器
-  * GPIO
+* 動作確認＆サンプルコードのある周辺機器
+  * Grove の GPIO, I2C, アナログセンサーの各モジュールについては [Grove のページ](Grove) を参照してください。
+  * GPIO デバイス
     * [人体感知センサーモジュール HC-SR501](http://www.marutsu.co.jp/pc/i/238993/) - 駆動電圧は 4.5-20V だが出力電圧が 3.3V であるため、電源は 5V の端子に、信号は 3.3V の端子に繋ぐ必要が靇ことに注意 [モジュール解説の参考ページ](http://www.kayaba.org/pd/hc-sr501/)
