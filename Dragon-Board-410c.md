@@ -59,72 +59,32 @@ OS イメージを書き換えるにはまず Dragon Board を Fastboot モー�
   ```
 
 
-## 初期設定
-右クリックメニューから Terminals ⇒ Xterm を起動するか USB シリアルコンソールや SSH 経由のリモート接続したターミナルで初期設定を行います。
+## 基本操作
+基本操作、初期設定などについてです。より詳しい手順は [WoT チュートリアル](Dragon-Board-410c-WoT-Tutorial) を参照してください。
 
-* WiFi の設定と確認
-  * `nmtui` コマンドを実行します。
-    * `Activate a connection` を選択、接続したい SSID を選択、パスワードを入力、Quit を選択します。
-    * ローカルネットワーク内で mdns により `dragonboard-410c-32.local` などで認識できるようになるホスト名を変更したい場合は `Set system hostname` を選択、ホスト名を書き換えて OK を選択してください。
-  * `ip addr` コマンドで割り当てられたアドレスを確認できます (wlan0 の inet 行に出力されます)。
-
-* root パスワードの設定
-  * `passwd` コマンドで root ユーザのパスワードを設定すれば (初期値はパスワードなし) 他の人が勝手にログインできないようにできます。もちろん SSH 公開鍵を用いて公開鍵認証で接続すればより強固なセキュリティが確保されます。
-
-
-## デバイスへのリモート接続
-HDMI ディスプレイ、マウス、キーボードを用意できない時などは USB や WiFi 経由でログインして操作することもできます。
-
-* USB ケーブルを使ってシリアルコンソールでログインする
-  * [96 Boards Sensors](https://www.switch-science.com/catalog/2852/) を使用している場合、拡張ボード上の Micro USB コネクタを USB シリアルコンソールとして使用できます。Grove モジュールは使わないがシリアルコンソールだけ手軽に使いたい場合は [96Boards UART Adapter Board](https://www.switch-science.com/catalog/2578/) の方が安くて便利です。
-  * 拡張ボード上の Micro USB コネクタとパソコンを接続してください
-  * Windows でターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) を使用する場合:
-    * まずはドライバのインストールが必要です。
-      * [ドライバ配布ページ](http://www.ftdichip.com/Drivers/VCP.htm) から [Windows 用のデバイスドライバ](http://www.ftdichip.com/Drivers/CDM/CDM%20v2.12.24%20WHQL%20Certified.zip) をダウンロードしてください
-      * デバイスマネージャ (コントロールパネル ⇒ ハードウェアとサウンドから開けます) で FT230X 96Boards Console を右クリックしてドライバーソフトウェアの更新、コンピュータ上のドライバを選択から先ほどの ZIP ファイルを展開したディレクトリを選択してください。
-      * USB Serial Converter として認識され、同時に新しく USB Serial Port が発見されているのでそれを右クリックして同様にドライバーソフトウェアの更新をしてください。
-      * USB Serial Port が認識されポート番号 (COM3 など) が割り当てられればドライバのインストールは完了です。
-    * ttermpro.exe を起動し Serial で Port に `COM3: USB Serial Port (COM3)` などとなっているものを選択します。
-    * Setup メニューの Serial port... を開き Baud Rate を 115200 に変更します。
-    * `dragonboard-410c-32 login:` のように表示されるのでログインするユーザ名を `root` と入力します
-      * 表示されない場合は USB ケーブルを挿したままで Dragon Board を再起動 (電源ケーブル抜き差し) してください。Linux 起動プロセスのログメッセージが表示された後、ログインプロンプトが表示されます (プロセスが表示されるがプロンプトが出ない場合は一度エンターキーを押してください)。
-    * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
-  * Mac の場合:
+* ターミナルの起動、リモート接続
+  * HDMI ディスプレイが使える場合は右クリックメニューから Terminals ⇒ Xterm を起動
+  * [96Boards UART Adapter Board](https://www.switch-science.com/catalog/2578/) や [96 Boards Sensors](https://www.switch-science.com/catalog/2852/) を併用すると USB シリアルコンソールから接続できます
     * `ls /dev/tty.*` で tty デバイスのリストを確認 (Mac では `/dev/tty.usbserial-DACRG7O` がリストに出てくる)
-    * `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` でシリアルコンソールに接続します
-      * -s オプションで通信速度の指定が必須です。コマンド実行時の `Connected.` はボード側との通信確立を表すのではなく USB ポートでの通信待ち受け開始を表しているだけなので注意してください。
-    * `dragonboard-410c-32 login:` のように表示されるのでログインするユーザ名を `root` と入力します。何も表示されない場合はエンターキーを押すこと。
-      * root パスワードを設定している場合はパスワードが聞かれるので入力します
-    * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
-
-* WiFi を使って SSH でログインする
-  * WiFi 接続設定完了後であれば、同じ WiFi ネットワークから ssh でログインできます。
-  * コマンドラインを使用する場合 (Windows で MSYS や Cygwin を使っていたり Mac/Linux の場合)
+    * `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` でシリアルコンソールに接続
+  * WiFi 接続時は同一ネットワークから SSH ログインできます
     * `ssh root@10.11.12.123` のように root ユーザでボードの IP アドレスに ssh 接続します。
-      * ボードの IP アドレスは事前にボード上で `ip addr` コマンドを使って確認しておいてください
-      * root パスワードを設定している場合はパスワードが聞かれるので入力します
     * パソコン側に X11 をインストールしていれば `ssh -X root@10.11.12.123` のようにして X11 フォワーディングが可能です。
       * xterm などはしっかり動きますが、現状のビルドでは firefox は非常に重たいなど実用的ではありません
       * localhost のファイルを Firefox で読み込んだ場合の表示結果確認程度なら `firefox http://localhost:3000/` のように URL を指定して起動することで表示結果を確認できます (かなり時間がかかります)。
-  * Windows でターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) を使用する場合:
-    * ttermpro.exe を起動し TCP/IP の Host にボードの IP アドレスを入力します。
-      * Service が SSH になっていることを確認してください
-    * 初回は SECURITY WARNING としてサーバホストのフィンガープリントが表示されますので Continue してください
-    * ユーザ名とパスワード (設定している場合) を入力して OK をクリックします。
-    * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です
-
-### ファイルの送受信とサーバの起動
-開発中に頻繁に行うことになる基本操作についての説明です。
-
+* WiFi の設定と確認
+  * `nmtui` コマンドを使ってテキストベースの GUI で WiFi 接続が可能です。
+    * ローカルネットワーク内で mdns などで認識するホスト名を `dragonboard-410c-32.local` から変更したい場合は `Set system hostname` を選択、ホスト名を書き換えて OK を選択してください。
+  * `ip addr` コマンドで割り当てられたアドレスを確認できます (wlan0 の inet 行に出力されます)。
+* root パスワードの設定
+  * `passwd` コマンドで root ユーザのパスワードを設定できます。初期値はパスワードなしで同一ネットワーク上から誰でもログインして root 権限で操作可能になっているので注意してください。もちろん SSH 公開鍵を用いて公開鍵認証で接続するのがより望ましいです。
 * シリアルコンソールでファイルを送受信する
   * see http://d.hatena.ne.jp/hirose31/20060910/1157901142 etc.
-
-* scp コマンドでファイルを送受信する
-  * WiFi に接続して SSH 接続が出来るようになったら scp コマンドで cp コマンド同様に簡単にファイルを転送可能です
-  * 例えば `scp filetocopy.zip root@10.11.12.146:~` コマンドで root ユーザのホームディレクトリ (/home/root) に filetocopy.zip がコピーされます。
-
+* scp コマンドでファイルを送受信する (WiFi 接続時)
+  * `scp filetocopy.zip root@10.11.12.146:~` コマンドなどでコピーします
 * Node の起動
-  * 端末上の Xterm、シリアルコンソール、SSH いずれであっても `node index.js` のように動作させたいスクリプトやサーバプログラムの .js ファイルを引数に実行するだけです。
+  * `node index.js` のように動作させたいスクリプトやサーバプログラムの .js ファイルを引数に実行します。
+  * express や i2c などのモジュールを使っている場合はまず `npm install` でモジュールのインストールをしてから
 
 
 ## Grove モジュールを使う
