@@ -115,8 +115,8 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
     * 展示会などでのデモを見せるためのボードとして利用
 
 
-### Qualcomm - Snapdragon シリーズ (本プロジェクト未対応)
-一般には Qualcomm の SoC はスマホやタブレット市場向けですが、[一部 IoT や Embedded 向けと謳われているものがあり](https://developer.qualcomm.com/get-started/embedded-computing)、ここではそれらの情報をまとめます。
+### Qualcomm - Snapdragon シリーズ
+一般には Qualcomm の SoC はスマホやタブレット市場向けですが、[一部 IoT や Embedded 向けと謳われているものがあり](https://developer.qualcomm.com/get-started/embedded-computing)、ここではそれらの情報をまとめます。本プロジェクトは現時点では Snapdragon シリーズでの最適化・安定化などには注力しておりませんが、96Boards のみ [Project Onyx](Project-Onyx) として一部プロトタイピング環境や Node との組み合わせ部分の開発環境として利用しています。
 
 * Snapdragon for Embedded
   * [Qualcomm Snapdragon Embedded Solutions (紹介スライド)](https://www.ioeday.com/sites/default/files/Breakout_Embedded_TiaCassett_English.pdf)
