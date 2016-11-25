@@ -48,3 +48,15 @@
 * [Kadecot - WebAPI](http://kadecot.net/category/web-api/)
   * Android アプリが ECHONET デバイスと通信して Web API を提供する
   * [Kadecot api の導入と電力データアクセス方法](http://www.slideshare.net/sonycsl/kadecot-api)
+
+### ONVIF
+ONVIF (Open Network Video Interface Forum) は IP ネットワークカメラを Web サービスとして WSDL で公開、制御可能にするための標準仕様。
+
+* [ONVIF 仕様書](http://www.onvif.org/specs/DocMap-16.06.html)
+* [ONVIF 対応ミドルウェア by 図研エルミック](http://www.elwsc.co.jp/japanese/products/onvif.html/)
+  * [ONVIF対応ネットワークカメラをArmadilloで実現](http://www.atmark-techno.com/news/press-releases/20141117_ze-pro)
+* ONVIF 対応製品の例
+  * [アイホン: 業界初、ONVIF規格の"IPネットワーク対応インターホン「IX」"を発売](http://www.aiphone.co.jp/docs/newproduct/20130313404.html)
+  * [Corega CG-NCVD031A](http://corega.jp/prod/ncvd031a/) - 27,000 円くらい
+  * [SONY SNC-CH110](https://www.sony.jp/snc/products/SNC-CH110/index.html) - 21,000 円くらい
+  * [SONY SNC-DH110](http://www.sony.jp/snc/products/SNC-DH110/) - 35,000 円くらい
