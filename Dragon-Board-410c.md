@@ -65,8 +65,8 @@ OS イメージを書き換えるにはまず Dragon Board を Fastboot モー�
 * ターミナルの起動、リモート接続
   * HDMI ディスプレイが使える場合は右クリックメニューから Terminals ⇒ Xterm を起動
   * [96Boards UART Adapter Board](https://www.switch-science.com/catalog/2578/) や [96 Boards Sensors](https://www.switch-science.com/catalog/2852/) を併用すると USB シリアルコンソールから接続できます
-    * `ls /dev/tty.*` で tty デバイスのリストを確認 (Mac では `/dev/tty.usbserial-DACRG7O` がリストに出てくる)
-    * `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` でシリアルコンソールに接続
+    * `ls /dev/tty.*` で tty デバイスのリストを確認 (Mac では `/dev/tty.usbserial-DAHTVWP` や `/dev/tty.usbserial-DACRG7O` などがリストに出てくる)
+    * `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` などでシリアルコンソールに接続
   * WiFi 接続時は同一ネットワークから SSH ログインできます
     * `ssh root@10.11.12.123` のように root ユーザでボードの IP アドレスに ssh 接続します。
     * パソコン側に X11 をインストールしていれば `ssh -X root@10.11.12.123` のようにして X11 フォワーディングが可能です。
