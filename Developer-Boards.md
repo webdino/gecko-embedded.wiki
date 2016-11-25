@@ -114,6 +114,10 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
     * Memory 1GB, 7' タッチパネルの解像度は 800x480 と低め
     * 展示会などでのデモを見せるためのボードとして利用
 
+* [RZ/G1H](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1h.html)
+  * CPU: Cortex-A15 1.4GHz quad + Cortex-A7 780MHz quad
+  * GPU: [PowerVR](Power-VR) G6400
+
 
 ### Qualcomm - Snapdragon シリーズ
 一般には Qualcomm の SoC はスマホやタブレット市場向けですが、[一部 IoT や Embedded 向けと謳われているものがあり](https://developer.qualcomm.com/get-started/embedded-computing)、ここではそれらの情報をまとめます。本プロジェクトは現時点では Snapdragon シリーズでの最適化・安定化などには注力しておりませんが、96Boards のみ [Project Onyx](Project-Onyx) として一部プロトタイピング環境や Node との組み合わせ部分の開発環境として利用しています。
