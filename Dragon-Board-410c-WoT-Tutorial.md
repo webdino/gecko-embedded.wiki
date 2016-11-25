@@ -306,7 +306,7 @@ micro USB ケーブルでのシリアルコンソール接続でもファイル�
   * Grove ボタンを押したら LED が点灯することを確認します。
   * Dragon Board 上で Ctrl+C キーを押して node を停止させます。
 
-* Express を使ったサーバスクリプトの確認
+* Express を使った Node サーバを使ってみる
   * Grove のボタン (GPIO Input) モジュールを G3 (G pin) 端子 (垂直、中央付近 USB ポートより) に接続します。
   * Grove の LED (GPIO Output) モジュールを G2 (E pin) 端子 (水平、中央付近 USB ポート上) に接続します。
   * Grove のジェスチャーセンサーモジュールを P8 端子 (水平、HDMI ボートの上) に接続します。
@@ -314,3 +314,6 @@ micro USB ケーブルでのシリアルコンソール接続でもファイル�
   * 前述の通り Dragon Board 上の grove-samples ディレクトリで `node index.js` を実行し、node サーバを起動させます。
   * パソコン側から http://192.168.11.3:3000/ に接続して各ページで動作を確認します (URL の IP アドレスは各自のボードのもので読み替えます) 
   * Dragon Board 上で Ctrl+C キーを押して node を停止させます。
+
+* ADC とアナログセンサーを使ってみる
+  * ...
