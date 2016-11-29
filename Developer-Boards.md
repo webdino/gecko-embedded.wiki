@@ -150,24 +150,44 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
 * [Additional Board](https://developer.qualcomm.com/hardware/additional-snapdragon)
   * Snapdragon 800, 810 以外にも 805, 820 などのボードがある。なお、Qualcomm の SoC は他のベンダーのものに比べて組み込みでも比較的ハイエンド向けの需要が高い (というかハイエンド向けの需要は Snapdragon に集中している)。
 
-### Texas Instruments - Sitara シリーズ (本プロジェクト未対応)
+
+### Texas Instruments - Sitara シリーズ (本プロジェクト対応検討中)
 TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/products.page) が堅牢な ARM アプリケーション・プロセッサ製品ラインアップを提供。BeagleBoard.org と協働で BeagleBoard シリーズも展開しており開発ボードの人気と入手性も高い。
 
-* [AM335x](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a8/am335x/overview.page)
+* [Processor SDK Linux Software Developer’s Guide](http://processors.wiki.ti.com/index.php/Processor_SDK_Linux_Software_Developer%E2%80%99s_Guide)
+  * [Processor SDK Linux Release Notes](http://processors.wiki.ti.com/index.php/Processor_SDK_Linux_Release_Notes)
+    * Linux Kernel: 4.4.19+ (2016 LTS), U-Boot: 2016.05, Yocto: 2.1 (Krogoth), Linaro Toolchain (5.3), Wayland: 1.9
+  * Yocto Linux, Ubuntu, Debian などに対応。Ubuntu 14.04, 16.04 もサポート
+
+* **[AM57x シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a15/am57x/overview.page)**
+  * CPU: Cortex-A15 500MHz/1.5GHz single/dual core
+  * GPU: [PowerVR](Power-VR) SGX544 532MHz single/dual core (AM5718, AM5728 が GPU 搭載)
+  * C66x DSP, Cortex-M4, RPU-ICSS なども搭載
+  * [Processor SDK for AM57x Sitara Processors - Linux and TI-RTOS support](http://www.ti.com/tool/processor-sdk-am57x)
+
+* AM5718
+  * CPU: Cortex-A15 500MHz/1.5GHz single
+  * GPU 3D: [PowerVR](Power-VR) SGX544 532MHz (?) single
+  * GPU 2D: GC320 single
+
+* **AM5728**
+  * CPU: Cortex-A15 1.5GHz dual
+  * GPU 3D: [PowerVR](Power-VR) SGX544 532MHz (?) dual
+  * GPU 2D: GC320 single
+  * **公式評価ボード: [AM572x Evaluation Module](http://www.ti.com/tool/tmdsevm572x)**
+    * 7" WVGA Capacitive Touch Screen LCD
+  * 開発ボード: [BeagleBoard X15](https://beagleboard.org/x15) [eLinux ページも参照](http://www.elinux.org/Beagleboard:BeagleBoard-X15) - $599
+    * CPU: AM5728 (Coretex-A15 1.5GHz dual) を搭載
+
+* [AM335x シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a8/am335x/overview.page)
   * CPU: Cortex-A8 300MHz ~ 1GHz single core
   * GPU: [PowerVR](Power-VR) SGX530 200MHz (GPU 搭載しているのは AM3359, AM3358, AM3354)
   * 開発ボード: [BeagleBone Black](https://beagleboard.org/black) - [eLinux ページも参照](http://elinux.org/Beagleboard:BeagleBoneBlack)
     * CPU: AM3359 (Cortex-A8 1GHz) を搭載
 
-* [AM437x](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a9/am437x/overview.page)
+* [AM437x シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a9/am437x/overview.page)
   * CPU: Cortex-A9 300MHz ~ 1GHz single core
-  * GPU: [PowerVR](Power-VR) SGX530 200MHz (GPU 搭載しているのは AM4379, AM4378)
-
-* [AM57x](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a15/am57x/overview.page)
-  * CPU: Cortex-A15 500MHz ~ 1.5GHz single/dual core
-  * GPU: [PowerVR](Power-VR) SGX544 532MHz dual core
-  * 開発ボード: [BeagleBoard X15](https://beagleboard.org/x15) [eLinux ページも参照](http://www.elinux.org/Beagleboard:BeagleBoard-X15)
-    * CPU: AM5728 (Coretex-A15 1.5GHz dual) を搭載
+  * GPU: [PowerVR](Power-VR) SGX530 200MHz (AM4379, AM4378 が GPU 搭載)
 
 * [AM5K2Ex](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a15/am5k2ex/overview.page) (対象外)
   * CPU: Cortex-A15 1.25GHz ~ 1.4GHz dual/quad core
@@ -176,6 +196,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
 
 
 ### MediaTek - xxx シリーズ (本プロジェクト未対応)
+後日追記。
 
 
 ### Linaro - 96Boards シリーズ
