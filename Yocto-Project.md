@@ -2,6 +2,8 @@
 
 * [Yocto Project](https://www.yoctoproject.org/)
   * [ダウンロード](https://www.yoctoproject.org/downloads)
+  * [Yocto Project Quick Start](http://www.yoctoproject.org/docs/current/yocto-project-qs/yocto-project-qs.html)
+  * [Yocto Project Board Support Package (BSP) Developer's Guide](http://www.yoctoproject.org/docs/current/bsp-guide/bsp-guide.html)
 
 * [Yocto Project Japan](https://plus.google.com/communities/104589130307728717400)
   * [Yocto Project Japanのご紹介とYocto Projectで作りたいもの](http://www.slideshare.net/kumadasu/yocto-20140215yocto-projectjapan)
