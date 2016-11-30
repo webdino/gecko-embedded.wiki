@@ -20,14 +20,18 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
   * Firefox 45 (aarch32) on Dragon Board 410c: 13031.2ms
   * Firefox 45 on SABRE: 16920.9ms
   * Chromium 40 on SABRE: 17495.6ms
-* [MotionMark](http://browserbench.org/MotionMark/)
-  * Firefox 45 (aarch32) on Dragon Board 410c: 
-    * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド):
-* [Speedometer](http://browserbench.org/Speedometer/)
-  * Firefox 45 (aarch32) on Dragon Board 410c: 
-    * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド):
 * [JetStream](http://browserbench.org/JetStream/)
   * Firefox 45 (aarch32) on Dragon Board 410c: 18.464
+    * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド):
+
+### DOM ベンチマーク
+* [Speedometer](http://browserbench.org/Speedometer/) 
+  * Firefox 45 (aarch32) on Dragon Board 410c: 
+    * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド):
+
+### Animation ベンチマーク
+* [MotionMark](http://browserbench.org/MotionMark/)
+  * Firefox 45 (aarch32) on Dragon Board 410c: 
     * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド):
 
 ### asm.js ベンチマーク
