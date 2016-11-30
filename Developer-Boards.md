@@ -175,9 +175,9 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
   * GPU 3D: [PowerVR](Power-VR) SGX544 532MHz (?) dual
   * GPU 2D: GC320 single
   * **公式評価ボード: [AM572x Evaluation Module](http://www.ti.com/tool/tmdsevm572x)**
+    * AM572x Evaluation Module の入手先: [TI Store](https://store.ti.com/ProductAccessories.aspx?ProductId=49895), [Digi-Key](http://www.digikey.com/product-search/en?mpart=TMDSEVM572X) - $599
     * 7" WVGA Capacitive Touch Screen LCD
-  * 開発ボード: [BeagleBoard X15](https://beagleboard.org/x15) [eLinux ページも参照](http://www.elinux.org/Beagleboard:BeagleBoard-X15) - $599
-    * CPU: AM5728 (Coretex-A15 1.5GHz dual) を搭載
+  * 開発ボード: [BeagleBoard X15](https://beagleboard.org/x15) [eLinux ページも参照](http://www.elinux.org/Beagleboard:BeagleBoard-X15) - $240 程度
 
 * [AM335x シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a8/am335x/overview.page)
   * CPU: Cortex-A8 300MHz ~ 1GHz single core
