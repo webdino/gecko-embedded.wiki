@@ -24,5 +24,5 @@ Imagination Technologies 社が設計する GPU。iPhone, PS Vita, ルネサス 
 * [PowerVR Series 5XT](http://jp.imgtec.com/powervr/series5XT.asp)
   * 
 * **SGX544** (Series 5XT)
-  * 組み込み開発ボードでは TI AM57x で採用
+  * 組み込み開発ボードでは Renesas RZ/G1N, RZ/G1M や TI AM57x で採用
   * 6.4 GFLOPS@200MHz
