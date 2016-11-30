@@ -162,7 +162,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
 * **[AM57x シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a15/am57x/overview.page)**
   * CPU: Cortex-A15 500MHz/1.5GHz single/dual core
   * GPU: [PowerVR](Power-VR) SGX544 532MHz single/dual core (AM5718, AM5728 が GPU 搭載)
-  * C66x DSP, Cortex-M4, RPU-ICSS なども搭載
+  * [C66x DSP](http://www.tij.co.jp/lsds/ti_ja/processors/dsp/c6000_dsp/c66x/overview.page), Cortex-M4, RPU-ICSS なども搭載
   * [Processor SDK for AM57x Sitara Processors - Linux and TI-RTOS support](http://www.ti.com/tool/processor-sdk-am57x)
 
 * AM5718
