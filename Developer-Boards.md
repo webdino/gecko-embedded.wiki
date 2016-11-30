@@ -160,6 +160,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
   * Yocto Linux, Ubuntu, Debian などに対応。Ubuntu 14.04, 16.04 もサポート
 
 * **[AM57x シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a15/am57x/overview.page)**
+  * [シリーズの SoC 比較図](http://www.tij.co.jp/general/docs/datasheetdiagram.tsp?genericPartNumber=AM5728&diagramId=59008)
   * CPU: Cortex-A15 500MHz/1.5GHz single/dual core
   * GPU: [PowerVR](Power-VR) SGX544 532MHz single/dual core (AM5718, AM5728 が GPU 搭載)
   * [C66x DSP](http://www.tij.co.jp/lsds/ti_ja/processors/dsp/c6000_dsp/c66x/overview.page), Cortex-M4, RPU-ICSS なども搭載
