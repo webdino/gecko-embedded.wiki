@@ -15,18 +15,26 @@ Project GEM (Gecko Embedded) で対象としている、ブラウザ技術だけ
   * [コネクタ変換ケーブル](http://www.chip1stop.com/web/USA/en/dispDetail.do?partId=SUEL-0000001)
 * [Grove 拡張 (Mezzanine) ボード (96 Boards Sensors)](http://www.96boards.org/product/sensors-mezzanine/) - [Switch Science](https://www.switch-science.com/catalog/2852/)
 * Grove GPIO 入力モジュール (いずれか)
-  * 本チュートリアルではボタンを使う場合で説明します。傾きセンサやタッチセンサを使う場合はボタンを押すところを傾けるとかセンサにタッチするなどと読み替えてください。
-  * [ボタン](https://www.switch-science.com/catalog/801/)
-  * [傾きセンサ](https://www.switch-science.com/catalog/803/) - 角度ではなく転倒検出など
-  * [タッチセンサ](https://www.switch-science.com/catalog/811/)
+  * ON/OFF のデジタル入力を行うモジュール。本チュートリアルではボタンを使う場合で説明します。傾きセンサやタッチセンサを使う場合はボタンを押すところを傾けるとかセンサにタッチするなどと読み替えてください。
+  * ボタン - [Seeed](http://wiki.seeed.cc/Grove-Button/), [Switch Science](https://www.switch-science.com/catalog/801/)
+  * 傾きスイッチ - [Seeed](http://wiki.seeed.cc/Grove-Tilt_Switch/), [Switch Science](https://www.switch-science.com/catalog/803/) - 角度ではなく転倒検出など
+  * タッチセンサ - [Seeed](http://wiki.seeed.cc/Grove-Touch_Sensor/), [Switch Science](https://www.switch-science.com/catalog/811/)
 * Grove GPIO 出力モジュール (いずれか)
-  * 本チュートリアルでは LED を使う場合で説明します。ブザーを使う場合は LED が点灯するところをブザーが鳴ると読み替えてください。
-  * [LED](https://www.switch-science.com/catalog/1254/)
-  * [ブザー (Buzzer)](https://www.switch-science.com/catalog/804/)
+  * ON/OFF のデジタル出力を行うモジュール。本チュートリアルでは LED を使う場合で説明します。ブザーを使う場合は LED が点灯するところをブザーが鳴ると読み替えてください。
+  * LED (赤) - [Seeed](http://wiki.seeed.cc/Grove-Red_LED/), [Switch Science](https://www.switch-science.com/catalog/1254/)
+  * ブザー - [Seeed](http://wiki.seeed.cc/Grove-Buzzer/), [Switch Science](https://www.switch-science.com/catalog/804/)
+* Grove ADC モジュール
+  * アナログセンサーの可変値を読み取るための I2C モジュール。ADC モジュール経由でアナログセンサーを接続します。
+  * ADC (Analog to Digital Converter) - [Seeed](http://wiki.seeed.cc/Grove-I2C_ADC/), [Switch Science](https://www.switch-science.com/catalog/1445/)
+* Grove アナログセンサー (いずれか)
+  * 本チュートリアルでは光センサを使う場合で説明します。温度センサや水分センサを使う場合はそれぞれに読み替えてください。
+  * 光センサ - [Seeed](http://wiki.seeed.cc/Grove-Light_Sensor/), [Switch Science](https://www.switch-science.com/catalog/815/)
+  * 温度センサ - [Seeed](http://wiki.seeed.cc/Grove-Temperature_Sensor_V1.2/), [Switch Science](https://www.switch-science.com/catalog/806/)
+  * 水分センサ - [Seeed](http://wiki.seeed.cc/Grove-Moisture_Sensor/), [Switch Science](https://www.switch-science.com/catalog/814/) - 地中の水分や水深など
 * Grove I2C 入力モジュール
-  * [Gesture](https://www.switch-science.com/catalog/2645/)
+  * ジェスチャーセンサー - [Seeed](http://wiki.seeed.cc/Grove-Gesture_v1.0/), [Switch Science](https://www.switch-science.com/catalog/2645/)
 * Grove I2C 出力モジュール
-  * [OLCD](https://www.switch-science.com/catalog/829/)
+  * OLED (0.96 インチ) - [Seeed](http://wiki.seeed.cc/Grove-OLED_Display_0.96inch/), [Switch Science](https://www.switch-science.com/catalog/829/)
 * KVM デバイスセット (USB/WiFi 経由のリモート接続で開発する場合は不要)
   * HDMI ディスプレイ、HDMI ケーブル (Full サイズ)
   * USB キーボード、USB マウス
@@ -306,6 +314,15 @@ micro USB ケーブルでのシリアルコンソール接続でもファイル�
   * Grove ボタンを押したら LED が点灯することを確認します。
   * Dragon Board 上で Ctrl+C キーを押して node を停止させます。
 
+* ADC とアナログセンサーを使ってみる
+  * Grove の ADC (I2C) モジュールを P8 端子 (水平、HDMI ボートの上) に接続します。
+    * ADC モジュールのコネクタのうち、裏面に SCL, SDA, VCC, GND と書かれている方が I2C 端子で、ボードの P8 端子に接続する側です。
+  * Grove の光センサー (アナログセンサー) モジュールを ADC モジュールに接続します。
+    * ADC モジュールのコネクタのうち、裏面に GND, VCC, NC, SIG と書かれている方にアナログセンサーを接続します。
+  * 前述の通り Dragon Board 上の grove-samples ディレクトリで `node test/adc.js` を実行し node スクリプトを起動させます。
+  * 1 秒毎にセンサーの電圧値を取得して表示されます。センサーを手で覆ったりして暗くすると値が変わることを確認します。
+  * Dragon Board 上で Ctrl+C キーを押して node を停止させます。
+
 * Express を使った Node サーバを使ってみる
   * Grove のボタン (GPIO Input) モジュールを G3 (G pin) 端子 (垂直、中央付近 USB ポートより) に接続します。
   * Grove の LED (GPIO Output) モジュールを G2 (E pin) 端子 (水平、中央付近 USB ポート上) に接続します。
@@ -314,6 +331,3 @@ micro USB ケーブルでのシリアルコンソール接続でもファイル�
   * 前述の通り Dragon Board 上の grove-samples ディレクトリで `node index.js` を実行し、node サーバを起動させます。
   * パソコン側から http://192.168.11.3:3000/ に接続して各ページで動作を確認します (URL の IP アドレスは各自のボードのもので読み替えます) 
   * Dragon Board 上で Ctrl+C キーを押して node を停止させます。
-
-* ADC とアナログセンサーを使ってみる
-  * ...
