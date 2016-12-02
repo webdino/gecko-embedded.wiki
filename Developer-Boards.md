@@ -96,12 +96,12 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
 
 * [RZ/G1N](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1n.html)
   * CPU: Cortex-A15 1.5GHz Dual
-  * GPU: [PowerVR](Power-VR) SGX544MP2 312MHz
+  * GPU: [PowerVR](Power-VR) SGX544MP2 dual 312MHz
   * NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
 
 * [RZ/G1M](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1m.html)
   * CPU: Cortex-A15 1.5GHz dual
-  * GPU: [PowerVR](Power-VR) SGX544MP2 520MHz
+  * GPU: [PowerVR](Power-VR) SGX544MP2 dual 520MHz
   * NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
   * **公式評価ボード (スターターキット): [RZ/G1M-SK = HIGHLAND](http://elinux.org/RZ-G/Boards/SK-RZG1M)**
     * ドライバが評価版になっており 3 時間以上連続起動できないことに注意 (issue #11)
@@ -162,7 +162,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
 * **[AM57x シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a15/am57x/overview.page)**
   * [シリーズの SoC 比較図](http://www.tij.co.jp/general/docs/datasheetdiagram.tsp?genericPartNumber=AM5728&diagramId=59008)
   * CPU: Cortex-A15 500MHz/1.5GHz single/dual core
-  * GPU: [PowerVR](Power-VR) SGX544 532MHz single/dual core (AM5718, AM5728 が GPU 搭載)
+  * GPU: [PowerVR](Power-VR) SGX544/SGX544MP2 532MHz single/dual core (AM5718, AM5728 が GPU 搭載)
   * [C66x DSP](http://www.tij.co.jp/lsds/ti_ja/processors/dsp/c6000_dsp/c66x/overview.page), Cortex-M4, RPU-ICSS なども搭載
   * [Processor SDK for AM57x Sitara Processors - Linux and TI-RTOS support](http://www.ti.com/tool/processor-sdk-am57x)
 
@@ -173,7 +173,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
 
 * **AM5728**
   * CPU: Cortex-A15 1.5GHz dual
-  * GPU 3D: [PowerVR](Power-VR) SGX544 532MHz (?) dual
+  * GPU 3D: [PowerVR](Power-VR) SGX544MP2 532MHz (?) dual
   * GPU 2D: GC320 single
   * **公式評価ボード: [AM572x Evaluation Module](http://www.ti.com/tool/tmdsevm572x)**
     * AM572x Evaluation Module の入手先: [TI Store](https://store.ti.com/ProductAccessories.aspx?ProductId=49895), [Digi-Key](http://www.digikey.com/product-search/en?mpart=TMDSEVM572X) - $599
