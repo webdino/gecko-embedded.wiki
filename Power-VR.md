@@ -25,4 +25,7 @@ Imagination Technologies 社が設計する GPU。iPhone, PS Vita, ルネサス 
   * 
 * **SGX544** (Series 5XT)
   * 組み込み開発ボードでは Renesas RZ/G1N, RZ/G1M や TI AM57x で採用
+  * スマホやタブレット向けの Intel ATOM Clover Trail+ (2013 発表) で SGX544MP2 (dual core, 300,400,533MHz) を採用
+  * スマホでは [Galaxy S4](https://en.wikipedia.org/wiki/Samsung_Galaxy_S4) で SGX544MP3 (tri core) が採用
+  * タブレットでは [Allwinner A31](https://en.wikipedia.org/wiki/Allwinner_Technology) などで採用
   * 6.4 GFLOPS@200MHz
