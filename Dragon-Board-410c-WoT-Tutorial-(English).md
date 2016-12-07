@@ -266,78 +266,78 @@ You can transfer files from your computer using SSH (Wi-Fi) or serial console(US
 ### Transferring files via USB cables with serial console
 You can also transfer files using micro USB cables, but steps to do so will not be described here. If you do not have a Wi-Fi connection, you can check pages like http://d.hatena.ne.jp/hirose31/20060910/1157901142  for instructions.
 
-## Dragon Board 上で Node を動かす
+## Running Node on the Dragon Board
 
-### サンプルスクリプトを展開する
+### Running sample scripts
 
-* 前述の手順でスクリプトの ZIP ファイルが転送できたら Dragon Board のターミナルにログインします (すでに SSH もしくはシリアルコンソールでログイン済みであればそのターミナルを開きます
-* `unzip gecko-embedded-scripts-master.zip` で [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts/) リポジトリのファイルを展開します。
-* `cd gecko-embedded-scripts-master/grove-samples` で Grove を使ったサンプルスクリプトのディレクトリに移動します
+* Once you have transferred the zip file using the above steps, log onto the Dragon Board terminal. (If you’re already logged on in a different window/tab open the corresponding terminal)
+* Unzip the  [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts/) repository with `unzip gecko-embedded-scripts-master.zip` .
+* Move to the Grove sample scripts  directory with `cd gecko-embedded-scripts-master/grove-samples` .
 
-[サンプルスクリプトのディレクトリ](https://github.com/mozilla-japan/gecko-embedded-scripts/tree/master/grove-samples) には以下のファイルが含まれています
+The [sample script directory](https://github.com/mozilla-japan/gecko-embedded-scripts/tree/master/grove-samples) includes the below listed files:
 
 * index.js
-  * ボタン、LED、ジェスチャーセンサー、OLCD パネルを使ったサンプルコードを動かすサーバスクリプトです。
+  * A server script to run sample codes using buttons, LED, gesture sensors, and OLCD panels.
 * package.json
-  * express など依存ライブラリを管理するためのパッケージ情報ファイルです。
+  * A package information file to manage dependent libraries such as express.
 * lib/
-  * ライブラリの JavaScript ファイルを収めたディレクトリです。
+  * Directory containing JavaScript for the library.
 * public/
-  * index.js でホストする、localhost サーバの静的コンテンツを収めたディレクトリです。
+  * Directory containing static contents of localhost servers to host on index.js.
 * test/
-  * 各デバイスのテストコードが収められたディレクトリです。
+  * Directory containing test codes for devices.
   * test/adc.js
-    * I2C 端子に ADC とアナログセンサーを繋いで入力値をループ出力するコードです。
+    * A code to connect ADC and analog sensors to I2C and loop export inputs.
   * test/button-led.js
-    * GPIO 端子のボタンを押すと GPIO 端子の LED が光るテストコードです。
+    * A test code that lights the LED connected to the GPIO port when the button connected to the GPIO port is pressed.
   * test/gesture-oled.js
-    * I2C 端子のジェスチャーセンサーに応じて GPIO 端子の LED が光るテストコードです。
+    * A test code that lights the GPIO connected LED based on the I2C port Gesture sensor.input
   * test/gpio-input.js
-    * GPIO 端子の入力値をループ出力するテストコードです。
+    * A test code that loop exports GPIO port inputs.
   * test/gpio-output.js
-    * GPIO 端子の出力をオンオフ繰り返すテストコードです。
+    * A test code that loop between off/on for the GPIO output.
 
 
-### node module のインストール
+### Installing node module
 
-* (上記手順で Dragon Board のターミナルに接続して grove-samples ディレクトリに移動します)
-* `npm install` コマンドを package.json ファイルの存在する grove-samples ディレクトリで実行すると、必要となる依存ライブラリが自動的にインストールされます。
+* (Use the above steps to connect to the Dragon Board Terminal and move to the grove-samples directory)
+* When the `npm install` command is used in the grove-samples directory containing the package.json file, it will automatically install necessary dependent libraries.
 
-### node サーバの起動 (index.js)
+### Booting the node server (index.js)
 
-* (上記手順で Dragon Board のターミナルに接続して grove-samples ディレクトリに移動します)
-* `node index.js` コマンドを実行すると Node サーバが起動します
-* HDMI ディスプレイを接続している場合は Dragon Board のデスクトップを右クリックして Internet ⇒ Firefox を起動して http://localhost:3000/ にアクセスすることでサーバにアクセスできます。
-* 同一ネットワークのパソコンからは http://192.168.11.3:3000/ でアクセスできるようになります。
-* ボードでは avahi-daemon も動作しており mdns での名前解決も可能です。同一ネットワーク上に複数のボードがない環境であれば http://dragonboard-410c-32.local:3000/ などで接続することも可能です。
-* ブラウザに public ディレクトの中身が表示されることを確認してください
-* Ctrl+C キーで node サーバを終了させます
+* (Use the above steps to connect to the Dragon Board Terminal and move to the grove-samples directory)
+* Boot the Node server with command`node index.js` .
+* if you have an HDMI display connected, right-click on the Dragon Board desktop and choose Internet ⇒ Firefox. Go to http://localhost:3000/ to access the server.
+* Computers connected to the same network can access from http://192.168.11.3:3000/ .
+* The board is running avahi-daemon, so you can solve names using mdns. If you do not have other boards connected to the same netowrk, you can also use http://dragonboard-410c-32.local:3000/ to connect.
+* Check to see if the browser is displaying the contents of the public directory.
+* End the node server with the Ctrl+C key.
 
 
-## Grove モジュールを使ってみる
-[Grove システム](Grove) のモジュールを利用するサンプルスクリプトを動かしてみましょう。
+## Use the Grove module.
+We will run a sample script using the [Grove system](Grove) module.
 
 * Hello Sensors World
-  * Grove のボタン (GPIO Input) モジュールを G3 (G pin) 端子 (垂直、中央付近 USB ポートより) に接続します。
-  * Grove の LED (GPIO Output) モジュールを G2 (E pin) 端子 (水平、中央付近 USB ポート上) に接続します。
-  * 前述の通り Dragon Board 上の grove-samples ディレクトリで `node test/button-led.js` を実行し node スクリプトを起動させます。
-  * Grove ボタンを押したら LED が点灯することを確認します。
-  * Dragon Board 上で Ctrl+C キーを押して node を停止させます。
+  * Connect the Grove button (GPIO Input) module to the G3 (G pin) port (perpendicular, USB port near the center) .
+  * Connect the Grove  LED (GPIO Output) module G2 (E pin) port (horizontal, above the center USB ports) .
+  * Use the above steps to run `node test/button-led.js` on the grove-samples of the Dragon Board, and boot the node script.
+  * Check to see the LED lights when the Grove button is pressed.
+  * Press Ctrl+C on the Dragon Board to stop node.
 
-* ADC とアナログセンサーを使ってみる
-  * Grove の ADC (I2C) モジュールを P8 端子 (水平、HDMI ボートの上) に接続します。
-    * ADC モジュールのコネクタのうち、裏面に SCL, SDA, VCC, GND と書かれている方が I2C 端子で、ボードの P8 端子に接続する側です。
-  * Grove の光センサー (アナログセンサー) モジュールを ADC モジュールに接続します。
-    * ADC モジュールのコネクタのうち、裏面に GND, VCC, NC, SIG と書かれている方にアナログセンサーを接続します。
-  * 前述の通り Dragon Board 上の grove-samples ディレクトリで `node test/adc.js` を実行し node スクリプトを起動させます。
-  * 1 秒毎にセンサーの電圧値を取得して表示されます。センサーを手で覆ったりして暗くすると値が変わることを確認します。
-  * Dragon Board 上で Ctrl+C キーを押して node を停止させます。
+* Using ADC and analog sensors
+  * Connect the Grove ADC (I2C) module to the P8 port (horizontal, above the HDMI port)
+    *The side with SCL, SDA, VCC, GND scribed on the back side is the I2C port on the ADC module. This side connects to the board's P8 port.
+  * Connect the Grove light sensor (or any analog sensor) module to the ADC module.
+    * Connect it to the side of the ADC module with GND, VCC, NC, SIG scribed on the back.
+  * Using the above described steps, run `node test/adc.js` on the Dragon Board's  grove-samples directory to run node script.
+  * This will display the voltage from the sensor every 1 second. You should be able to see its values change when you cover the sensor with your hands.
+  * Press Ctrl+C on the Dragon Board to stop node.
 
-* Express を使った Node サーバを使ってみる
-  * Grove のボタン (GPIO Input) モジュールを G3 (G pin) 端子 (垂直、中央付近 USB ポートより) に接続します。
-  * Grove の LED (GPIO Output) モジュールを G2 (E pin) 端子 (水平、中央付近 USB ポート上) に接続します。
-  * Grove のジェスチャーセンサーモジュールを P8 端子 (水平、HDMI ボートの上) に接続します。
-  * Grove の OLED モジュールを P11 端子 (垂直、P8 端子の隣) に接続します。
-  * 前述の通り Dragon Board 上の grove-samples ディレクトリで `node index.js` を実行し、node サーバを起動させます。
-  * パソコン側から http://192.168.11.3:3000/ に接続して各ページで動作を確認します (URL の IP アドレスは各自のボードのもので読み替えます) 
-  * Dragon Board 上で Ctrl+C キーを押して node を停止させます。
+* Test Node servers using Express 
+  * Connect the Grove button (GPIO Input) module to the G3 (G pin) port (perpendicular, USB port near the center) .
+  * Connect the Grove  LED (GPIO Output) module G2 (E pin) port (horizontal, above the center USB ports) .
+  * Connect the Grove ADC (I2C) module to the P8 port (horizontal, above the HDMI port)
+  * Connect the Grove light sensor (or any analog sensor) module to the ADC module.
+  * Using the above described steps, run `node test/adc.js` on the Dragon Board's  grove-samples directory to run node script.
+  * Access http://192.168.11.3:3000/ on your PC and check to see each page working. (Make sure you use your board's IP address for the URL) 
+  * Press Ctrl+C on the Dragon Board to stop node.
