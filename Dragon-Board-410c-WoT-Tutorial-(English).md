@@ -76,7 +76,7 @@ The Dragon Board ships with the Android OS preinstalled, but for this tutorial w
 
 
 ## Connecting the Grove D mezzanine board and modules
-Dragon Board に [Grove](Grove) の拡張ボードを載せ、使いたいモジュールを接続します。Grove コネクタは形が同じでも電圧 (5V もしくは 3.3V) や通信方式 (デジタル、アナログ、UART、I2C) が異なるので適切な端子に繋ぐよう注意してください。
+Here we will show how to attach the Grove mezzanine board onto the Dragon Board, and then connect modules to it. Make sure you connect modules onto the Grove board using the correct port since there are multiple ports with the same form but with different voltage (5V and 3.3V) or connection methods (digital, analog, UART, I2C).
 
 ### Attaching the Grove mezzanine board(96 Boards Sensors)
 
@@ -95,66 +95,69 @@ Dragon Board に [Grove](Grove) の拡張ボードを載せ、使いたいモジ
 * The position of the GPIO port to connect to depends on the port number you specify on the JavaScript code. You can use any other GPIO port as long as it is not the port for I2C devices and has the correct voltage (5V or 3.3V).
 
 
-## 開発マシン側の準備
-micro USB ケーブルや WiFi 経由で Dragon Board のシェルにログインできるようにするため、シリアルコンソールのクライアントと ssh/scp コマンドが使えるように準備します。[ssh コマンド](http://www.atmarkit.co.jp/ait/articles/1503/23/news004.html) は安全に端末のシェル (ターミナル) にログインするために使い、[scp コマンド](http://www.atmarkit.co.jp/ait/articles/1505/13/news006.html) は SSH を利用して cp コマンドのように端末間でのファイル転送を行うために使うコマンドです。
+## Preparing the Developing Machine
+To log in using micro USBs or via Wi-Fi onto the Dragon Board shell, you must prepare the serial console client so that the ssh/scp command can be used. The [ssh command](http://www.atmarkit.co.jp/ait/articles/1503/23/news004.html) is used to log on safely onto the device’s shell (terminal), and the [scp command](http://www.atmarkit.co.jp/ait/articles/1505/13/news006.html) is used to transfer files between devices using  SSH (like when you use the cp command).
 
-* macOS
-  * OS 標準の cu コマンド、ssh/scp コマンドを使用します。インストールが必要なものはありません
-  * ドライバなどのインストールも不要です
+* On Mac OS
+  * You will use standard cu commands and ssh/scp commands for the OS. No installation of software is needed.
+  * No installation of drivers are needed neither. 
 
-* Windows
-  * ターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) をインストールしてください
-  * シリアルコンソールのドライバをインストールしてください
-    * [ドライバ配布ページ](http://www.ftdichip.com/Drivers/VCP.htm) から [Windows 用のデバイスドライバ](http://www.ftdichip.com/Drivers/CDM/CDM%20v2.12.24%20WHQL%20Certified.zip) をダウンロードしてください
-    * Dragon Board に 96 Boards Sensors を搭載して電源を入れてください
-    * 96 Boards Sensors の micro USB 端子 (拡張ボードの方) とパソコンを接続してください
-    * 新しいデバイスが検出しドライバをインストールするウィザードが表示されたら、コンピュータ上のドライバを選択してインストールする方を選択し、先ほどの ZIP ファイルを展開したディレクトリを選択してください
-      * ウィザードが表示されない場合や閉じてしまった場合、デバイスマネージャ (コントロールパネル ⇒ ハードウェアとサウンドから開けます) で FT230X 96Boards Console を右クリックしてドライバーソフトウェアの更新、コンピュータ上のドライバを選択から先ほどの ZIP ファイルを展開したディレクトリを選択してください。
-    * USB Serial Converter として認識され、同時に新しく USB Serial Port が発見されます。それを右クリックし、同様にドライバーソフトウェアの更新をしてください。
-    * USB Serial Port が認識されポート番号 (COM3 など) が割り当てられればドライバのインストールは完了です。
+* On Windows
+  * Install the Terminal emulator  [Tera Term](https://ja.osdn.net/projects/ttssh2/) .
+  * Install the driver for the serial console
+    * Visit the [Driver Page](http://www.ftdichip.com/Drivers/VCP.htm) and download the  [ device driver for Windows](http://www.ftdichip.com/Drivers/CDM/CDM%20v2.12.24%20WHQL%20Certified.zip) .
+    * Attach the 96 Boards Sensors onto the Dragon Board and turn on the power.
+    * Connect the 96 Boards Sensors to your PC via the micro USB port.
+    * When Windows detects a new device and the wizard to install a driver prompts, choose the option to select a driver on the computer, and select the unzipped zip file you downloaded earlier. 
+      * If the wizard does not pop up, open the Device Manager (Control Panel → Hardware and Sounds). Right-click the FT230X 96Boards Console, and choose to update driver software. Choose the unzipped zip file you downloaded earlier.
+    * The device should be recognized by the computer as a USB Serial Converter, and the computer should also discover new USB Serial Ports. Right-click on it, and update the driver software using similar steps.
 
-
-## Dragon Board のターミナルに接続
-まずはターミナルに接続してコマンドラインシェルでボードの操作をできるようにします。
-
-### ボード単体でターミナルに接続 (ディスプレイがある場合)
-HDMI ディスプレイを繋いでいる場合、タスクバーなどが無いシンプルなデスクトップですが通常の Linux にログインしている状態と同じです (電源を入れると自動的に root ユーザとしてログインします)。マウスの右クリックメニューから Terminals ⇒ Xterm を起動します。
-
-### USB シリアルコンソールでターミナルに接続 (ディスプレイがない場合)
-96 Boards Sensors の micro USB コネクタとパソコンを繋ぐと USB シリアルコンソールとして使用できます。Dragon Board 本体の micro USB 端子はシリアルコンソールとして使用できません。96 Boards Sensors が無い場合は既に WiFi 設定が完了していて SSH 接続出来るか HDMI ディスプレイを使って直接操作できる必要があります。
-
-* 96 Boards Sensors の Micro USB コネクタとパソコンを接続してください
-  * 拡張ボード側です。Dragon Board 側の micro USB はシリアルコンソールとしては利用できません
-* Windows でターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) を使用する場合:
-  * ttermpro.exe を起動し Serial で Port に `COM3: USB Serial Port (COM3)` などとなっているものを選択します。
-  * Setup メニューの Serial port... を開き Baud Rate を 115200 に変更します。
-  * `dragonboard-410c-32 login:` のように表示されるのでログインするユーザ名を `root` と入力します
-    * 表示されない場合は USB ケーブルを挿したままで Dragon Board を再起動 (電源ケーブル抜き差し) してください。Linux 起動プロセスのログメッセージが表示された後、ログインプロンプトが表示されます (プロセスが表示されるがプロンプトが出ない場合は一度エンターキーを押すと表示されることがあります)。
-  * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
-* Mac の場合:
-  * `ls /dev/tty.*` で tty デバイスのリストを確認
-    * Mac では `/dev/tty.usbserial-DACRG7O` などがリストに出てきますが、この値はマシンによって異なります。各自の端末で実際に表示された tty デバイス名を使用してください。
-  * `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` のように通信速度を 115200 ボー、デバイス名を先ほどのパスで指定してシリアルコンソールに接続します
-    * -s オプションで通信速度を指定しないと正しく通信できません
-    * `Connected.` と表示されますがこれは USB ケーブルの先に端末があるかどうかに関わらず通信ポートとして準備が出来たという意味です。電源が入っていなかったりボードのシェルにログインできていない状態でもそのように表示されます。
-  * `Password:` というプロンプトが表示されるため Mac のログイン時に使用しているパスワードを入力してください。
-    * このコマンドの実行には Mac の管理者権限が必要であり `sudo` コマンドを使用するため Mac の管理権限を持つユーザのパスワード入力が求められます。
-  * `dragonboard-410c-32 login:` のように表示されるのでログインするユーザ名を `root` と入力します
-    * 表示されない場合はエンターキーを押してください。エンターキーを押すまで `Connected.` の表示で停止したままになることがあります。
-  * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
+    * When the USB Serial Port is recognized and a port number (something like COM3) is given, installation is complete.
 
 
-## Dragon Board の初期設定
-まずは WiFi に接続して IP アドレスを確認します。
+## Booting the Dragon Port Terminal
+You must first connect to the Terminal, and make it operable via the command line shell
 
-### WiFi に接続する
-nmtui コマンドを使って WiFi に接続します。WiFi ネットワークは SSID が公開されており、接続している端末間での通信のフィルタリングがされていないものを用意してください。スマートフォンでテザリングしてそのネットワークに接続しても構いません。
+### Booting Terminal directly from the board (for when you have a display)
+If you have an HDMI display connected, it is virtually the same as when you are logged onto any Linux computer (though there’s no taskbar and everything). When you power on the device, it automatically logs in as the root user. Right -click on the mouse and select Terminals → Xterm.
 
-* (上記手順で Dragon Board のターミナルに接続します)
-* `nmtui` コマンドを実行します。テキストベースの GUI で簡単に WiFi に接続できます。
-* `Activate a connection` を選択、接続したい SSID を選択します。
-* `Authentication required by wireless network` ダイアログで WiFi ネットワークのパスワードを入力、Quit を選択します。
-* `nmcli device status` コマンドで接続しているネットワーク一覧を確認できます。wlan0 の STATE が connected になっていれば接続完了です。
+### Booting Terminal via an USB serial console (for when you don’t have a display)
+The 96 Boards Sensors can be used as a USB serial console when connected to a PC via micro USB. The micro USB port on the Dragon Board can not be used as a serial console. If you do not have a 96 Boards Sensors, you must either have a SSH connection set up with a Wi-Fi connection, or have an HDMI display.
+
+* Connect the 96 Boards Sensors to your PC using the micro USB connector.
+  * Make sure you use the port on the mezzanine board - the micro USB port on the Dragon Board can not be used as a serial console.
+* On Windows using [Tera Term](https://ja.osdn.net/projects/ttssh2/) :
+  * Launch ttermpro.exe  and us Serial and select the port. It should look something like `COM3: USB Serial Port (COM3)`.
+  * Open "Serial Port… " from the Setup menu and change the Baud Rate to 115200.
+  * When prompt to login with something like `dragonboard-410c-32 login:` enter `root` for the username.
+    * If this doesn’t show, keep the Dragon Board connected via USB and reboot it (unplug and replug). After the Linux boot process log shows, the login prompt should show. (if the booting process shows but the login prompt doesn’t try pressing Enter).
+  * Login is complete once the `root@dragonboard-410c-32:~#` shell displays.
+* On Mac OS:
+  * Display tty device list with `ls /dev/tty.*` 
+    * Something like `/dev/tty.usbserial-DACRG7O` will show up on the list but its value will differ between machines. Choose the device that shows up on your mac.
+  * Set connection speed to 115200, and use the device name shown in the previous step to connect to the serial console:  `sudo cu -s 115200 -l /dev/tty.usbserial-DACRG7O` 
+    * Connection speed must be specified using the -s option for it to work
+    * It will display `Connected.`  but this only means that the computer is ready to work as a connection port, and does not have to do with if there is a device connected to the USB cable - it will show even if the bord power is off or if you haven’t logged into the board shell yet.
+
+  * When it prompts `Password:` , enter your password to login to your mac user account. 
+    * To use this command you will need to have the Administrative role on the Mac device, and will need the password for an administrative account to use the  `sudo` command.
+  * When prompted to login with `dragonboard-410c-32 login:` enter `root` as username.
+    * If the login prompt does not show, try pressing enter. Sometimes it pauses after displaying the `Connected.` message.
+  * Login is complete once you see the shell `root@dragonboard-410c-32:~#` 
+
+
+## Initializing the Dragon Board
+First you will connect to Wi-Fi and look up your IP address.
+
+### Connecting to Wi-Fi
+We will connect to Wi-Fi using the nmtui command. Make sure you have an Wi-Fi network that has an open SSID and does not filter connections between connected devices. You can also use your smartphone to create a personal hotspot and use that network.
+
+* (Use the above described steps to connect to the Dragon Board Terminal.)
+* Enter the `nmtui` command. This will let you connect to a Wi-Fi network using a simple text-based GUI.
+* Select `Activate a connection` and select the SSID for the network you want to use.
+* When the `Authentication required by wireless network` dialogue shows, enter the Wi-Fi password and select “Quit.”
+* The `nmcli device status` lets you see the list of networks you are connected to. The STATE of wlan0 for your network should show “connected.”
+す。
 
   ```
   root@dragonboard-410c-32:~# nmcli device status
@@ -164,11 +167,11 @@ nmtui コマンドを使って WiFi に接続します。WiFi ネットワーク
   sit0    sit       unmanaged  --
   ```
 
-* 実際に外部ネットワークへの接続を確認したい場合は `ping github.com` などのコマンドで疎通確認してください。
+* Use a command such as `ping github.com` to check to see if you are connected to the Internet.
 
 
-### IP アドレスを確認する
-* `ip addr` コマンドを実行してください。次のように IP ネットワーク情報が表示されるので、WiFi ネットワーク (wlan0) の IPv4 アドレス (inet の値) を読み取ります。以下の出力例の場合では `192.168.11.3` の部分です。それに続く `/24` などの部分はサブネットマスク、`brd 192.168.11.255` などはブロードキャストアドレスです。
+### Checking your IP address
+* Execute command `ip addr` . This should show your IP network information like the example shown below. Check the IPv4 address (the inet value) for the Wi-Fi network (wlan0). For the example shown below, this will be`192.168.11.3` The  /24 after the address is the sub-netwrok mask, and `brd 192.168.11.255` shows the boradcast address.
 
    ```
   root@dragonboard-410c-32:~# ip addr
@@ -188,11 +191,11 @@ nmtui コマンドを使って WiFi に接続します。WiFi ネットワーク
          valid_lft forever preferred_lft forever
   ```
 
-### root ユーザのパスワードを設定する (optional)
-Dragon Board を他の人と同じネットワーク (WiFi) に接続する場合、他の人が勝手に (もしくは誤って) 接続しないよう、自分のボードの root ユーザにパスワードを設定します。設定後はシリアルコンソールや SSH で接続するときにそのパスワードが求められるので注意してください。
+### Setting a password for the root user (optional)
+When connecting the Dragon Board to a shared network, there is a chance that someone (either maliciously or accidentally) connect to your board. To prevent this, you can set a password for the root account of your board. Once you set a password, the board will prompt for the password when you connect to it via a serial console or SSH.
 
-* `passwd` コマンドを実行します
-* 新しく設定するパスワードの入力が 2 回求められるため、同じパスワードを入力します。
+* Enter command `passwd` 
+* Enter a password of your choice. It will prompt for the same password twice for confirmation. 
   ```
   root@dragonboard-410c-32:~# passwd
   Enter new UNIX password:
@@ -201,20 +204,21 @@ Dragon Board を他の人と同じネットワーク (WiFi) に接続する場�
   ```
 
 
-## SSH (WiFi 経由)で Dragon Board に接続する
-パソコンから SSH コマンドを使って WiFi 経由で Dragon Board のターミナルに接続できます。両方の端末が同じネットワークに接続している必要があるので注意してください。
+## Connecting to the Dragon Board using SSH (via Wi-fi)
+You can log onto your Dragon Board Terminal via Wi-Fi using SSH. To do this, both devices must be connected to the same network.
 
-### Dragon Board と Mac を同じネットワークに接続する
-* 上記手順で Dragon Board を WiFi に接続します。
-* パソコン側も同じ WiFi ネットワークに接続します。
+### Connect the Dragon Board and Mac to the same network.
+* Use above described steps to connect the Dragon Board to Wi-Fi.
+* The PC you are using should be connected to the same network
 
-### SSH で Dragon Board に接続する (コマンドライン接続する場合)
-Windows で MSYS や Cygwin を使っていたり Mac/Linux 環境でコマンドラインの ssh を使用する場合です。
+### Logging onto the Dragon Board with SSH (using command line)
+These steps are for using MSYS or Cygwin on Windows or using ssh on the command line in Mac/Linux environments.
 
-* パソコンで新しいターミナルウィンドウまたはタブを起動してください。Dragon Board のシェルに接続しているターミナルではありません。
-* `ssh root@192.168.11.3` のように @ の前後に Dragon Board のユーザ名と IP アドレスを指定して接続します。
-  * ボードのユーザ名は `root` です。ボードの IP アドレスは上記のように事前に Dragon Board 上で `ip addr` コマンドを使って確認します。
-* SSH 初回接続時はサーバ (ボード) 側のフィンガープリントが表示されるので `yes` と入力します。IP アドレスが変わる毎に同じ確認が表示されますが、同じ IP アドレスで 2 度目以降の接続をするときには表示されません。
+* Open a new terminal window/tab on your computer. This should not be the terminal that is connected to the Dragon Board.
+* Enter `ssh root@192.168.11.3` , i.e your Dragon Board username before @ and your IP address after.
+  * The username for the board is `root` . You should have check the board’s IP address using the `ip addr` command on the Dragon Board beforehand as described in the above steps.
+
+* When connecting with SSH for the first time, the server(board) fingerprint will show, so enter `yes` . This will happen every time your IP address changes.
 
   ```
   $ ssh root@192.168.11.3
@@ -226,31 +230,32 @@ Windows で MSYS や Cygwin を使っていたり Mac/Linux 環境でコマン�
   root@dragonboard-410c-32:~#
   ```
 
-  * Dragon Board の root ユーザにパスワードを設定している場合はパスワードを聞かれるので入力します
-  * `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
+  * If you set a password for the Dragon Board root user, it will prompt for it.
+  * Login is complete once you see shell `root@dragonboard-410c-32:~#` .
 
-### SSH で Dragon Board に接続する (Tera Term を使う場合)
-Windows でターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) を使用する場合です。
+### Logging onto the Dragon Board with SSH (using tera Term)
+These are steps for using [Tera Term](https://ja.osdn.net/projects/ttssh2/) on Windows to login.
 
-* ターミナルエミュレータ [Tera Term](https://ja.osdn.net/projects/ttssh2/) をインストールしてください。
-* エクスプローラなどから ttermpro.exe を起動し TCP/IP の Host に上記で調べた Dragon Board の IP アドレスを入力します。
-* Service が SSH になっていることを確認してください
-  * 初回は SECURITY WARNING としてサーバホストのフィンガープリントが表示されますので Continue してください
-* Dragon Board 上のユーザ名 (root) とパスワード (初期設定では空。自分で設定した場合はそれ) を入力して `OK` をクリックします。
-* `root@dragonboard-410c-32:~#` のようにシェルが表示されログイン完了です。
+* Install the Terminal emulator [Tera Term](https://ja.osdn.net/projects/ttssh2/) .
+* Open ttermpro.exe from the explorer, and enter the IP address for the Dragon Board in the “Host” box for TCP/IP.
+* Check that SSH is selected for Service.
+  * If this is your first time logging in, it will show SECURITY WARNING with the server host fingerprint. Continue.
+* Enter the Dragon Board username (root)  and password (if you didn’t set one up, leave it blank) and click  `OK` .
+* Login is complete once the `root@dragonboard-410c-32:~#` shell displays. \
 
 
-## サンプルスクリプトを転送する
-パソコンから SSH (WiFi) やシリアルコンソール (USB) を使ってファイルを転送できます。
+## Transferring the Sample Script
+You can transfer files from your computer using SSH (Wi-Fi) or serial console(USB).
 
-### WiFi 経由で scp を使って転送する場合 (推奨)
+### Transferring files via Wi-Fi using scp (recommended)
 
-* サンプルスクリプト集は [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts/) リポジトリの [grove-samples ディレクトリ](https://github.com/mozilla-japan/gecko-embedded-scripts/tree/master/grove-samples) に入っています。
-* [リポジトリをまとめて ZIP としてダウンロード](https://github.com/mozilla-japan/gecko-embedded-scripts/archive/master.zip)してください。(git clone する場合、ZIP にまとめるか以下のファイル転送を単一ファイルではなくディレクトリ全体のコピーとしてください)
-* パソコンで新しいターミナルウィンドウまたはタブを起動してください。Dragon Board のシェルにシリアルコンソールや SSH で接続しているターミナルではありません。
-* `scp gecko-embedded-scripts-master.zip root@192.168.11.3:~` コマンドで ZIP ファイルをパソコンから Dragon Board のホームディレクトリに転送します。
-  * scp コマンドは cp コマンド同様にコピー元とコピー先を引数に取りますが、ファイルパスの前に `root@192.168.11.3:` のように、リモートサーバのユーザ名と IP アドレスと `:` を付けることで、ローカルマシンでは無くリモートサーバ上のファイルやディレクトリを指定できます。この例の場合コピー先のディレクトリは `~` つまりホームディレクトリを指定しています。
-  * ZIP ファイル単体では無く ZIP 展開済みもしくは git clone したフォルダをコピーしたい場合は `scp -r gecko-embedded-scripts-master/grove-samples root@192.168.11.3:~/gecko-embedded-scripts-master` のようにコピー元のファイルを含むディレクトリとコピー先のディレクトリを -r オプション付きで指定します。
+* You can find sample scripts from the [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts/) repository in the  [grove-samples directory](https://github.com/mozilla-japan/gecko-embedded-scripts/tree/master/grove-samples).
+* [Download the entire repository as a zip.](https://github.com/mozilla-japan/gecko-embedded-scripts/archive/master.zip) (If using git clone, zip the contents into a single file, or copy the entire directory instead of single files when performing the below transfer)
+* Open a new Terminal window/tab on your computer. This should not be the terminal that is connected to the Dragon Board.
+* Enter command `scp gecko-embedded-scripts-master.zip root@192.168.11.3:~` to transfer the zip file to the Dragon Board home directory.
+  *The scp command (like the cp command) requires both the origin and destination directory for its arguments, but you can add a line like `root@192.168.11.3:` with the username and IP address of the remote server followed by a `:` o specify directories and files on a remote server. In this case the destination directory is specified as `~` or the home directory.
+  *To copy an unzipped folder or a folder that you cloned with git clone (instead of single files), enter  `scp -r gecko-embedded-scripts-master/grove-samples root@192.168.11.3:~/gecko-embedded-scripts-master` ith the original directory and the -r option for the new directory.
+
 
   ```
   $ scp gecko-embedded-scripts-master.zip root@192.168.11.3:~
@@ -258,8 +263,8 @@ Windows でターミナルエミュレータ [Tera Term](https://ja.osdn.net/pro
   ```
 
 
-### USB ケーブルのシリアルコンソールで転送する場合
-micro USB ケーブルでのシリアルコンソール接続でもファイルの転送は可能です。但しここでは説明を省略します。WiFi 接続が使えない場合などは例えば http://d.hatena.ne.jp/hirose31/20060910/1157901142 などの説明を参考にしてください。
+### Transferring files via USB cables with serial console
+You can also transfer files using micro USB cables, but steps to do so will not be described here. If you do not have a Wi-Fi connection, you can check pages like http://d.hatena.ne.jp/hirose31/20060910/1157901142  for instructions.
 
 ## Dragon Board 上で Node を動かす
 
