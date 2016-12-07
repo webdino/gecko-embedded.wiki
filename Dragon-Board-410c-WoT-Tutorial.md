@@ -1,5 +1,8 @@
 # Dragon Board による WoT チュートリアル
 
+## Translations:
+[English translated version](Dragon-Board-410c-WoT-Tutorial-(English))
+
 ## このチュートリアルについて
 Web 技術だけで Real (センサーやハードウェアの入出力) × Virtual (Web ブラウザによる画面出力) + Network (サーバとのネットワーク通信でサービス連携) の基礎を学びつつ Web of Things (あるいは単に IoT) 時代のハードウェアデバイスの体験やプロトタイピング開発を始めていただくためのチュートリアルです。
 
