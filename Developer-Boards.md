@@ -192,8 +192,20 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
 
 * [AM5K2Ex](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a15/am5k2ex/overview.page) (対象外)
   * CPU: Cortex-A15 1.25GHz ~ 1.4GHz dual/quad core
-  * GPU: なし
+  * **GPU: なし**
   * 航空、通信、テレコム、産業用制御、プロセス制御、ミリタリーなどの用途想定でかなり高価 ($85.0~) だが GPU を搭載しておらずブラウザエンジンを用いたプラットフォーム向けではない
+
+
+### Toshiba - ApP Lite シリーズ  (本プロジェクト未対応)
+Toshiba は ApP Lite シリーズというアプリケーションプロセッサを持っており、TZ3000, TZ5000 といった高性能なシリーズは (計画段階で？) クローズしてしまったが TZ2000 シリーズが使える可能性あり。
+
+* [TZ2000 シリーズ](http://toshiba.semicon-storage.com/jp/product/assp/applite/tz2000.html)
+  * 音声・画像データマイニング及び通信セキュリティを強化したアプリケーションプロセッサ  
+* [TZ2102XBG](http://toshiba.semicon-storage.com/jp/product/assp/applite/detail.TZ2102XBG.html)
+  * CPU: Cortex-A9 600MHz
+  * **GPU なし**
+  * LCD: 最大 WVGA (800×480) 60fps
+  * 公式開発ボード: [RBTZ2100-1MA (スターターキット)](RBTZ2100-1MA)
 
 
 ### MediaTek - xxx シリーズ (本プロジェクト未対応)
