@@ -159,6 +159,9 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
     * Linux Kernel: 4.4.19+ (2016 LTS), U-Boot: 2016.05, Yocto: 2.1 (Krogoth), Linaro Toolchain (5.3), Wayland: 1.9
   * Yocto Linux, Ubuntu, Debian などに対応。Ubuntu 14.04, 16.04 もサポート
 
+* TI E2E Support Community
+  * [Sitara Processors](https://e2e.ti.com/support/arm/sitara_arm/)
+
 * **[AM57x シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a15/am57x/overview.page)**
   * [シリーズの SoC 比較図](http://www.tij.co.jp/general/docs/datasheetdiagram.tsp?genericPartNumber=AM5728&diagramId=59008)
   * CPU: Cortex-A15 500MHz/1.5GHz single/dual core
