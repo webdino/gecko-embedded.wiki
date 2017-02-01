@@ -71,6 +71,8 @@
     * タッチパネル
   * 搭載ボード: [i.MX7 96Boards](https://www.youtube.com/watch?v=F2EsjiLxGds) - 発表済みだが 2016/09 現在で未発売
 
+* [i.MX8](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors/i.mx-8-processors/i.mx-8-family-arm-cortex-a53-cortex-a72-virtualization-vision-3d-graphics-4k-video:i.MX8)
+  * CPU: ARM Cortex-A53 quad and ARM Cortex-A72 dual and Cortex-M4F dual
 
 ### Renesas Electronics - RZ/G シリーズ
 Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビデオコーデックが必要な機器向けに設計した高機能プロセッサ RZ/G プロセッサの情報をまとめます。
