@@ -77,12 +77,16 @@
 ### Renesas Electronics - RZ/G シリーズ
 Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビデオコーデックが必要な機器向けに設計した高機能プロセッサ RZ/G プロセッサの情報をまとめます。
 
-* [RZ シリーズ](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz.html)
+* [RZ シリーズ (ファミリ)](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz.html)
   * FullHD サポート
   * 画像表示 + 3D、動画対応
   * Linux BSP: http://elinux.org/RZ-G
   * U-Boot、Kernel、ルートファイルシステムはYocto Projectを利用して提供されます
   * Kernelバージョン：LTSI-3.10
+
+* [RZ/G1C](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1c.html)
+  * CPU: Cortex-A7 1.0GHz dual
+  * GPU: [PowerVR](Power-VR) SGX531 260MHz
 
 * [**RZ/G1E**](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1e.html)
   * CPU: Cortex-A7 1.0GHz dual
