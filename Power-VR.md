@@ -9,6 +9,9 @@ Imagination Technologies 社が設計する GPU。iPhone, PS Vita, ルネサス 
   * [2008/04/08 イマジネーションが新POWERVR SGXグラフィックスコアをルネサスに供与](http://jp.imgtec.com//news/detail.asp?ID=406)
   * [2008/10/07 イマジネーション、業界をリードするPOWERVR SGXファミリーの全製品の設計完了を発表](http://jp.imgtec.com//news/detail.asp?ID=417)
   * [POWERVR SGX540 from Imagination Technologies now in silicon](https://imgtec.com/news/press-release/powervr-sgx540-from-imagination-technologies-now-in-silicon/)
+* SGX531 (Series 5)
+  * OpenGL ES 2.0
+  * 1.6 GFLOPS@200MHz
 * SGX535 (Series 5)
   * OpenGL ES 2.0
   * iPhone 4 の A4 SoC で採用された GPU
