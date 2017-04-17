@@ -10,11 +10,14 @@ Warp!!は[リネオソリューション](http://www.lineo.co.jp/)の開発す�
 　（USBケーブルはmicroUSBと標準USBのケーブルで、microUSB側を開発ボードの「デバッグUSB」、標準USBをPC側に挿す）
 2. macのターミナルを起動し、USBのシリアル変換デバイスの名前をチェック
 
-`$ ls /dev/tty.usb* `
-`/dev/tty.usbmodem1422 ` (これは一例）
+- `$ ls /dev/tty.usb* `
+- `/dev/tty.usbmodem1422 ` (これは一例）
 
 3. `$ screen /dev/tty.usbmodem1422 115200`
 　と入力する（115200はボーレートで、開発ボードによって変わる）
 4. 開発ボードの電源を入れ、すぐにターミナルで何かのキーを押す（スペースなど）
 5. SDカードからの起動が中断し、コマンド入力待ちになる
 6. `$ warp`  と入力するとwarpで保管されたスナップショットから起動する
+
+### Warp!!利用についての注意
+Warp!!の利用については、リネオソリューションズとライセンス契約が必要です。詳細は[リネオソリューションズ](http://www.lineo.co.jp/modules/company/contact.html)にお問い合わせください
