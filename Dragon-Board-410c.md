@@ -73,6 +73,7 @@ OS イメージを書き換えるにはまず Dragon Board を Fastboot モー�
       * xterm などはしっかり動きますが、現状のビルドでは firefox は非常に重たいなど実用的ではありません
       * localhost のファイルを Firefox で読み込んだ場合の表示結果確認程度なら `firefox http://localhost:3000/` のように URL を指定して起動することで表示結果を確認できます (かなり時間がかかります)。
 * WiFi の設定と確認
+  * `nmcli` で WiFi 接続設定が可能。 `nmcli device wifi connect $SSID password $PASSWORD` な感じで。
   * `nmtui` コマンドを使ってテキストベースの GUI で WiFi 接続が可能です。
     * ローカルネットワーク内で mdns などで認識するホスト名を `dragonboard-410c-32.local` から変更したい場合は `Set system hostname` を選択、ホスト名を書き換えて OK を選択してください。
   * `ip addr` コマンドで割り当てられたアドレスを確認できます (wlan0 の inet 行に出力されます)。
