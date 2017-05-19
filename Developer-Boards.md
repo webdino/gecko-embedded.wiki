@@ -92,7 +92,6 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * CPU: Cortex-A7 1.0GHz dual
   * GPU: [PowerVR](Power-VR) SGX540 260MHz
   * **公式評価ボード (Starter Kit): [RZ/G1E-SK = ISLAY](http://elinux.org/RZ-G/Boards/SK-RZG1E)**
-    * このプロジェクトの RZ/G シリーズ対応開発のメインで使用しているボードです
     * Starter Kit 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/renesas-electronics-america/YR8A77450S000BE/YR8A77450S000BE-ND/5956305) - [English Page](http://www.digikey.com/product-search/en?keywords=renesas%20rz%20G1E) - $300 程度
     * ドライバが評価版になっており 3 時間以上連続起動できないことに注意 (issue #11)
   * 外部タッチパネル: [LCD-KIT-B01](http://www.apnet.co.jp/product/xg/items/lcd_kit_b01.html) - 2.5 万円くらい
@@ -117,6 +116,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
     * Armadillo シリーズは製品用の量産ボード、Armadillo-EVA シリーズは SoC の評価ボード
     * Yoctoレシピは[別途DVDを請求](http://armadillo.atmark-techno.com/news/20141212/yocto)する必要があるようです。
   * **開発キット: [iWave RZ/G1M Q7 開発キット (RainboW-G20D Q7)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1m-dev2.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)**
+    * このプロジェクトの RZ/G シリーズ対応開発のメインで使用しているボードです
     * Memory 1GB, 7' タッチパネルの解像度は 800x480 と低め
     * 展示会などでのデモを見せるためのボードとして利用
 
@@ -224,19 +224,20 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
 ### Linaro - 96Boards シリーズ
 [Linaro](http://www.linaro.org/) がオープンな仕様に基づき各 ARM Cortex−A SoC を搭載した低コストでフットプリントの小さい[ボードとプラットフォームを提供](https://www.linaro.org/news/linaro-announces-96boards-initiative-accelerate-arm-software-development/)している [96Boards](http://www.96boards.org/about/) についてまとめます。Linaro が用意していて OpenEmbedded をサポートし、技適の工事設計認証も通しているボードがあったりする、スマホなどでも使われる比較的高性能の SoC を組み込み向けに使うための評価・開発ボードとして便利な Single Board Computer のシリーズです。
 
-製品ラインとしてはエディションが 2 つに分かれており、Consumer Edition は IoT、モバイル、組み込み系、デジタルホームをターゲットに含むクレジットカードサイズ (54x85mm, Raspberry Pi とほぼ同じ) のボード、Enterprise Edition はネットワークやサーバ向けをターゲットにした mini ITX サイズのボードです。
+製品ラインとしてはエディションが 2 つに分かれており、Consumer Edition は IoT、モバイル、組み込み系、デジタルホームをターゲットに含むクレジットカードサイズ (55x85mm, Raspberry Pi とほぼ同じ) のボード、Enterprise Edition はネットワークやサーバ向けをターゲットにした mini ITX サイズのボードです。
 
 96Boards シリーズのボード向けの移植や WoT プラットフォーム開発などについては [Project Onyx](Project-Onyx) のページを参照。
 
 * [96Boards プロジェクトのアナウンス](http://www.linaro.org/blog/96boards-open-source-hardware/)
 * [96Boards についてのスイッチサイエンスの説明](https://trac.switch-science.com/wiki/96Boards)
+* AC アダプタが別売りかつ日本ではあまり見かけない仕様のプラグ (EIAJ-3: 外径 4.75mm, 内径 1.7mm) なので [AC アダプタ](http://www.chip1stop.com/dispDetail.do?partId=AIKO-0000007) と[変換プラグ](http://www.chip1stop.com/dispDetail.do?partId=SUEL-0000001) もセットで購入が必要な点に注意
 * [96Boards mezzanine products](https://www.96boards.org/products/mezzanine/)
   * IoT などの用途向けにインターフェイスを拡張するドーターボードを Mezzanine 製品としてラインナップしている。
   * 手軽にシリアルコンソールを使いたいだけなら [96Boards UART Serial Adapter](https://www.switch-science.com/catalog/2578/) が安いし便利。
   * [Grove](Grove) のセンサー類と組み合わせて使う場合 [96Boards Sensors](https://www.switch-science.com/catalog/2852/) が便利。これに各種センサー類をセットにした [Starter Kit](https://www.amazon.co.jp/dp/B01EJHGVIY) もありだが、販売元が Seedstudio などだと国内在庫ではなく到着まで 2-3 週間かかることがあるので注意 (急ぐ場合はキットではなく本体とセンサー類を個別に国内在庫のあるところから買う)。
 
 * **[Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)**
-  * Consumer Edition (54x85mm, クレジットカードサイズ)
+  * 96Boards Consumer Edition (55x85mm, クレジットカードサイズ)
   * CPU: Cortex-A53 1.2GHz 4 core
   * GPU: Adreno 306 400MHz
   * RAM: 1GB
@@ -244,20 +245,27 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * Other: Bluetooth 4.1, GPS
   * Qualcomm Snapdragon 410 はミドルレンジスマホなどで採用されている SoC で Embedded 向けにも使えると謳われている ([代理店インタビュー記事](http://www.aps-web.jp/magazine/qualcomm/v12/)なども参照)。Qualcomm 初の 64bit SoC でもある。[Yocto のビルド手順は Linaro の該当リポジトリ](https://github.com/Linaro/documentation/blob/master/Reference-Platform/CECommon/OE.md)参照。
   * Dragon Board 410c の入手先: [チップワンストップ](http://www.chip1stop.com/dispDetail.do?partId=ARRD-0000033) が[日本独占販売中](http://sp.chip1stop.com/dragonboard410c/), [Switch Science のページはあるが入荷見込みなし](https://www.switch-science.com/catalog/2577/) - 11000 円で販売開始、9800 円に値下げされた (アメリカでは $75 とさらに安い)
-    * AC アダプタが別売りかつプラグが日本ではあまりない仕様なので [AC アダプタ](http://www.chip1stop.com/dispDetail.do?partId=AIKO-0000007) と[変換プラグ](http://www.chip1stop.com/dispDetail.do?partId=SUEL-0000001) もセットで購入が必要な点に注意
   * 開発に関するメモは [Dragon Board 410c の個別ページ](Dragon-Board-410c)を参照してください
 
 * [HiKey Board (LeMaker)](http://www.96boards.org/product/hikey/) - with HiSilicon Kirin 620
-  * Consumer Edition (54x85mm, クレジットカードサイズ)
+  * 96Boards Consumer Edition (55x85mm, クレジットカードサイズ)
   * CPU: Cortex-A53 1.2GHz 8 core
   * GPU: Mali 450MP4 500MHz
   * RAM: 1GB or 2GB
   * WiFi: 802.11b/g/n 2.4GHz (TI WL1835MOD, 技適通過)
-  * Other: Bluetooth 4.1LE、[その他の端子類は QuickStart などを参照](http://www.96boards.org/documentation/ConsumerEdition/HiKey/Quickstart/README.md/)
   * HiSilicon Kirin 620 は Huawei P8lite などスマホやタブレットなどで使われている SoC で [Qualcomm Snapdragon 615 くらいの性能](http://laptopmedia.com/highlights/qualcomm-snapdragon-615-vs-huaweis-hisilicon-kirin-620-benchmark-performance-comparison/)
   * [Clear Key の Chromium CDM で EME サポートした最初のプラットフォーム](http://www.linaro.org/blog/engineering-update-16-04/)
   * HiKey 96Board 入手先: [Switch Science](https://www.switch-science.com/catalog/2569/) - 15000 円程度
-    * AC アダプタは別売りなので注意
+
+* [HiKey 960](http://www.96boards.org/product/hikey960/) - with Huawei Kirin 960
+  *  96Boards Consumer Edition (55x85mm, クレジットカードサイズ)
+  * CPU: Cortex-A73 1.8GHz 4 core + Cortex-A53 2.4GHz 4 core (big.LITTLE)
+  * GPU: Mali G71 MP8
+  * RAM: 3GB LPDDR4 SDRAM
+  * ROM: 32GB UFS Flash, microSDHC
+  * WiFi: 802.11b/g/n/ac 2.4/5.0GHz
+  * Other: Bluetooth 4.1LE
+  * HiKey 960 入手先: [seeed](https://www.seeedstudio.com/HiKey-960-Development-Board-p-2839.html) - $239, [Switch Science](https://www.switch-science.com/catalog/3251/) - 31000 円程度
 
 * [MediaTek X20 Development Board](http://www.96boards.org/product/mediatek-x20/) - with MediaTek X20 (対象外)
   * Consumer Edition (54x85mm, クレジットカードサイズ)
