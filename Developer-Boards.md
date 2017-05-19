@@ -87,6 +87,10 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
 * [RZ/G1C](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1c.html)
   * CPU: Cortex-A7 1.0GHz dual
   * GPU: [PowerVR](Power-VR) SGX531 260MHz
+  * USB2.0, Gigabit Ethernet, CAN, GPIO, HDMI, LVDS
+  * **開発キット**: [iWave RZ/G1C-PF 開発キット](http://www.iwavejapan.co.jp/product/embedded%20BSP%20G1C.html)
+    * Renesas Marketplace: [iWave RZ/G1C-PF開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000005.html)
+    * Raspberry Pi と一部コネクタの配置や 40pin I/O 拡張コネクタが共通化されているカードサイズボード (85mm x 56mm)
 
 * [**RZ/G1E**](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1e.html)
   * CPU: Cortex-A7 1.0GHz dual
@@ -95,7 +99,8 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
     * Starter Kit 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/renesas-electronics-america/YR8A77450S000BE/YR8A77450S000BE-ND/5956305) - [English Page](http://www.digikey.com/product-search/en?keywords=renesas%20rz%20G1E) - $300 程度
     * ドライバが評価版になっており 3 時間以上連続起動できないことに注意 (issue #11)
   * 外部タッチパネル: [LCD-KIT-B01](http://www.apnet.co.jp/product/xg/items/lcd_kit_b01.html) - 2.5 万円くらい
-  * **開発キット: [iWave RZ/G1E SODIMM 開発キット (iW-RainboW-G22D-SODIMM)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1e-dev-kit.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)**
+  * **開発キット: [iWave RZ/G1E-PF 開発キット (iW-RainboW-G22D-SODIMM)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1e-dev-kit.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)**
+    * Renesas Marketplace: [iWave RZ/G1E 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000004.html)
     * Memory 512MB, タッチパネルの解像度は 480x272 と超小さい。
   * 廉価版ボード: [LCB SILK](http://elinux.org/R-Car/Boards/SILK) - 本プロジェクトではまだ利用していません (貢献者募集中)
 
@@ -103,19 +108,22 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * CPU: Cortex-A15 1.5GHz Dual
   * GPU: [PowerVR](Power-VR) SGX544MP2 dual 312MHz
   * NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
+  * **開発キット: [iWave RZ/G1N-PF 開発キット](http://www.iwavejapan.co.jp/product/RENESASRZPLATFORM.html)
+    * Renesas Marketplace: [iWave RZ/G1N 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000003.html)
 
-* [RZ/G1M](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1m.html)
+* [**RZ/G1M**](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1m.html)
   * CPU: Cortex-A15 1.5GHz dual
   * GPU: [PowerVR](Power-VR) SGX544MP2 dual 520MHz
   * NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
   * **公式評価ボード (スターターキット): [RZ/G1M-SK = HIGHLAND](http://elinux.org/RZ-G/Boards/SK-RZG1M)**
     * ドライバが評価版になっており 3 時間以上連続起動できないことに注意 (issue #11)
     * Starter Kit 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/renesas-electronics-america/YR8A77430S000BE/YR8A77430S000BE-ND/5956304) - [English Page](http://www.digikey.com/product-detail/en/renesas-electronics-america/YR8A77430S000BE/YR8A77430S000BE-ND/5956304) - $400 程度
-  * **評価ボード: [Armadillo-EVA 1500](http://armadillo.atmark-techno.com/armadillo-eva-1500)**
+  * 評価ボード: [Armadillo-EVA 1500](http://armadillo.atmark-techno.com/armadillo-eva-1500)
     * [Armadillo-EVA 1500 入手先リンク集](http://www.atmark-techno.com/purchase/onlineshop) - 10万円くらい
     * Armadillo シリーズは製品用の量産ボード、Armadillo-EVA シリーズは SoC の評価ボード
-    * Yoctoレシピは[別途DVDを請求](http://armadillo.atmark-techno.com/news/20141212/yocto)する必要があるようです。
+    * Yocto レシピは[別途 DVD を請求](http://armadillo.atmark-techno.com/news/20141212/yocto)する必要があるようです。
   * **開発キット: [iWave RZ/G1M Q7 開発キット (RainboW-G20D Q7)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1m-dev2.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)**
+    * Renesas Marketplace: [iWave RZ/G1M 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000002.html)
     * このプロジェクトの RZ/G シリーズ対応開発のメインで使用しているボードです
     * Memory 1GB, 7' タッチパネルの解像度は 800x480 と低め
     * 展示会などでのデモを見せるためのボードとして利用
@@ -123,6 +131,8 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
 * [RZ/G1H](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1h.html)
   * CPU: Cortex-A15 1.4GHz quad + Cortex-A7 780MHz quad
   * GPU: [PowerVR](Power-VR) G6400
+  * **開発キット: [iWave RZ/G1H-PF Q7 開発キット](http://www.iwavejapan.co.jp/product/RENESASRZG1H_DEV.html)
+    * Renesas Marketplace: [iWave RZ/G1H 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000001.html)
 
 
 ### Qualcomm - Snapdragon シリーズ
