@@ -101,7 +101,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * 外部タッチパネル: [LCD-KIT-B01](http://www.apnet.co.jp/product/xg/items/lcd_kit_b01.html) - 2.5 万円くらい
   * **開発キット: [iWave RZ/G1E-PF 開発キット (iW-RainboW-G22D-SODIMM)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1e-dev-kit.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)**
     * Renesas Marketplace: [iWave RZ/G1E 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000004.html)
-    * Memory 512MB, タッチパネルの解像度は 480x272 と超小さい。
+    * Memory 512MB, 4.3 インチタッチパネルの解像度は 480x272
   * 廉価版ボード: [LCB SILK](http://elinux.org/R-Car/Boards/SILK) - 本プロジェクトではまだ利用していません (貢献者募集中)
 
 * [RZ/G1N](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1n.html)
