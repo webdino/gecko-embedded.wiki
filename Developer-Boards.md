@@ -130,7 +130,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
 
 * [RZ/G1H](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1h.html)
   * CPU: Cortex-A15 1.4GHz quad + Cortex-A7 780MHz quad
-  * GPU: [PowerVR](Power-VR) G6400
+  * GPU: [PowerVR](Power-VR) G6400 520MHz
   * **開発キット: [iWave RZ/G1H-PF Q7 開発キット](http://www.iwavejapan.co.jp/product/RENESASRZG1H_DEV.html)
     * Renesas Marketplace: [iWave RZ/G1H 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000001.html)
 
