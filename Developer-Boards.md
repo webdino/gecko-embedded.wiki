@@ -264,7 +264,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
 * このシリーズは AC アダプタが別売りかつ日本ではあまり見かけない仕様のプラグ (EIAJ-3: 外径 4.75mm, 内径 1.7mm) なので [AC アダプタ](http://www.chip1stop.com/dispDetail.do?partId=AIKO-0000007) と[変換プラグ](http://www.chip1stop.com/dispDetail.do?partId=SUEL-0000001) もセットで購入が必要な点に注意。仕様上 AC アダプタは 12V/2A を要求しているが [Switch Science の 12V/1.5A 対応アダプタ](https://www.switch-science.com/catalog/1410/) などでも多くの場合は動作する。
 * [96Boards mezzanine products](https://www.96boards.org/products/mezzanine/)
   * IoT などの用途向けにインターフェイスを拡張するドーターボードを Mezzanine 製品としてラインナップしている。
-  * 手軽にシリアルコンソールを使いたいだけなら [96Boards UART Serial Adapter](https://www.switch-science.com/catalog/2578/) が安いし便利。
+  * 手軽にシリアルコンソールを使いたいだけなら [96Boards UART Serial Adapter](https://www.switch-science.com/catalog/2578/) が安いし便利。このアダプタでは UART0,1 いずれかを USB Serial から接続と、GPIOB で制御可能な LED が搭載されている。
   * [Grove](Grove) のセンサー類と組み合わせて使う場合 [96Boards Sensors](https://www.switch-science.com/catalog/2852/) がシリアルコンソールにも使えるし便利。これに各種センサー類をセットにした [Starter Kit](https://www.amazon.co.jp/dp/B01EJHGVIY) もありだが、販売元が Seedstudio などだと国内在庫ではなく到着まで 2-3 週間かかることがあるので注意。
 
 * **[Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)**
