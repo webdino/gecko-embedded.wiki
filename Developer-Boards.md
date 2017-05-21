@@ -4,7 +4,7 @@
 
 但し、Gecko を商用組み込み製品で採用しやすい形で提供することが目的であるため、高性能で低価格なボードであってもプロトタイプやホビー用途向けの SBC など、製品開発時に採用が難しい SoC を用いたボードや、Yocto Project (Open Embedded) の BSP が提供されていないボードは対象外とします。
 
-### NXP (Freescale) - i.MX シリーズ
+## NXP (Freescale) - i.MX
 組み込み製品で幅広く採用されている NXP (Freescale) の i.MX アプリケーションプロセッサの情報をまとめます。
 
 * [i.MX Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores:IMX_HOME)
@@ -14,6 +14,7 @@
   * [IMXLINUX: Embedded Linux for i.MX Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx53-processors/embedded-linux-for-i.mx-applications-processors:IMXLINUX)
   * [i.MX @ Wikipedia(en)](https://en.wikipedia.org/wiki/I.MX), [i.MX @ Wikipedia(ja)](https://ja.wikipedia.org/wiki/I.MX)
 
+### NXP - i.MX6
 * [i.MX6 UL (Ultra Light)](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-6-processors/i.mx6qp/i.mx-6ultralite-processor-low-power-secure-arm-cortex-a7-core:i.MX6UL)
   * CPU: Cortex-A7 up to 528MHz
   * **GPU なし**
@@ -61,7 +62,7 @@
     * GPIO/I2C などのピン配置は[ユーザガイド (Quad 用)](http://www.wandboard.org/images/downloads/wbquad-revb1-userguide.pdf) の P7 に記載。GPIO ピンの配置は [Wiki にも記載あり](http://wiki.wandboard.org/External_gpios)
     * 使い方やビルドなどが書かれた記事も参照: [Wandboard Quad Unboxing, Getting Started with Android and Linux (via The Yocto Project)](http://www.cnx-software.com/2013/07/25/wandboard-quad-unboxing-getting-started-with-android-and-linux-via-the-yocto-project/) 
 
-
+### NXP - i.MX7
 * [i.MX7S: i.MX 7Solo](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors/i.mx-7solo-processors-heterogeneous-processing-with-arm-cortex-a7-and-cortex-m4-cores:i.MX7S)
   * CPU: Cortex-A7 1GHz and Cortex-M4 266MHz
 * [i.MX7D: i.MX 7Dual Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors/i.mx-7dual-processors-heterogeneous-processing-with-dual-arm-cortex-a7-cores-and-cortex-m4-core:i.MX7D)
@@ -71,10 +72,48 @@
     * タッチパネル
   * 搭載ボード: [i.MX7 96Boards](https://www.youtube.com/watch?v=F2EsjiLxGds) - 発表済みだが 2016/09 現在で未発売
 
+### NXP - i.MX8
 * [i.MX8](http://www.nxp.com/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors/i.mx-8-processors/i.mx-8-family-arm-cortex-a53-cortex-a72-virtualization-vision-3d-graphics-4k-video:i.MX8)
   * CPU: ARM Cortex-A53 quad and ARM Cortex-A72 dual and Cortex-M4F dual
 
-### Renesas Electronics - RZ/G シリーズ
+
+## Qualcomm - Snapdragon
+一般には Qualcomm の SoC はスマホやタブレット市場向けですが、[一部 IoT や Embedded 向けと謳われているものがあり](https://developer.qualcomm.com/get-started/embedded-computing)、ここではそれらの情報をまとめます。本プロジェクトは現時点では Snapdragon シリーズでの最適化・安定化などには注力しておりませんが、96Boards のみ [Project Onyx](Project-Onyx) として一部プロトタイピング環境や Node との組み合わせ部分の開発環境として利用しています。
+
+* Snapdragon for Embedded
+  * [Qualcomm Snapdragon Embedded Solutions (紹介スライド)](https://www.ioeday.com/sites/default/files/Breakout_Embedded_TiaCassett_English.pdf)
+  * [Embedded Computing (組み込み採用事例など)](https://www.qualcomm.com/products/snapdragon/embedded-computing)
+    * [LinkNYC (ニューヨークの WiFi キオスク端末のタブレット部分)](https://www.qualcomm.com/news/onq/2016/02/19/linknyc-officially-launches-free-gigabit-wi-fi-powered-qualcomm-solutions) や [Compulab Utilite 2 (ポータブルコンピュータ)](https://www.qualcomm.com/products/snapdragon/portable-computers/compulab-utilite2) など比較的小規模採用事例
+  * 2014 年当初は Snapdragon 410/600 が [Amazon Fire TV (STB)](https://www.qualcomm.com/news/snapdragon/2014/04/02/new-amazon-fire-tv-powered-snapdragon-600-processor), [LyveHome (Media Storage)](https://www.qualcomm.com/news/snapdragon/2014/02/07/lyvehome-demo-store-more-videos-and-photos) など AOSP ベースのモノから採用
+  * [2014 年 6 月に Linaro と QR-Linux による Linux サポートも開始](https://www.qualcomm.com/news/snapdragon/2014/06/04/linux-now-available-embedded-snapdragon-processors)
+
+* [Snapdragon 410](https://developer.qualcomm.com/hardware/snapdragon-410)
+  * CPU: Cortex-A53 1.2GHz quad core
+  * GPU: Adreno 306 400MHz
+  * 開発ボード: [Dragon Board 410c](https://developer.qualcomm.com/hardware/dragonboard-410c)
+    * Qualcomm Snapdragon 400 シリーズで最初にリリースされた開発ボード。Linaro 96Boards の一つであり、詳細はそちらの項目を参照。
+  * その他のボードは [Snapdragon 410 のページ](https://developer.qualcomm.com/hardware/snapdragon-410) を参照
+* [Snapdragon 600 (APQ8064)](https://developer.qualcomm.com/hardware/snapdragon-600)
+  * CPU: ~1.9GHz Krait 300 quad core (Cortex-A15 対抗のコア)
+  * GPU: Adreno 320 
+  * 開発ボードは [Snapdragon 600 のページ](https://developer.qualcomm.com/hardware/snapdragon-600) を参照
+* Snapdragon 800
+  * CPU: ~2.3GHz Krait 400 quad-core
+  * GPU: Adreno330
+  * 開発ボードは [Dragon Board 800 のページ](https://developer.qualcomm.com/hardware/dragonboard-800) を参照
+* Snapdragon 810
+  * CPU: octa-core
+  * GPU: Adreno 430
+  * 開発ボードは [Dragon Board 810 のページ](https://developer.qualcomm.com/hardware/dragonboard-810) を参照
+* Snapdragon 810
+  * CPU: 2.2GHz Kryo quad-core
+  * GPU: Adreno 530
+* [Additional Board](https://developer.qualcomm.com/hardware/additional-snapdragon)
+  * Snapdragon 800, 810 以外にも 805, 820 などのボードがある。なお、Qualcomm の SoC は他のベンダーのものに比べて組み込みでも比較的ハイエンド向けの需要が高い (というかハイエンド向けの需要は Snapdragon に集中している)。
+
+
+
+## Renesas Electronics - RZ/G
 Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビデオコーデックが必要な機器向けに設計した高機能プロセッサ RZ/G プロセッサの情報をまとめます。
 
 * [RZ シリーズ (ファミリ)](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz.html)
@@ -135,39 +174,21 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
     * Renesas Marketplace: [iWave RZ/G1H 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000001.html)
 
 
-### Qualcomm - Snapdragon シリーズ
-一般には Qualcomm の SoC はスマホやタブレット市場向けですが、[一部 IoT や Embedded 向けと謳われているものがあり](https://developer.qualcomm.com/get-started/embedded-computing)、ここではそれらの情報をまとめます。本プロジェクトは現時点では Snapdragon シリーズでの最適化・安定化などには注力しておりませんが、96Boards のみ [Project Onyx](Project-Onyx) として一部プロトタイピング環境や Node との組み合わせ部分の開発環境として利用しています。
 
-* Snapdragon for Embedded
-  * [Qualcomm Snapdragon Embedded Solutions (紹介スライド)](https://www.ioeday.com/sites/default/files/Breakout_Embedded_TiaCassett_English.pdf)
-  * [Embedded Computing (組み込み採用事例など)](https://www.qualcomm.com/products/snapdragon/embedded-computing)
-    * [LinkNYC (ニューヨークの WiFi キオスク端末のタブレット部分)](https://www.qualcomm.com/news/onq/2016/02/19/linknyc-officially-launches-free-gigabit-wi-fi-powered-qualcomm-solutions) や [Compulab Utilite 2 (ポータブルコンピュータ)](https://www.qualcomm.com/products/snapdragon/portable-computers/compulab-utilite2) など比較的小規模採用事例
-  * 2014 年当初は Snapdragon 410/600 が [Amazon Fire TV (STB)](https://www.qualcomm.com/news/snapdragon/2014/04/02/new-amazon-fire-tv-powered-snapdragon-600-processor), [LyveHome (Media Storage)](https://www.qualcomm.com/news/snapdragon/2014/02/07/lyvehome-demo-store-more-videos-and-photos) など AOSP ベースのモノから採用
-  * [2014 年 6 月に Linaro と QR-Linux による Linux サポートも開始](https://www.qualcomm.com/news/snapdragon/2014/06/04/linux-now-available-embedded-snapdragon-processors)
+## SOCIONEXT - Platform SoC (本プロジェクト対応検討中)
+SOCIONEXT では [Platform SoC](http://www.socionext.com/jp/products/customsoc/platformsoc/) と呼んでいるシリーズが ARM コア搭載の汎用アプリケーションプロセッサとなっており、Linux BSP を提供している。
 
-* [Snapdragon 410](https://developer.qualcomm.com/hardware/snapdragon-410)
-  * CPU: Cortex-A53 1.2GHz quad core
-  * GPU: Adreno 306 400MHz
-  * 開発ボード: [Dragon Board 410c](https://developer.qualcomm.com/hardware/dragonboard-410c)
-    * Qualcomm Snapdragon 400 シリーズで最初にリリースされた開発ボード。Linaro 96Boards の一つであり、詳細はそちらの項目を参照。
-  * その他のボードは [Snapdragon 410 のページ](https://developer.qualcomm.com/hardware/snapdragon-410) を参照
-* [Snapdragon 600 (APQ8064)](https://developer.qualcomm.com/hardware/snapdragon-600)
-  * CPU: ~1.9GHz Krait 300 quad core (Cortex-A15 対抗のコア)
-  * GPU: Adreno 320 
-  * 開発ボードは [Snapdragon 600 のページ](https://developer.qualcomm.com/hardware/snapdragon-600) を参照
-* Snapdragon 800
-  * CPU: ~2.3GHz Krait 400 quad-core
-  * GPU: Adreno330
-  * 開発ボードは [Dragon Board 800 のページ](https://developer.qualcomm.com/hardware/dragonboard-800) を参照
-* Snapdragon 810
-  * CPU: octa-core
-  * GPU: Adreno 430
-  * 開発ボードは [Dragon Board 800 のページ](https://developer.qualcomm.com/hardware/dragonboard-810) を参照
-* [Additional Board](https://developer.qualcomm.com/hardware/additional-snapdragon)
-  * Snapdragon 800, 810 以外にも 805, 820 などのボードがある。なお、Qualcomm の SoC は他のベンダーのものに比べて組み込みでも比較的ハイエンド向けの需要が高い (というかハイエンド向けの需要は Snapdragon に集中している)。
+* [MB86S71](http://www.socionext.com/jp/products/customsoc/platformsoc/portable.html)
+  * CPU: ~1.6GHz Cortex-A15 dual-core + ~1.2GHz Cortex-A7 dual-core
+  * GPU: Mali-T624 single core 400MHz
+  * 開発ボード: [富士通エレクトロニクス F-Cue](http://www.fujitsu.com/jp/group/fei/services/fei/f-cue/) - [仕様表](http://www.fujitsu.com/jp/group/fei/services/fei/f-cue/spec/) - 30000円程度
+    * CPU: 1.2GHz Cortex-A15 dual-core + 0.8GHz Cortex-A7 dual-core
+    * 96Boards 仕様準拠 (Linaro としてのリリースではない)
+    * Linux BSP 以外に各種のミドルウェアを富士通エレクトロニクスが提供している
 
 
-### Texas Instruments - Sitara シリーズ (本プロジェクト対応検討中)
+
+## Texas Instruments - Sitara  (本プロジェクト対応検討中)
 TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/products.page) が堅牢な ARM アプリケーション・プロセッサ製品ラインアップを提供。BeagleBoard.org と協働で BeagleBoard シリーズも展開しており開発ボードの人気と入手性も高い。
 
 * [Processor SDK Linux Software Developer’s Guide](http://processors.wiki.ti.com/index.php/Processor_SDK_Linux_Software_Developer%E2%80%99s_Guide)
@@ -215,7 +236,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
   * 航空、通信、テレコム、産業用制御、プロセス制御、ミリタリーなどの用途想定でかなり高価 ($85.0~) だが GPU を搭載しておらずブラウザエンジンを用いたプラットフォーム向けではない
 
 
-### Toshiba - ApP Lite シリーズ  (本プロジェクト未対応)
+### Toshiba - ApP Lite  (本プロジェクト未対応)
 Toshiba は ApP Lite シリーズというアプリケーションプロセッサを持っており、TZ3000, TZ5000 といった高性能なシリーズは (計画段階で？) クローズしてしまったが TZ2000 シリーズが使える可能性あり。
 
 * [TZ2000 シリーズ](http://toshiba.semicon-storage.com/jp/product/assp/applite/tz2000.html)
@@ -227,11 +248,11 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * 公式開発ボード: [RBTZ2100-1MA (スターターキット)](RBTZ2100-1MA)
 
 
-### MediaTek - xxx シリーズ (本プロジェクト未対応)
+## MediaTek - xxx  (本プロジェクト未対応)
 後日追記。
 
 
-### Linaro - 96Boards シリーズ
+## Linaro - 96Boards シリーズ
 [Linaro](http://www.linaro.org/) がオープンな仕様に基づき各 ARM Cortex−A SoC を搭載した低コストでフットプリントの小さい[ボードとプラットフォームを提供](https://www.linaro.org/news/linaro-announces-96boards-initiative-accelerate-arm-software-development/)している [96Boards](http://www.96boards.org/about/) についてまとめます。Linaro が用意していて OpenEmbedded をサポートし、技適の工事設計認証も通しているボードがあったりする、スマホなどでも使われる比較的高性能の SoC を組み込み向けに使うための評価・開発ボードとして便利な Single Board Computer のシリーズです。
 
 製品ラインとしてはエディションが 2 つに分かれており、Consumer Edition は IoT、モバイル、組み込み系、デジタルホームをターゲットに含むクレジットカードサイズ (55x85mm, Raspberry Pi とほぼ同じ) のボード、Enterprise Edition はネットワークやサーバ向けをターゲットにした mini ITX サイズのボードです。
@@ -240,11 +261,11 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
 
 * [96Boards プロジェクトのアナウンス](http://www.linaro.org/blog/96boards-open-source-hardware/)
 * [96Boards についてのスイッチサイエンスの説明](https://trac.switch-science.com/wiki/96Boards)
-* AC アダプタが別売りかつ日本ではあまり見かけない仕様のプラグ (EIAJ-3: 外径 4.75mm, 内径 1.7mm) なので [AC アダプタ](http://www.chip1stop.com/dispDetail.do?partId=AIKO-0000007) と[変換プラグ](http://www.chip1stop.com/dispDetail.do?partId=SUEL-0000001) もセットで購入が必要な点に注意
+* このシリーズは AC アダプタが別売りかつ日本ではあまり見かけない仕様のプラグ (EIAJ-3: 外径 4.75mm, 内径 1.7mm) なので [AC アダプタ](http://www.chip1stop.com/dispDetail.do?partId=AIKO-0000007) と[変換プラグ](http://www.chip1stop.com/dispDetail.do?partId=SUEL-0000001) もセットで購入が必要な点に注意。仕様上 AC アダプタは 12V/2A を要求しているが [Switch Science の 12V/1.5A 対応アダプタ](https://www.switch-science.com/catalog/1410/) などでも多くの場合は動作する。
 * [96Boards mezzanine products](https://www.96boards.org/products/mezzanine/)
   * IoT などの用途向けにインターフェイスを拡張するドーターボードを Mezzanine 製品としてラインナップしている。
   * 手軽にシリアルコンソールを使いたいだけなら [96Boards UART Serial Adapter](https://www.switch-science.com/catalog/2578/) が安いし便利。
-  * [Grove](Grove) のセンサー類と組み合わせて使う場合 [96Boards Sensors](https://www.switch-science.com/catalog/2852/) が便利。これに各種センサー類をセットにした [Starter Kit](https://www.amazon.co.jp/dp/B01EJHGVIY) もありだが、販売元が Seedstudio などだと国内在庫ではなく到着まで 2-3 週間かかることがあるので注意 (急ぐ場合はキットではなく本体とセンサー類を個別に国内在庫のあるところから買う)。
+  * [Grove](Grove) のセンサー類と組み合わせて使う場合 [96Boards Sensors](https://www.switch-science.com/catalog/2852/) がシリアルコンソールにも使えるし便利。これに各種センサー類をセットにした [Starter Kit](https://www.amazon.co.jp/dp/B01EJHGVIY) もありだが、販売元が Seedstudio などだと国内在庫ではなく到着まで 2-3 週間かかることがあるので注意。
 
 * **[Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)**
   * 96Boards Consumer Edition (55x85mm, クレジットカードサイズ)
