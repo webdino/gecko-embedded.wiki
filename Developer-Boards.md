@@ -287,16 +287,19 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * HiSilicon Kirin 620 は Huawei P8lite などスマホやタブレットなどで使われている SoC で [Qualcomm Snapdragon 615 くらいの性能](http://laptopmedia.com/highlights/qualcomm-snapdragon-615-vs-huaweis-hisilicon-kirin-620-benchmark-performance-comparison/)
   * [Clear Key の Chromium CDM で EME サポートした最初のプラットフォーム](http://www.linaro.org/blog/engineering-update-16-04/)
   * HiKey 96Board 入手先: [Switch Science](https://www.switch-science.com/catalog/2569/) - 15000 円程度
+  * [Open Embedded のビルドなどのドキュメント](http://www.96boards.org/documentation/ConsumerEdition/HiKey/Downloads/OpenEmbedded.md/) も参照
 
-* [HiKey 960](http://www.96boards.org/product/hikey960/) - with Huawei Kirin 960
-  *  96Boards Consumer Edition (55x85mm, クレジットカードサイズ)
+* [HiKey 960](http://www.96boards.org/product/hikey960/) - with Huawei Kirin 960 - [2017/04 発表](http://www.96boards.org/blog/arm-aosp-developement-board-hikey960/)
+  * 96Boards Consumer Edition (55x85mm, クレジットカードサイズ)
   * CPU: Cortex-A73 1.8GHz 4 core + Cortex-A53 2.4GHz 4 core (big.LITTLE)
   * GPU: Mali G71 MP8
   * RAM: 3GB LPDDR4 SDRAM
   * ROM: 32GB UFS Flash, microSDHC
   * WiFi: 802.11b/g/n/ac 2.4/5.0GHz
   * Other: Bluetooth 4.1LE
+  * HiSilicon Kirin 960 は Huawei Mate 9 などスマホやタブレットで使われている SoC で [Qualcomm Snapdragon 820/821 よりちょっと遅いくらいの性能 (Kirin 960 が CPU は高速で GPU は遅い)](https://reameizu.com/kirin960-vs-kirin850-and-snapdragon821-exynos-8890/)
   * HiKey 960 入手先: [seeed](https://www.seeedstudio.com/HiKey-960-Development-Board-p-2839.html) - $239, [Switch Science](https://www.switch-science.com/catalog/3251/) - 31000 円程度
+  * [AOSP の開発ボードとして Google らとともに発表](http://www.96boards.org/blog/arm-aosp-developement-board-hikey960/)され [Android Source にも掲載されている](https://source.android.com/source/devices#hikey960)が HiKey (620) と同様に Linux も対応する見込み
 
 * [MediaTek X20 Development Board](http://www.96boards.org/product/mediatek-x20/) - with MediaTek X20 (対象外)
   * Consumer Edition (54x85mm, クレジットカードサイズ)
