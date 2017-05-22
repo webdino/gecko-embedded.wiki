@@ -93,13 +93,16 @@ OS イメージを書き換えるにはまず Dragon Board を Fastboot モー�
 
 
 ## そのほか
-* 96 Boards Sensors について
+* [96Boards Sensors Mezzanine Board](https://www.switch-science.com/catalog/2852/) について
+  * 96Boards の low-speed 40pin expansion コネクタに接続して使う。GPIO/I2C を Grove 用コネクタに変換し UART を USB Serial にする以外に、ATmega328P を搭載しており Arduino Uno 互換デバイスとしても利用可能。
+    * 96Boards 側から制御する Grove コネクタは 8 個のみで、Arduno 用シールドソケットと Grove コネクタ 10 個は ATmega328P で制御。96Boards と Ardunino 互換部分は UART で通信可能
+    * Arduino 互換部分との利用については [96Boards ブログの記事](http://www.96boards.org/blog/use-arduino-ide-sensors-mezzanine-board-linux/) などを参照
   * 回路図は [GitHub で公開されている PDF](https://github.com/96boards/96boards-sensors/blob/master/Sensors.pdf) を参照
   * PDF 1 ページ目が 96 Boards 側に接続している端子の配線、2 ページ目が Arduino 互換部分の配線
 
 * 既知の問題
   * 現時点での Firefox のビルドでは WebGL, WebRTC は使用できません
-  * wget コマンドは BusyBox のビルドが入っているが HTTPS (SSL/TLS) に対応していない
+  * wget コマンドは BusyBox のビルドが入っているが HTTPS (SSL/TLS) に対応していないので curl などを使う
   * node モジュールの追加インストールは出来ないことがあります (ボード上でコンパイルが通らないことがある)
 
 * 動作確認＆サンプルコードのある周辺機器
