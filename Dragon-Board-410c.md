@@ -59,12 +59,34 @@ OS イメージを書き換えるにはまず Dragon Board を Fastboot モー�
   ```
 
 ### その他の OS イメージ
-デフォルトでインストールされているのは Android のビルドで、Qualcomm から最新のイメージが提供されています:
+96Boards の[ビルドダウンロードページ](http://www.96boards.org/db410c-getting-started/Downloads/README.md/)にいろいろまとまっています。
+
+* Linaro Supported
+  * [Debian](http://www.96boards.org/db410c-getting-started/Downloads/Debian.md/)
+    * Desktop は ALIP (ARM Linux Internet Platform) のビルド、Developer の方は CLI only
+    * Debian で Firefox をインストールする手順は [Debian Mozilla Team](https://mozilla.debian.net/) のページを参照
+    * /etc/apt/sources.list に追加:
+      ```
+      deb http://http.debian.net/debian experimental main
+      ```
+    * ターミナルで apt-get 使ってインストール
+      ```
+      apt-get update
+      apt-get install -t experimental firefox
+      ```
+  * [Open Embedded](http://www.96boards.org/db410c-getting-started/Downloads/OpenEmbedded.md/)
+* 3rd Party
+  * Android
+  * Ubuntu Core
+  * Windows 10 IoT
+
+Qualcomm から最新の Android イメージが提供されています:
 
 * [Qualcomm Developer Network](https://developer.qualcomm.com/) - [Dragonbaord 410c](https://developer.qualcomm.com/hardware/dragonboard-410c/) - [Tools & Resources](https://developer.qualcomm.com/hardware/dragonboard-410c/tools)
 
 96Boards の Linaro からは Debian, Ubuntu のイメージが提供されています:
 
+* http://www.96boards.org/db410c-getting-started/Downloads/README.md/
 * http://builds.96boards.org/releases/dragonboard410c/linaro/debian/
 * http://builds.96boards.org/releases/dragonboard410c/linaro/ubuntu/
 
