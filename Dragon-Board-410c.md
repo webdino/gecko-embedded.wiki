@@ -58,6 +58,15 @@ OS イメージを書き換えるにはまず Dragon Board を Fastboot モー�
   fastboot flash rootfs rpb-desktop-image-dragonboard-410c-32.img
   ```
 
+### その他の OS イメージ
+デフォルトでインストールされているのは Android のビルドで、Qualcomm から最新のイメージが提供されています:
+
+* [Qualcomm Developer Network](https://developer.qualcomm.com/) - [Dragonbaord 410c](https://developer.qualcomm.com/hardware/dragonboard-410c/) - [Tools & Resources](https://developer.qualcomm.com/hardware/dragonboard-410c/tools)
+
+96Boards の Linaro からは Debian, Ubuntu のイメージが提供されています:
+
+* http://builds.96boards.org/releases/dragonboard410c/linaro/debian/
+* http://builds.96boards.org/releases/dragonboard410c/linaro/ubuntu/
 
 ## 基本操作
 基本操作、初期設定などについてです。より詳しい手順は [WoT チュートリアル](Dragon-Board-410c-WoT-Tutorial) を参照してください。
