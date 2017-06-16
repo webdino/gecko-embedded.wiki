@@ -101,10 +101,17 @@
   * [WebGL Globe](https://www.chromeexperiments.com/globe)
     * [World Population](http://globe.chromeexperiments.com/) - これくらいが動くと格好いい
   * [GitHub リポジトリ](https://github.com/senchalabs/philogl)
+* [WebGL Car](http://helloracer.com/webgl/) - キー操作で走らせるのが楽しい
+* [WebGL Water](http://madebyevan.com/webgl-water/) - 物理演算との組み合わせ例
+* [Jenga](http://chandlerprall.github.io/Physijs/examples/jenga.html)
 * [Reflective Ball](http://lab.aerotwist.com/webgl/reactive-ball/)
 * [Bookcase](http://bookcase.chromeexperiments.com/)
-* [Jenga](http://chandlerprall.github.io/Physijs/examples/jenga.html)
 * [Mother Earth](http://oos.moxiecode.com/js_webgl/world/)
+* [ROME](http://www.ro.me/) - 完全に PC 向けで圧巻のデモ
+
+### WebVR
+* [A-FRAME](https://aframe.io/)
+* [WebVR Showcase](http://vrlist.io/)
 
 ### UI フレームワーク
 多くは PC やスマホ向けのフレームワークで組み込み系には重たすぎることが点には注意
