@@ -112,6 +112,7 @@
 ### WebVR
 * [A-FRAME](https://aframe.io/)
 * [WebVR Showcase](http://vrlist.io/)
+* [VR Browser](https://sketchfab.com/vr-browser)
 
 ### UI フレームワーク
 多くは PC やスマホ向けのフレームワークで組み込み系には重たすぎることが点には注意
