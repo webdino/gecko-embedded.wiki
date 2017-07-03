@@ -43,7 +43,7 @@ You can look through the [Evaluation Board](Developer-Boards) page for further r
 * [gecko-dev](https://github.com/mozilla-japan/gecko-dev)
   * Gecko (mozilla-central) のプロジェクト用フォークです
   * Upstream 先は [mozilla-central](http://hg.mozilla.org/mozilla-central) です
-* [meta-mozwayland](https://github.com/ashie/meta-mozwayland)
+* [meta-gecko-embedded](https://github.com/mozilla-japan/meta-gecko-embedded)
   * ルネサスRZ/Gシリーズ上のWaylandやGTK+等のライブラリを更新するためのYoctoレシピです。
   * 標準で提供されているWaylandやGTK+はバージョンが古く、FirefoxのUIが正常に機能しないため、できる限り最新のライブラリをこのレシピで提供しています。
 * [gem-tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io)
