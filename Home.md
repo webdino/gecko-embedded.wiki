@@ -57,7 +57,7 @@ You can look through the [Evaluation Board](Developer-Boards) page for further r
 * [gecko-dev](https://github.com/mozilla-japan/gecko-dev)
   * Fork of Gecko (mozilla-central) repo for this project
   * Upstream to [mozilla-central](http://hg.mozilla.org/mozilla-central)
-* [meta-mozwayland](https://github.com/ashie/meta-mozwayland)
+* [meta-gecko-embedded](https://github.com/mozilla-japan/meta-gecko-embedded)
   * Yocto recipe for updating libraries including Wayland and GTK+ on the Renesas RZ/G series
   * The standard library for provided for Wayland and GTK+ is out of date, and Firefox’s  UI does not function properly with it. We are working to provide the most recent libraries here.
 * [gem-tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io)
