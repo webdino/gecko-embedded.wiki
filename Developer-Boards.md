@@ -308,3 +308,16 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * RAM: 2GB
   * MediaTek のボードとしては良いのだけど今のところ Android のみサポートしているので対象外
   * http://en.alpha-star.org/mediatek-x20-development-board
+
+
+## Raspberry Pi
+組込製品向けのボードではないが比較参照用に。
+
+* Raspberry Pi 3 Model B (BCM2837)
+  * CPU: Cortex-A53 1.2GHz quad
+  * GPU: VideocoreIV 400MHz
+  * RAM: 1GB
+* Raspberry Pi 2 Model B (BCM2836)
+  * CPU: Cortex-A7 900MHz quad
+  * GPU: VideoCore IV 250MHz
+  * RAM: 1GB
