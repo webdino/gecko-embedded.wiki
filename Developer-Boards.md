@@ -310,7 +310,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * http://en.alpha-star.org/mediatek-x20-development-board
 
 
-## Raspberry Pi
+## Raspberry Pi (参考)
 組込製品向けのボードではないが比較参照用に。
 
 * Raspberry Pi 3 Model B (BCM2837)
