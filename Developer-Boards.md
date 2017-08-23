@@ -268,7 +268,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * [Grove](Grove) のセンサー類と組み合わせて使う場合 [96Boards Sensors](https://www.switch-science.com/catalog/2852/) がシリアルコンソールにも使えるし便利。これに各種センサー類をセットにした [Starter Kit](https://www.amazon.co.jp/dp/B01EJHGVIY) もありだが、販売元が Seedstudio などだと国内在庫ではなく到着まで 2-3 週間かかることがあるので注意。
 
 * **[Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)** - [2015/03 発表](http://www.linaro.org/blog/dragonboard-410c/)
-  * 96Boards Consumer Edition (55x85mm, クレジットカードサイズ)
+  * Dimension: 85x55mm (96Boards Consumer Edition)
   * CPU: Cortex-A53 1.2GHz 4 core
   * GPU: Adreno 306 400MHz
   * RAM: 1GB
@@ -279,7 +279,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * 開発に関するメモは [Dragon Board 410c の個別ページ](Dragon-Board-410c)を参照してください
 
 * [HiKey Board (LeMaker)](http://www.96boards.org/product/hikey/) - with HiSilicon Kirin 620
-  * 96Boards Consumer Edition (55x85mm, クレジットカードサイズ)
+  * Dimension: 85x55mm (96Boards Consumer Edition)
   * CPU: Cortex-A53 1.2GHz 8 core
   * GPU: Mali 450MP4 500MHz
   * RAM: 1GB or 2GB
@@ -290,7 +290,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * [Open Embedded のビルドなどのドキュメント](http://www.96boards.org/documentation/ConsumerEdition/HiKey/Downloads/OpenEmbedded.md/) も参照
 
 * [HiKey 960](http://www.96boards.org/product/hikey960/) - with Huawei Kirin 960 - [2017/04 発表](http://www.96boards.org/blog/arm-aosp-developement-board-hikey960/)
-  * 96Boards Consumer Edition (55x85mm, クレジットカードサイズ)
+  * Dimension: 85x55mm (96Boards Consumer Edition)
   * CPU: Cortex-A73 1.8GHz 4 core + Cortex-A53 2.4GHz 4 core (big.LITTLE)
   * GPU: Mali G71 MP8
   * RAM: 3GB LPDDR4 SDRAM
@@ -302,7 +302,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * [AOSP の開発ボードとして Google らとともに発表](http://www.96boards.org/blog/arm-aosp-developement-board-hikey960/)され [Android Source にも掲載されている](https://source.android.com/source/devices#hikey960)が HiKey (620) と同様に Linux も対応する見込み
 
 * [MediaTek X20 Development Board](http://www.96boards.org/product/mediatek-x20/) - with MediaTek X20 (対象外)
-  * Consumer Edition (54x85mm, クレジットカードサイズ)
+  * Dimension: 85x54mm (96Boards Consumer Edition)
   * CPU: Cortex-A72 2.1GHz ~ 2.3GHz dual & Cortex-A53 1.85GHz quad & Cortex-A53 1.4GHz quad (合計10コア)
   * GPU: Mali-T880 ~800MHz
   * RAM: 2GB
@@ -313,11 +313,26 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
 ## Raspberry Pi (参考)
 組込製品向けのボードではないが比較参照用に。
 
-* Raspberry Pi 3 Model B (BCM2837)
+* [Raspberry Pi 3 Model B (BCM2837)](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
+  * [Dimension: 85x56mm](https://www.raspberrypi.org/documentation/hardware/raspberrypi/mechanical/README.md)
   * CPU: Cortex-A53 1.2GHz quad
   * GPU: VideocoreIV 400MHz
   * RAM: 1GB
-* Raspberry Pi 2 Model B (BCM2836)
+  * 電源に 5V/2.5A 以上が必要となることに注意 (それ以下は起動しても速度低下などがある)
+* [Raspberry Pi 2 Model B (BCM2836)](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
+  * Dimension: 85x56mm
   * CPU: Cortex-A7 900MHz quad
   * GPU: VideoCore IV 250MHz
   * RAM: 1GB
+
+
+## ASUS Tinker Board (参考)
+組込製品向けのボードではないが OpenEmbedded のビルドもできるし比較参照用に。
+
+* [Thinker Board](https://www.asus.com/jp/Single-Board-Computer/Tinker-Board/)
+  * Dimension: 85.6x56x21mm (ほぼ Raspberry Pi 互換)
+  * CPU: Cortex-A17 1.8GHz quad
+  * GPU: Mali T760 MP (16 core, 600MHz)
+  * RAM: 
+  * SD Card は READ 40+MB/s WRITE 30-MB/s 出るので UHS-1 以上を推奨。A1 とかでもよい。
+  * Open Embedded の BSP は [meta-tinker](https://github.com/jackmitch/meta-tinker) を使って [ビルドする](http://blog.tuxable.co.uk/post/tinker-building-oe-distro/)
