@@ -319,12 +319,12 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * GPU: VideocoreIV 400MHz
   * RAM: 1GB
   * 電源に 5V/2.5A 以上が必要となることに注意 (それ以下は起動しても速度低下などがある)
+  * OpenEmbedded のビルドは [meta-rasbperrypi](https://layers.openembedded.org/layerindex/branch/master/layer/meta-raspberrypi/) で可能
 * [Raspberry Pi 2 Model B (BCM2836)](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
   * Dimension: 85x56mm
   * CPU: Cortex-A7 900MHz quad
   * GPU: VideoCore IV 250MHz
   * RAM: 1GB
-
 
 ## ASUS Tinker Board (参考)
 組込製品向けのボードではないが OpenEmbedded のビルドもできるし比較参照用に。
