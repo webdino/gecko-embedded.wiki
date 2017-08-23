@@ -334,5 +334,5 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * CPU: Cortex-A17 1.8GHz quad
   * GPU: Mali T760 MP (16 core, 600MHz)
   * RAM: 
-  * SD Card は READ 40+MB/s WRITE 30-MB/s 出るので UHS-1 以上を推奨。A1 とかでもよい。
+  * SD Card は READ 40+MB/s WRITE 30-MB/s 出るので UHS-1 可能なら A1 以上を推奨。
   * Open Embedded の BSP は [meta-tinker](https://github.com/jackmitch/meta-tinker) を使って [ビルドする](http://blog.tuxable.co.uk/post/tinker-building-oe-distro/)
