@@ -329,7 +329,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
 ## ASUS Tinker Board (参考)
 組込製品向けのボードではないが OpenEmbedded のビルドもできるし比較参照用に。
 
-* [Thinker Board](https://www.asus.com/jp/Single-Board-Computer/Tinker-Board/)
+* [Thinker Board (Rockchip RK3288)](https://www.asus.com/jp/Single-Board-Computer/Tinker-Board/)
   * Dimension: 85.6x56x21mm (ほぼ Raspberry Pi 互換)
   * CPU: Cortex-A17 1.8GHz quad
   * GPU: Mali T760 MP (16 core, 600MHz)
