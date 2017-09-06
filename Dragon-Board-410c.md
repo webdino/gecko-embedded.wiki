@@ -1,7 +1,26 @@
 # Dragon Board 410c メモ
 
-このページは Dragon Board 410c を Firefox 搭載の Yocto Linux で使うためのメモです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。基本操作については [WoT チュートリアル](Dragon-Board-410c-WoT-Tutorial) も参考にしてください。
+このページは Dragon Board 410c を Firefox on Yocto Linux で使うためのメモです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。基本操作については [WoT チュートリアル](Dragon-Board-410c-WoT-Tutorial) なども参考にしてください。
 
+
+## Reference Platform Builds
+Dragon Board 410c は出荷時には Android OS が搭載されていますが Linaro Qualcomm Landing Team によって Debian および OpenEmbedded/Yocto の Linux 環境のメンテナンスがされており、ビルドするためのソースツリーやビルド済みイメージの公開がされています。
+
+組み込み用途では OpenEmbedded 環境の採用が多いため、組込デバイス開発を想定したプロトタイピング開発環境として、こちらのイメージに Firefox 等のビルドを追加した環境を利用します。
+
+* [96Boards Support & Discussion Forum](https://discuss.96boards.org/c/products/dragonboard410c)
+  * [ndec さん (リリース担当者) の投稿一覧](https://discuss.96boards.org/u/ndec/activity/topics)
+  * [16.06 Linux release for DragonBoard 410c](https://discuss.96boards.org/t/16-06-linux-release-for-dragonboard-410c/769)
+  * [Debian based Linaro 16.09 release](https://discuss.96boards.org/t/debian-based-linaro-16-09-release/957)
+  * [Linux based Linaro 17.04 release](https://discuss.96boards.org/t/linux-based-linaro-17-04-release/1844)
+  * [Linaro Linux 17.06 releases](https://discuss.96boards.org/t/linaro-linux-17-06-releases/2217)
+  * [Linaro Linux 17.06.1 release](https://discuss.96boards.org/t/linaro-linux-17-06-1-release/2518)
+* [Linaro - Reference Platform](https://github.com/Linaro/documentation/tree/master/Reference-Platform)
+  * [ビルド手順の説明 (リリース当時のもので古い)](https://github.com/Linaro/documentation/blob/master/Reference-Platform/Platforms/Consumer/CECommon/OE.md)
+  * [ソースコード (Yocto ビルドのマニフェスト) とビルド手順](https://github.com/96boards/oe-rpb-manifest)
+* [ビルド済みイメージ公開サイト](http://builds.96boards.org/releases/dragonboard410c/linaro/)
+  * [最新ビルド済み RPB for Dragonboard 410c](http://builds.96boards.org/releases/dragonboard410c/linaro/openembedded/latest/)
+  * [Bootloaders for Dragonboard 410c](http://builds.96boards.org/releases/dragonboard410c/linaro/rescue/latest/)
 
 ## Dragon Board の OS イメージ書き換え
 出荷時に Dragon Board には Android OS が搭載されていますが、これを OpenEmbedded/Yocto の Linux 環境 (Reference Platform Build) に書き換えます。 [@naobsd さんがビルドしたイメージ](https://github.com/naobsd/oe-rpb-manifest/releases) をダウンロードして、次の手順で OS イメージを書き換えます (イメージ配布ページの記載で理解できる人はそちらを読んでこのセクションでの詳細説明はスキップしてください)。Linaro から 96 Boards 向けに提供されている[リファレンス](https://github.com/96boards/oe-rpb-manifest)との違いは [Firefox のビルドの入れ替え](https://github.com/naobsd/oe-rpb-manifest/commit/5d0ff83f97fd7c47faa367fd808a9a8a879e57fb) と [Node や最小限のビルドツールの追加](https://github.com/naobsd/oe-rpb-manifest/commit/741ea277e09716538370c885c87f0bd5a11abc49) を行ったものです。
