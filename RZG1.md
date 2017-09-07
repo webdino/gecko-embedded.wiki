@@ -1,9 +1,12 @@
 ## RZ/G1 シリーズメモ
 このページは Renesas Electronics RZ/G1 シリーズに関するメモページです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。
 
-Renesas では独自コア搭載の RL78, RX, RH850 などの後継として [2013 年から出している ARM コア搭載の RZ ファミリ](https://www.renesas.com/ja-jp/about/web-magazine/edge/solution/16-rz.html) のうち、ハイエンド製品として RZ/G ファミリを展開している。シリーズとしては Cortex-A9 搭載で内蔵メモリが大きい (10MB の SRAM を搭載) RZ/A1 グループが最初にリリースされ、その後 RZ ファミリの中でもハイエンドとしてリリースされたのが RZ/G シリーズです。
+Renesas では独自コア搭載の RL78, RX, RH850 などの後継として [2013 年から出している ARM コア搭載の RZ ファミリ](https://www.renesas.com/ja-jp/about/web-magazine/edge/solution/16-rz.html) のうち、ハイエンド製品として RZ/G ファミリを展開している。シリーズとしては Cortex-A9 搭載で内蔵メモリが大きい (10MB の SRAM を搭載) RZ/A1 グループが最初にリリースされ、その後 RZ ファミリの中でも Open OS (Yocto Linux) 環境向けのハイエンドとしてリリースされたのが RZ/G シリーズです。
+
+![RZ ファミリの位置づけ](https://www.renesas.com/ja-jp/media/about/web-magazine/edge/solution/15-rz/img_01.jpg)
 
 また「RZ/G Linuxプラットフォーム」という場合 SoC 単体やボード単体ではなく「①RZ/Gプロセッサ」、「②Linuxパッケージ」、「③クラウド開発環境」、「④ミドルウェア」、「⑤量産可能な開発ボード」の 5 つの要素をまとめたものを指す。逆に、それらをまとめて提供していること、開発環境やミドルウェアなどまでの検証を行っているという特徴がある。
+
 
 
 ### ビルド
@@ -22,6 +25,13 @@ BSP のビルドに必要なソースは github に公開されている (プロ
 
 その他、meta-browser の wiki を参照:
 https://github.com/webdino/meta-browser/wiki/Tips-RZ-G1E
+
+
+### プレスリリース
+
+* プレスリリース
+  * 2015/04 [複数の動画処理や3Dグラフィックスに対応したHMIソリューション 「RZ/Gシリーズ」を製品化](https://www.renesas.com/ja-jp/about/press-center/news/2015/news20150428.html)
+    * サンプル価格はRZ/G1Eが4,000円（税別）となっております。量産は、2016年7月より開始し、2017年7月には合計で月産10万個を計画しております。
 
 
 ### 解説記事、掲載記事
