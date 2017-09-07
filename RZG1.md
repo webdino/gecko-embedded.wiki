@@ -8,7 +8,9 @@ Renesas では独自コア搭載の RL78, RX, RH850 などの後継として [20
 
 また「RZ/G Linuxプラットフォーム」という場合 SoC 単体やボード単体ではなく「①RZ/Gプロセッサ」、「②Linuxパッケージ」、「③クラウド開発環境」、「④ミドルウェア」、「⑤量産可能な開発ボード」の 5 つの要素をまとめたものを指す。逆に、それらをまとめて提供していること、開発環境やミドルウェアなどまでの検証を行っているという特徴がある。
 
+そのうち Linux パッケージに関しては Linuxカーネルやデバイスドライバ、H.264 CODEC、GStreamer、OpenGL、セキュリティ、GUIフレームワークなどをパッケージ化しており、GUI フレームワーク部分は Ver.1 では Qt のみだったが 2017/10 リリース予定の Ver.2 で HTML5 にも対応する。
 
+![検証済み Linux パッケージ (出典: APS)](https://www.aps-web.jp/magazine/renesas/v14/images/fig2.jpg)
 
 ### ビルド
 BSP のビルドに必要なソースは github に公開されている (プロプライエタリドライバは別途ダウンロード)。それを使ったビルド手順については eLinux サイトに掲載されている。Gecko を含めたビルドを行う手順に関しては [meta-browser repo の wiki](https://github.com/webdino/meta-browser/wiki) を参照してください。各ボード毎、Gecko バージョン毎のビルド手順などが書かれています。
