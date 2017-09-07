@@ -1,5 +1,5 @@
 ## RZ/G シリーズメモ
-このページは Renesas Electronics RZ/G シリーズ (RZ/G1x) に関するメモページです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。
+このページは Renesas Electronics RZ/G シリーズの初代 (RZ/G1x) に関するメモページです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。
 
 Renesas では独自コア搭載の RL78, RX, RH850 などの後継として [2013 年から出している](https://www.renesas.com/ja-jp/about/web-magazine/edge/solution/16-rz.html) ARM コア搭載プロセッサの [RZ ファミリ](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz.html) のうち、ハイエンド製品として RZ/G ファミリを展開している。シリーズとしては Cortex-A9 搭載で内蔵メモリが大きい (10MB の SRAM を搭載) RZ/A シリーズが最初にリリースされ、その後リアルタイム性能重視の RZ/T シリーズに次いで 3 番目のシリーズで Open OS (Yocto Linux) 環境向けのハイエンド製品としてリリースされたのが RZ/G シリーズです。
 
