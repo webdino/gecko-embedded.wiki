@@ -3,7 +3,8 @@
 
 Renesas では独自コア搭載の RL78, RX, RH850 などの後継として [2013 年から出している](https://www.renesas.com/ja-jp/about/web-magazine/edge/solution/16-rz.html) ARM コア搭載プロセッサの [RZ ファミリ](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz.html) のうち、ハイエンド製品として RZ/G ファミリを展開している。シリーズとしては Cortex-A9 搭載で内蔵メモリが大きい (10MB の SRAM を搭載) RZ/A シリーズが最初にリリースされ、その後 RZ ファミリの中でも Open OS (Yocto Linux) 環境向けのハイエンドとしてリリースされたのが RZ/G シリーズです。
 
-![RZ ファミリの位置づけ](https://www.renesas.com/ja-jp/media/about/web-magazine/edge/solution/15-rz/img_01.jpg)
+![RZ ファミリの位置づけ (出典: Renesas)](https://www.renesas.com/ja-jp/media/about/web-magazine/edge/solution/15-rz/img_01.jpg)
+![Linux 採用の背景 (出典: APS)](https://www.aps-web.jp/magazine/renesas/v14/images/fig1.jpg)
 
 また「RZ/G Linuxプラットフォーム」という場合 SoC 単体やボード単体ではなく「①RZ/Gプロセッサ」、「②Linuxパッケージ」、「③クラウド開発環境」、「④ミドルウェア」、「⑤量産可能な開発ボード」の 5 つの要素をまとめたものを指す。逆に、それらをまとめて提供していること、開発環境やミドルウェアなどまでの検証を行っているという特徴がある。
 
