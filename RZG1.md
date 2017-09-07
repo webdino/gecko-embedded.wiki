@@ -1,7 +1,7 @@
-## RZ/G1 シリーズメモ
-このページは Renesas Electronics RZ/G1 シリーズに関するメモページです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。
+## RZ/G シリーズメモ
+このページは Renesas Electronics RZ/G シリーズ (RZ/G1x) に関するメモページです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。
 
-Renesas では独自コア搭載の RL78, RX, RH850 などの後継として [2013 年から出している](https://www.renesas.com/ja-jp/about/web-magazine/edge/solution/16-rz.html) ARM コア搭載プロセッサの [RZ ファミリ](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz.html) のうち、ハイエンド製品として RZ/G ファミリを展開している。シリーズとしては Cortex-A9 搭載で内蔵メモリが大きい (10MB の SRAM を搭載) RZ/A1 グループが最初にリリースされ、その後 RZ ファミリの中でも Open OS (Yocto Linux) 環境向けのハイエンドとしてリリースされたのが RZ/G シリーズです。
+Renesas では独自コア搭載の RL78, RX, RH850 などの後継として [2013 年から出している](https://www.renesas.com/ja-jp/about/web-magazine/edge/solution/16-rz.html) ARM コア搭載プロセッサの [RZ ファミリ](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz.html) のうち、ハイエンド製品として RZ/G ファミリを展開している。シリーズとしては Cortex-A9 搭載で内蔵メモリが大きい (10MB の SRAM を搭載) RZ/A シリーズが最初にリリースされ、その後 RZ ファミリの中でも Open OS (Yocto Linux) 環境向けのハイエンドとしてリリースされたのが RZ/G シリーズです。
 
 ![RZ ファミリの位置づけ](https://www.renesas.com/ja-jp/media/about/web-magazine/edge/solution/15-rz/img_01.jpg)
 
