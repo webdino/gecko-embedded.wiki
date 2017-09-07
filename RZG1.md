@@ -1,7 +1,9 @@
 ## RZ/G1 シリーズメモ
 このページは Renesas Electronics RZ/G1 シリーズに関するメモページです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。
 
-Renesas では SH シリーズなどの後継として 2013 年から出している RZ シリーズのうち、ハイエンドとして RZ/G シリーズを展開している。また「RZ/G Linuxプラットフォーム」という場合 SoC 単体やボード単体ではなく「①RZ/Gプロセッサ」、「②Linuxパッケージ」、「③クラウド開発環境」、「④ミドルウェア」、「⑤量産可能な開発ボード」の 5 つの要素をまとめたものを指す。逆に、それらをまとめて提供していること、開発環境やミドルウェアなどまでの検証を行っているという特徴がある。
+Renesas では独自コア搭載の RL78, RX, RH850 などの後継として [2013 年から出している ARM コア搭載の RZ ファミリ](https://www.renesas.com/ja-jp/about/web-magazine/edge/solution/16-rz.html) のうち、ハイエンド製品として RZ/G ファミリを展開している。シリーズとしては Cortex-A9 搭載で内蔵メモリが大きい (10MB の SRAM を搭載) RZ/A1 グループが最初にリリースされ、その後 RZ ファミリの中でもハイエンドとしてリリースされたのが RZ/G シリーズです。
+
+また「RZ/G Linuxプラットフォーム」という場合 SoC 単体やボード単体ではなく「①RZ/Gプロセッサ」、「②Linuxパッケージ」、「③クラウド開発環境」、「④ミドルウェア」、「⑤量産可能な開発ボード」の 5 つの要素をまとめたものを指す。逆に、それらをまとめて提供していること、開発環境やミドルウェアなどまでの検証を行っているという特徴がある。
 
 
 ### ビルド
@@ -26,3 +28,7 @@ https://github.com/webdino/meta-browser/wiki/Tips-RZ-G1E
 
 * APS マガジン
   * 2017/03 [ARM＋Linux＋クラウド＋ミドルウェア＋量産ボード。一括供給で産業分野に攻勢をかけるルネサスの底力。](https://www.aps-web.jp/magazine/renesas/v14/)
+* [Renesas Edge](https://www.renesas.com/ja-jp/about/web-magazine/edge.html)
+  * [ARMコア採用ルネサスマイクロコンピュータがデビュー](https://www.renesas.com/ja-jp/about/web-magazine/edge/solution/15-rz.html)
+* 2013/08 APS -ARM PARTNERS SUCCESS - Volume.7
+  * [生まれ変わるルネサス、その素顔に迫る。RZ誕生までの秘話とその狙い。](https://www.renesas.com/ja-jp/about/web-magazine/edge/solution/16-rz.html)
