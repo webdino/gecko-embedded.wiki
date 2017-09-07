@@ -1,6 +1,8 @@
 ## RZ/G1 シリーズメモ
-
 このページは Renesas Electronics RZ/G1 シリーズに関するメモページです。ボードの使用や入手先などについては [開発ボードのページ](Developer-Boards) を参照してください。
+
+Renesas では SH シリーズなどの後継として 2013 年から出している RZ シリーズのうち、ハイエンドとして RZ/G シリーズを展開している。また「RZ/G Linuxプラットフォーム」という場合 SoC 単体やボード単体ではなく「①RZ/Gプロセッサ」、「②Linuxパッケージ」、「③クラウド開発環境」、「④ミドルウェア」、「⑤量産可能な開発ボード」の 5 つの要素をまとめたものを指す。逆に、それらをまとめて提供していること、開発環境やミドルウェアなどまでの検証を行っているという特徴がある。
+
 
 ### ビルド
 BSP のビルドに必要なソースは github に公開されている (プロプライエタリドライバは別途ダウンロード)。それを使ったビルド手順については eLinux サイトに掲載されている。Gecko を含めたビルドを行う手順に関しては [meta-browser repo の wiki](https://github.com/webdino/meta-browser/wiki) を参照してください。各ボード毎、Gecko バージョン毎のビルド手順などが書かれています。
@@ -19,3 +21,8 @@ BSP のビルドに必要なソースは github に公開されている (プロ
 その他、meta-browser の wiki を参照:
 https://github.com/webdino/meta-browser/wiki/Tips-RZ-G1E
 
+
+### 解説記事、掲載記事
+
+* APS マガジン
+  * 2017/03 [ARM＋Linux＋クラウド＋ミドルウェア＋量産ボード。一括供給で産業分野に攻勢をかけるルネサスの底力。](https://www.aps-web.jp/magazine/renesas/v14/)
