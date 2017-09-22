@@ -37,42 +37,42 @@ We are currently in the process of porting Gecko to the following SoCs (in alpha
 You can look through the [Evaluation Board](Developer-Boards) page for further reference.
 
 ## プロジェクトのリポジトリ / Project Repositories
-* [meta-browser](https://github.com/mozilla-japan/meta-browser)
+* [meta-browser](https://github.com/webdino/meta-browser)
   * Firefox の Yocto/OpenEmbedded 用レシピを開発するリポジトリです
   * Upstream 先は [OSSystems/meta-browser](https://github.com/OSSystems/meta-browser) です
-* [gecko-dev](https://github.com/mozilla-japan/gecko-dev)
+* [gecko-dev](https://github.com/webdino/gecko-dev)
   * Gecko (mozilla-central) のプロジェクト用フォークです
   * Upstream 先は [mozilla-central](http://hg.mozilla.org/mozilla-central) です
-* [meta-gecko-embedded](https://github.com/mozilla-japan/meta-gecko-embedded)
+* [meta-gecko-embedded](https://github.com/webdino/meta-gecko-embedded)
   * ルネサスRZ/Gシリーズ上のWaylandやGTK+等のライブラリを更新するためのYoctoレシピです。
   * 標準で提供されているWaylandやGTK+はバージョンが古く、FirefoxのUIが正常に機能しないため、できる限り最新のライブラリをこのレシピで提供しています。
 * [gem-tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io)
   * デモ用のサンプルコンテンツリポジトリです。[GitHub Pages](https://gem-tanzanite.github.io/) で読み込めます
-* [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts)
+* [gecko-embedded-scripts](https://github.com/webdino/gecko-embedded-scripts)
   * Gecko と共に Node を使ってローカルハードの制御などを行う場合に使うスクリプト集です
 
-* [meta-browser](https://github.com/mozilla-japan/meta-browser)
+* [meta-browser](https://github.com/webdino/meta-browser)
   * A repository for developing Yocto/OpenEmbedded recipes for Firefox
   * Upstream to [OSSystems/meta-browser](https://github.com/OSSystems/meta-browser)
-* [gecko-dev](https://github.com/mozilla-japan/gecko-dev)
+* [gecko-dev](https://github.com/webdino/gecko-dev)
   * Fork of Gecko (mozilla-central) repo for this project
   * Upstream to [mozilla-central](http://hg.mozilla.org/mozilla-central)
-* [meta-gecko-embedded](https://github.com/mozilla-japan/meta-gecko-embedded)
+* [meta-gecko-embedded](https://github.com/webdino/meta-gecko-embedded)
   * Yocto recipe for updating libraries including Wayland and GTK+ on the Renesas RZ/G series
   * The standard library for provided for Wayland and GTK+ is out of date, and Firefox’s  UI does not function properly with it. We are working to provide the most recent libraries here.
 * [gem-tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io)
   * A repository for sample demo contents. You can load as [GitHub Pages](https://gem-tanzanite.github.io/).
-* [gecko-embedded-scripts](https://github.com/mozilla-japan/gecko-embedded-scripts)
+* [gecko-embedded-scripts](https://github.com/webdino/gecko-embedded-scripts)
   * Collections of Node script to control local hardware devices along with Gecko.
 
 ## ビルド手順、設定手順、開発 Tips など / How to build; How to configure; Developing Tips
-こちらの Wiki ではプロジェクト全体のメモを中心にしています。各ボード向けのビルド手順などは [meta-browser リポジトリの Wiki](https://github.com/mozilla-japan/meta-browser/wiki) を参照してください。
+こちらの Wiki ではプロジェクト全体のメモを中心にしています。各ボード向けのビルド手順などは [meta-browser リポジトリの Wiki](https://github.com/webdino/meta-browser/wiki) を参照してください。
 
-This wiki is for documenting notes considering the whole projects. Reference [the meta-browser repository Wiki](https://github.com/mozilla-japan/meta-browser/wiki) for building steps specific to each board.
+This wiki is for documenting notes considering the whole projects. Reference [the meta-browser repository Wiki](https://github.com/webdino/meta-browser/wiki) for building steps specific to each board.
 
 ## 最新情報＆参加するには / Update Info & How to Join
 * GitHub Issues 
-  * https://github.com/mozilla-japan/gecko-embedded/issues
+  * https://github.com/webdino/gecko-embedded/issues
   * 現在、いわゆる Issue 以外にも開発の進捗記録、質問への回答、イベントの計画などにも Issues を利用しています。
 * Bugzilla
   * [Bug 1305341 - Port Gecko/Firefox to Yocto](https://bugzilla.mozilla.org/show_bug.cgi?id=1305341)
@@ -82,11 +82,11 @@ This wiki is for documenting notes considering the whole projects. Reference [th
   * ブログ記事的なモノを書くときにはこちらが利用できます。
 * Gecko Embedded ML (Google Group)
   * https://groups.google.com/d/forum/gecko-embedded
-* コミットメール: mozilla-japan@ml.commit-email.info
-  * 参加方法: http://www.commit-email.info/ を参考に、mozilla-japan@ml.commit-email.info にsubscribeメールを投げてください。
+* コミットメール: webdino@ml.commit-email.info
+  * 参加方法: http://www.commit-email.info/ を参考に、webdino@ml.commit-email.info にsubscribeメールを投げてください。
 
 * GitHub Issues 
-  * https://github.com/mozilla-japan/gecko-embedded/issues
+  * https://github.com/webdino/gecko-embedded/issues
   * We currently use issues for development memo, Q&A, event planning etc too, not only issue tracking.
 * Bugzilla
   * [Bug 1305341 - Port Gecko/Firefox to Yocto](https://bugzilla.mozilla.org/show_bug.cgi?id=1305341)
@@ -95,5 +95,5 @@ This wiki is for documenting notes considering the whole projects. Reference [th
   * https://dev.mozilla.jp/project/gecko-embedded/
 * Gecko Embedded ML (Google Group)
   * https://groups.google.com/d/forum/gecko-embedded
-* Commit mail: mozilla-japan@ml.commit-email.info
-  * If you want to receive commit mail, please send subscribe mail to mozilla-japan@ml.commit-email.info. See http://www.commit-email.info/ for more information.
+* Commit mail: webdino@ml.commit-email.info
+  * If you want to receive commit mail, please send subscribe mail to webdino@ml.commit-email.info. See http://www.commit-email.info/ for more information.
