@@ -255,7 +255,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
 ## Linaro - 96Boards シリーズ
 [Linaro](http://www.linaro.org/) がオープンな仕様に基づき各 ARM Cortex−A SoC を搭載した低コストでフットプリントの小さい[ボードとプラットフォームを提供](https://www.linaro.org/news/linaro-announces-96boards-initiative-accelerate-arm-software-development/)している [96Boards](http://www.96boards.org/about/) についてまとめます。Linaro が用意していて OpenEmbedded をサポートし、技適の工事設計認証も通しているボードがあったりする、スマホなどでも使われる比較的高性能の SoC を組み込み向けに使うための評価・開発ボードとして便利な Single Board Computer のシリーズです。
 
-製品ラインとしてはエディションが 2 つに分かれており、Consumer Edition は IoT、モバイル、組み込み系、デジタルホームをターゲットに含むクレジットカードサイズ (55x85mm, Raspberry Pi とほぼ同じ) のボード、Enterprise Edition はネットワークやサーバ向けをターゲットにした mini ITX サイズのボードです。
+製品ラインとしてはエディションが 3 つに分かれており、Consumer Edition は IoT、モバイル、組み込み系、デジタルホームをターゲットに含むクレジットカードサイズ (55x85mm, Raspberry Pi とほぼ同じ) のボード、Enterprise Edition はネットワークやサーバ向けをターゲットにした mini ITX サイズのボード、2016 年に追加された [IoT Edition](https://www.96boards.org/products/ie/) は 30x60mm (Paspberry Pi Zero の 30x65 より小さい) サイズのボードがあります。
 
 96Boards シリーズのボード向けの移植や WoT プラットフォーム開発などについては [Project Onyx](Project-Onyx) のページを参照。
 
@@ -309,6 +309,12 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * MediaTek のボードとしては良いのだけど今のところ Android のみサポートしているので対象外
   * http://en.alpha-star.org/mediatek-x20-development-board
 
+* [Orange Pi i96](https://www.96boards.org/product/orangepi-i96/) - with RDA8810PL (対象外)
+  * Dimension: 85x54mm (96Boards Consumer Edition)
+  * CPU: Cortex-A5 1.0GHz
+  * GPU: Vivante GC860 3D GPU
+  * RAM: 256MB
+  * Orange Pi i96 入手先: [Aliexpress](https://www.aliexpress.com/store/product/Orange-Pi-i96-RDA-ARM-Cortex-A5-32bit-WIFI-Bluetooth-Nand-Support-ubuntu-linux-and-android/1553371_32819068354.html?spm=2114.12010611.0.0.zW1SFc)
 
 ## Raspberry Pi (参考)
 組込製品向けのボードではないが比較参照用に。
