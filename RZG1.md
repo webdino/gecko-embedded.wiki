@@ -22,7 +22,7 @@ BSP のビルドに必要なソースは github に公開されている (プロ
 * [meta-browser wiki]((https://github.com/webdino/meta-browser/wiki))
   * [RZ/G1E (Yocto 1.6) 向けのビルド](https://github.com/webdino/meta-browser/wiki/Build-RZ-G1E)
   * [RZ/G1E (Yocto 2.0) 向けのビルド](https://github.com/webdino/meta-browser/wiki/Build-RZ-G1E-Yocto2.0)
-  * [R-Car Gen3 (Yocto 2.0) 向けのビルド](https://github.com/webdino/meta-browser/wiki/Build-RCar-Gen3-Yocto2.1)
+  * [R-Car Gen3 (Yocto 2.1) 向けのビルド](https://github.com/webdino/meta-browser/wiki/Build-RCar-Gen3-Yocto2.1)
 
 
 ### 開発の Tips
