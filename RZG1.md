@@ -18,9 +18,11 @@ BSP のビルドに必要なソースは github に公開されている (プロ
 * [eLinux - RZ/G](http://elinux.org/RZ-G)
   * [RZ/G Yocto 1.6.1](http://elinux.org/RZ-G/Boards/Yocto)
   * [RZ/G Yocto 2.0](http://elinux.org/RZ-G/Boards/Yocto_2.0)
+  * [R-Car Gen3 Yocto 2.0](https://elinux.org/R-Car/Boards/Yocto-Gen3)
 * [meta-browser wiki]((https://github.com/webdino/meta-browser/wiki))
   * [RZ/G1E (Yocto 1.6) 向けのビルド](https://github.com/webdino/meta-browser/wiki/Build-RZ-G1E)
   * [RZ/G1E (Yocto 2.0) 向けのビルド](https://github.com/webdino/meta-browser/wiki/Build-RZ-G1E-Yocto2.0)
+  * [R-Car Gen3 (Yocto 2.0) 向けのビルド](https://github.com/webdino/meta-browser/wiki/Build-RCar-Gen3-Yocto2.0)
 
 
 ### 開発の Tips
