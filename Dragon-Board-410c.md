@@ -146,6 +146,15 @@ Qualcomm から最新の Android イメージが提供されています:
   * express や i2c などのモジュールを使っている場合はまず `npm install` でモジュールのインストールをしてから
 
 
+## 周辺機器
+* [96Boards Display](http://www.chip1stop.com/dispDetail.do?partId=LINS-0000002&mpn=96BOARDS-DISPLAY-7)
+  * 7インチ HDMI 液晶タッチパネル (800x840, 静電容量方式)
+  * waveshare の 7inch タッチパネルモデル B と実質同じ: https://www.waveshare.com/wiki/7inch_HDMI_LCD_(B)
+  * waveshare の 7inch タッチパネルはより高解像度 (1024x600) のモデル C がある: https://www.waveshare.com/wiki/7inch_HDMI_LCD_(C)
+* [96Boards UART](http://www.chip1stop.com/dispDetail.do?partId=SEED-0000001)
+  * シリアルコンソールログイン用に便利
+
+
 ## Grove モジュールを使う
 [Grove システム](Grove)の拡張ボードやセンサーを使うことで、簡単に各種ハードウェアの制御が可能です。Grove モジュールを使った L チカなど[サンプルコード](https://github.com/mozilla-japan/gecko-embedded-scripts/tree/master/grove-samples) を使って試してみる手順は [WoT チュートリアル](Dragon-Board-410c-WoT-Tutorial) を参考にしてください。
 
