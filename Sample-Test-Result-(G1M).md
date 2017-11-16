@@ -21,6 +21,18 @@
   * [MITライセンス](https://github.com/nolimits4web/Swiper/blob/master/LICENSE)でGitHubで[公開中](https://github.com/nolimits4web/Swiper)
 * **[A sphere built with CSS 3D transforms](http://paulrhayes.com/experiments/sphere/)**
   * CSS 3Dトランスフォームを使って球を描くデモ
-  * JavaScriptを使って、3Dトランスフォームを適用したulとliを球になるように並べることで実現している。
+  * JavaScriptを使って、3Dトランスフォームを適用したulとliを球になるように並べることで実現している
   * マウスを使ってドラッグすると、800x480で1-10fps程度
   * [MITライセンス](https://github.com/fofr/paulrhayes.com-experiments/blob/master/LICENSE.txt)でGitHubで[公開中](https://github.com/fofr/paulrhayes.com-experiments/tree/master/sphere/)
+* **[CSS 3D Earth](http://www.edankwan.com/lab/css3dEarth)**
+  * CSS 3Dトランスフォームを使って地球を描くデモ
+  * JavaScriptを使って、3Dトランスフォームを適用したdivを球になるように並べることで実現している
+  * 球の縦と横の分割数を変更することができるため、負荷テストに有用
+  * 以下のテスト結果はすべて解像度800x480で、雲と光のオプションはオフにして実行した
+    * 横の分割数  6  縦の分割数  6 で 33-37fps
+    * 横の分割数 12  縦の分割数  8 で 20-23fps
+    * 横の分割数 12  縦の分割数 12 で 15-18fps
+    * 横の分割数 24  縦の分割数 12 で  8- 9fps
+    * 横の分割数 24  縦の分割数 24 で  4- 5fps
+  * ライセンスは未確認だが、ソースコードはGitHubで[公開されている](https://github.com/edankwan/PerspectiveTransform.js)
+
