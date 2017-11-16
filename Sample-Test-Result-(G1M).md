@@ -10,4 +10,12 @@
   * 読み込み中などのアニメーションをCSS アニメーションで実現している例
   * 引用> 各ローダはピクセル単位のフォントサイズが与えられ、他のすべてのサイズはemで書かれているので、ローダのサイズを変更するにはフォントサイズを調整するだけです。
   * 800x480で30-40fps程度
-  * MITライセンスでGitHubで[公開中](https://github.com/lukehaas/css-loaders)
+  * [MITライセンス](https://github.com/lukehaas/css-loaders/blob/step2/LICENSE)でGitHubで[公開中](https://github.com/lukehaas/css-loaders)
+* **[Swiper](http://idangero.us/swiper/demos/)**
+  * スライダーのライブラリ  詳しくは[ここ](http://idangero.us/swiper/)を参照
+  * デモのパフォーマンスは画像を持ちいるものとそうでないもので大きく異なった
+  * テキストのみのものは800x480で30-40fps程度
+  * 画像を使うものは初回のみ800x480で10-20fps程度でレスポンスも悪く、2、3回目以降は30-35fps程度
+  * このデモは画像を遅延読み込みするので、fpsが低下しているものと思われる
+  * こちらはJavascriptとCSSの両方を用いている。
+  * [MITライセンス](https://github.com/nolimits4web/Swiper/blob/master/LICENSE)でGitHubで[公開中](https://github.com/nolimits4web/Swiper)
