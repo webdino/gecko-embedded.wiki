@@ -37,3 +37,15 @@
   * ライセンスは未確認だが、ソースコードはGitHubで[公開されている](https://github.com/edankwan/PerspectiveTransform.js)
 #### WebGL系
 #### WebRTC系 
+とりあえず[WebRTC Test Landing Page](https://mozilla.github.io/webrtc-landing/)のMulti-person video chatのサイトを一つずつ試してみる。
+現状ではデバイスを取得してローカルのみでカメラ映像を表示することは可能だが、リモートと接続しようとすると失敗する模様。
+以下のテスト結果は断りのない限り[Logicool製ウェブカメラ PRO 9000](http://support.logicool.co.jp/ja_jp/product/webcam-pro-9000-product)を用いた。
+* **[getUserMedia example](https://mozilla.github.io/webrtc-landing/gum_test.html)**
+  * カメラデバイスから取得したデータをそのまま表示する
+  * 全く問題なく表示される。モニタ解像度800x480で15fps程度
+* **[AppRTC video chat client](https://apprtc.appspot.com/)**
+  * URLパラメータを指定して細かな設定ができる模様 [(詳細)](https://apprtc.appspot.com/params.html)
+  * 部屋に一人でいるときはカメラ画像が表示される
+  * 誰かがいる部屋に入ろうとすると「Sorry, this room is full.」と表示されてしまう
+  * 部屋に一人でいるときに誰かが入って来ようとすると入ろうとした人のブラウザに「Sorry, this room is full.」と表示されてしまう
+  * モニタ解像度800x480で15fps程度
