@@ -20,7 +20,7 @@
   * こちらはJavascriptとCSSの両方を用いている。
   * [MITライセンス](https://github.com/nolimits4web/Swiper/blob/master/LICENSE)でGitHubで[公開中](https://github.com/nolimits4web/Swiper)
 * **[A sphere built with CSS 3D transforms](http://paulrhayes.com/experiments/sphere/)**
-CSS 3Dトランスフォームを使って球を描くデモ
-JavaScriptを使って、3Dトランスフォームを適用したulとliを球になるように並べることで実現している。
-マウスを使ってドラッグすると、800x480で1-10fps程度
-[MITライセンス](https://github.com/fofr/paulrhayes.com-experiments/blob/master/LICENSE.txt)でGitHubで[公開中](https://github.com/fofr/paulrhayes.com-experiments/tree/master/sphere/)
+  * CSS 3Dトランスフォームを使って球を描くデモ
+  * JavaScriptを使って、3Dトランスフォームを適用したulとliを球になるように並べることで実現している。
+  * マウスを使ってドラッグすると、800x480で1-10fps程度
+  * [MITライセンス](https://github.com/fofr/paulrhayes.com-experiments/blob/master/LICENSE.txt)でGitHubで[公開中](https://github.com/fofr/paulrhayes.com-experiments/tree/master/sphere/)
