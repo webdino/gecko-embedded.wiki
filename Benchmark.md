@@ -5,53 +5,104 @@
 JavaScript 単体の速度はそんなに重要じゃないと思うが一応。レシピが公開されている Chromium 40 の結果との比較も参考までに。応答のないスクリプトのダイアログが出てしまう場合は dom.max_script_run_time の設定を変更しておく。
 
 * [SunSpider (Smaller is Faster)](https://www2.webkit.org/perf/sunspider/sunspider.html)
-  * Firefox 45 (aarch32) on Dragon Board 410c: 1336.9ms
-    * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド): 1239.0ms
-    * 参考: Chromium 56 for Android (aarch64) on Dragon Board 410c: 1716.1ms
-  * Firefox 45 on SABRE: 1873.9ms
-  * Chromium 40 on SABRE: 2424.9ms
+
+|             ボード |                           ブラウザ |                結果 | 備考
+|------------------:|----------------------------------:|-------------------:|----:|
+| Dragon Board 410c |              Firefox 45 (aarch32) |           1336.9ms | |
+| Dragon Board 410c |            Firefox 38 for Android |           1239.0ms | デフォルトビルド |
+| Dragon Board 410c | Chromium 56 for Android (aarch64) |           1716.1ms | |
+|             SABRE |                        Firefox 45 |           1873.9ms | |
+|             SABRE |                       Chromium 40 |           2424.9ms | |
+|            RZ/G1M |                        Firefox 52 |           1119.5ms | |
+
 * [Octan 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
-  * Firefox 45 (aarch32) on Dragon Board 410c: 2830
-    * 参考: Chromium 56 for Android (aarch64) on Dragon Board 410c: 2672
+
+|             ボード |                           ブラウザ |            結果 | 備考
+|------------------:|----------------------------------:|---------------:|----:|
+| Dragon Board 410c |              Firefox 45 (aarch32) |           2830 | |
+| Dragon Board 410c | Chromium 56 for Android (aarch64) |           2672 | |
+|            RZ/G1M |                        Firefox 52 |           3715 | |
+
 * [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
-  * Firefox 45 on SABRE: 2325
-  * Chromium 40 on SABRE: CRASH
+
+|             ボード |                 ブラウザ |                結果 | 備考
+|------------------:|------------------------:|-------------------:|----:|
+|             SABRE |              Firefox 45 |               2325 | |
+|             SABRE |             Chromium 40 |              CRASH | |
+
 * [Kraken (Smaller is Better)](http://krakenbenchmark.mozilla.org/)
-  * Firefox 45 (aarch32) on Dragon Board 410c: 13031.2ms
-  * Firefox 45 on SABRE: 16920.9ms
-  * Chromium 40 on SABRE: 17495.6ms
+
+|             ボード |                 ブラウザ |                結果 | 備考
+|------------------:|------------------------:|-------------------:|----:|
+| Dragon Board 410c |              Firefox 45 |          13031.2ms | |
+|             SABRE |              Firefox 45 |          16920.9ms | |
+|             SABRE |             Chromium 40 |          17495.6ms | |
+|            RZ/G1M |              Firefox 52 |           7690.4ms | |
+
 * [JetStream](http://browserbench.org/JetStream/)
-  * Firefox 45 (aarch32) on Dragon Board 410c: 18.464
-    * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド):
+
+|             ボード |                 ブラウザ |                結果 | 備考
+|------------------:|------------------------:|-------------------:|----:|
+| Dragon Board 410c |    Firefox 45 (aarch32) |             18.464 | |
+|            RZ/G1M |              Firefox 52 |             26.990 | |
 
 ### DOM ベンチマーク
 * [Speedometer](http://browserbench.org/Speedometer/) 
+
+|             ボード |                 ブラウザ |                結果 | 備考
+|------------------:|------------------------:|-------------------:|------------------:|
+|            RZ/G1M |               Firefox 52|       6.985 ±0.056 | 画面解像度: 800x480 |
+
   * Firefox 45 (aarch32) on Dragon Board 410c: 
     * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド):
 
 ### Animation ベンチマーク
 * [MotionMark](http://browserbench.org/MotionMark/)
-  * Firefox 45 (aarch32) on Dragon Board 410c: 
-    * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド):
+
+|             ボード |                 ブラウザ |                結果 | 備考
+|------------------:|------------------------:|-------------------:|------------------:|
+|            RZ/G1M |               Firefox 52|        1.04 ±8.95% | 画面解像度: 800x480 |
 
 ### asm.js ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
 
-* MASSIVE
-  * http://kripken.github.io/Massive/
+* [MASSIVE (Higher is better)](http://kripken.github.io/Massive/)
+
+|             ボード |                 ブラウザ |                結果 | 備考
+|------------------:|------------------------:|-------------------:|------------------:|
+|            RZ/G1M |               Firefox 52|               1208 | |
 
 ### GUIMark3 (Canvas 系ベンチマーク)
 ゲーム的なコンテンツを作る場合じゃない限り重要性は高くないが、Canvas の描画安定性確認にも便利。
 
 * [GUIMark3](http://www.craftymind.com/guimark3/)
   * [GUIMark3 HTML5 Bitmap](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap.html)
-    * Firefox 45 (aarch32) on Dragon Board 410c: 19.03fps
+  
+  |             ボード |                 ブラウザ |                結果 | 備考
+  |------------------:|------------------------:|-------------------:|------------------:|
+  | Dragon Board 410c |    Firefox 45 (aarch32) |           19.03fps | |
+  |            RZ/G1M |              Firefox 52 |           42.49fps | 画面解像度: 800x480 |
+
   * [GUIMark3 HTML5 Bitmap Cache](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap_cache.html)
-    * Firefox 45 (aarch32) on Dragon Board 410c: 20.05fps
+
+  |             ボード |                 ブラウザ |                結果 | 備考
+  |------------------:|------------------------:|-------------------:|------------------:|
+  | Dragon Board 410c |    Firefox 45 (aarch32) |           20.05fps | |
+  |            RZ/G1M |              Firefox 52 |           39.17fps | 画面解像度: 800x480 |
+
   * [GUIMark3 Vector](http://www.craftymind.com/factory/guimark3/vector/GM3_JS_Vector.html)
-    * Firefox 45 (aarch32) on Dragon Board 410c: 6.36fps
+
+  |             ボード |                 ブラウザ |                結果 | 備考
+  |------------------:|------------------------:|-------------------:|------------------:|
+  | Dragon Board 410c |    Firefox 45 (aarch32) |            6.36fps | |
+  |            RZ/G1M |              Firefox 52 |           46.27fps | 画面解像度: 800x480 |
+
   * [GUIMark3 Compute (Canvas)](http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Compute.html)
-    * Firefox 45 (aarch32) on Dragon Board 410c: 19.17fps
+
+  |             ボード |                 ブラウザ |                結果 | 備考
+  |------------------:|------------------------:|-------------------:|------------------:|
+  | Dragon Board 410c |    Firefox 45 (aarch32) |           19.17fps | |
+  |            RZ/G1M |              Firefox 52 |           42.49fps | 画面解像度: 800x480 |
 
 ### HTML5test (参考)
 * [HTML5 test](http://html5test.com/)
