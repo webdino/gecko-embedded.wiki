@@ -13,7 +13,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Dragon Board 410c | Chromium 56 for Android (aarch64) |           1716.1ms | |
 |             SABRE |                        Firefox 45 |           1873.9ms | |
 |             SABRE |                       Chromium 40 |           2424.9ms | |
-|            RZ/G1M |                        Firefox 52 |           1119.5ms | |
+|      iWave RZ/G1M |                        Firefox 52 |           1119.5ms | |
 
 * [Octan 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
 
@@ -21,7 +21,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 |------------------:|----------------------------------:|---------------:|----:|
 | Dragon Board 410c |              Firefox 45 (aarch32) |           2830 | |
 | Dragon Board 410c | Chromium 56 for Android (aarch64) |           2672 | |
-|            RZ/G1M |                        Firefox 52 |           3715 | |
+|      iWave RZ/G1M |                        Firefox 52 |           3715 | |
 
 * [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
 
@@ -37,21 +37,21 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Dragon Board 410c |              Firefox 45 |          13031.2ms | |
 |             SABRE |              Firefox 45 |          16920.9ms | |
 |             SABRE |             Chromium 40 |          17495.6ms | |
-|            RZ/G1M |              Firefox 52 |           7690.4ms | |
+|      iWave RZ/G1M |              Firefox 52 |           7690.4ms | |
 
 * [JetStream](http://browserbench.org/JetStream/)
 
 |             ボード |                 ブラウザ |                結果 | 備考
 |------------------:|------------------------:|-------------------:|----:|
 | Dragon Board 410c |    Firefox 45 (aarch32) |             18.464 | |
-|            RZ/G1M |              Firefox 52 |             26.990 | |
+|      iWave RZ/G1M |              Firefox 52 |             26.990 | |
 
 ### DOM ベンチマーク
 * [Speedometer](http://browserbench.org/Speedometer/) 
 
 |             ボード |                 ブラウザ |                結果 | 備考
 |------------------:|------------------------:|-------------------:|------------------:|
-|            RZ/G1M |               Firefox 52|       6.985 ±0.056 | 画面解像度: 800x480 |
+|      iWave RZ/G1M |               Firefox 52|       6.985 ±0.056 | 画面解像度: 800x480 |
 
   * Firefox 45 (aarch32) on Dragon Board 410c: 
     * 参考: Firefox 38 for Android on Dragon Board 410c (デフォルトビルド):
@@ -61,7 +61,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 |             ボード |                 ブラウザ |                結果 | 備考
 |------------------:|------------------------:|-------------------:|------------------:|
-|            RZ/G1M |               Firefox 52|        1.04 ±8.95% | 画面解像度: 800x480 |
+|      iWave RZ/G1M |               Firefox 52|        1.04 ±8.95% | 画面解像度: 800x480 |
 
 ### asm.js ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
@@ -70,7 +70,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 |             ボード |                 ブラウザ |                結果 | 備考
 |------------------:|------------------------:|-------------------:|------------------:|
-|            RZ/G1M |               Firefox 52|               1208 | |
+|      iWave RZ/G1M |               Firefox 52|               1208 | |
 
 ### GUIMark3 (Canvas 系ベンチマーク)
 ゲーム的なコンテンツを作る場合じゃない限り重要性は高くないが、Canvas の描画安定性確認にも便利。
@@ -81,28 +81,28 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
   |             ボード |                 ブラウザ |                結果 | 備考
   |------------------:|------------------------:|-------------------:|------------------:|
   | Dragon Board 410c |    Firefox 45 (aarch32) |           19.03fps | |
-  |            RZ/G1M |              Firefox 52 |           42.49fps | 画面解像度: 800x480 |
+  |      iWave RZ/G1M |              Firefox 52 |           42.49fps | 画面解像度: 800x480 |
 
   * [GUIMark3 HTML5 Bitmap Cache](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap_cache.html)
 
   |             ボード |                 ブラウザ |                結果 | 備考
   |------------------:|------------------------:|-------------------:|------------------:|
   | Dragon Board 410c |    Firefox 45 (aarch32) |           20.05fps | |
-  |            RZ/G1M |              Firefox 52 |           39.17fps | 画面解像度: 800x480 |
+  |      iWave RZ/G1M |              Firefox 52 |           39.17fps | 画面解像度: 800x480 |
 
   * [GUIMark3 Vector](http://www.craftymind.com/factory/guimark3/vector/GM3_JS_Vector.html)
 
   |             ボード |                 ブラウザ |                結果 | 備考
   |------------------:|------------------------:|-------------------:|------------------:|
   | Dragon Board 410c |    Firefox 45 (aarch32) |            6.36fps | |
-  |            RZ/G1M |              Firefox 52 |           46.27fps | 画面解像度: 800x480 |
+  |      iWave RZ/G1M |              Firefox 52 |           46.27fps | 画面解像度: 800x480 |
 
   * [GUIMark3 Compute (Canvas)](http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Compute.html)
 
   |             ボード |                 ブラウザ |                結果 | 備考
   |------------------:|------------------------:|-------------------:|------------------:|
   | Dragon Board 410c |    Firefox 45 (aarch32) |           19.17fps | |
-  |            RZ/G1M |              Firefox 52 |           42.49fps | 画面解像度: 800x480 |
+  |      iWave RZ/G1M |              Firefox 52 |           42.49fps | 画面解像度: 800x480 |
 
 ### HTML5test (参考)
 * [HTML5 test](http://html5test.com/)
