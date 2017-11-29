@@ -14,6 +14,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | SABRE             | Firefox 45  | 1873.9ms |                      |
 | SABRE             | Chromium 40 | 2424.9ms |                      |
 | iWave RZ/G1M      | Firefox 52  | 1119.5ms | 201711 build, BSP2.0 |
+| Raspberry Pi 3    | Firefox 52  | 1733.7ms |                      |
 
 ### [Octan 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
 
@@ -22,6 +23,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Dragon Board 410c | Firefox 45  | 2830   | (aarch32)         |
 | Dragon Board 410c | Chromium 56 | 2672   | Android (aarch64) |
 | iWave RZ/G1M      | Firefox 52  | 3715   |                   |
+| Raspberry Pi 3    | Chromium 60 | 2510   |                   |
+| Raspberry Pi 3    | Firefox 52  | 2700   |                   |
 
 ### [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
 
@@ -38,6 +41,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | SABRE             | Firefox 45  | 16920.9ms |      |
 | SABRE             | Chromium 40 | 17495.6ms |      |
 | iWave RZ/G1M      | Firefox 52  | 7690.4ms  |      |
+| Raspberry Pi 3    | Chromium 60 | 13840.4ms |      |
+| Raspberry Pi 3    | Firefox 52  | 13302.4ms |      |
 
 ### [JetStream](http://browserbench.org/JetStream/)
 
@@ -45,6 +50,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | ----------------: | -------------------: | -----: | ---: |
 | Dragon Board 410c | Firefox 45 (aarch32) | 18.464 |      |
 | iWave RZ/G1M      | Firefox 52           | 26.990 |      |
+| Raspberry Pi 3    | Chromium 60          | 15.240 |      |
+| Raspberry Pi 3    | Firefox 52           | 17.226 |      |
 
 ## DOM ベンチマーク
 ### [Speedometer](http://browserbench.org/Speedometer/) 
@@ -52,6 +59,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Board        | Browser    | Result       | Note                |
 | -----------: | ---------: | -----------: | ------------------: |
 | iWave RZ/G1M | Firefox 52 | 6.985 ±0.056 | 画面解像度: 800x480 |
+|Raspberry Pi 3| Chromium 60| 15.26 ±0.10  | 画面解像度: 640x480 |
 
 
 ## Animation ベンチマーク
