@@ -1,11 +1,11 @@
 ## サンプルコンテンツの詳細とテスト結果
 実機(G1M)での評価結果
+Version: 52.4.1
+Build ID: 20171111183253
 >* iWave RZ/G1M
 >  * 201711 build, BSP2.0
 >    * Linux 4.4 の BSP 2.0 リリース向けの Firefox 52 をビルドしたモノ
 >    * egl, openmax, webgl, canvas-gpu を有効化したビルド
-Version: 52.4.1
-Build ID: 20171111183253
 <details>
 <summary>about:buildconfigの写し</summary>
 Build platform:<br>
