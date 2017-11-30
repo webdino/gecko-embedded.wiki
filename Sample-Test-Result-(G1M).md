@@ -1,5 +1,32 @@
 ## サンプルコンテンツの詳細とテスト結果
 実機(G1M)での評価結果
+>* iWave RZ/G1M
+>  * 201711 build, BSP2.0
+>    * Linux 4.4 の BSP 2.0 リリース向けの Firefox 52 をビルドしたモノ
+>    * egl, openmax, webgl, canvas-gpu を有効化したビルド
+<details>
+<summary>about:buildconfigの写し</summary>
+Build platform:<br>
+  target: <br>
+    arm-poky-linux-gnueabi<br>
+-----<br>
+Build tools:<br>
+-----<br>
+Compiler: /home/webdino/rzg1-iwg20m-2.0/build/tmp/sysroots/x86_64-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-gcc -march=armv7-a -mfloat-abi=hard -mfpu=neon -mtune=cortex-a15 --sysroot=/home/webdino/rzg1-iwg20m-2.0/build/tmp/sysroots/iwg20m -std=gnu99<br>
+  Version: 5.2.1<br>
+    Compiler flags: -Wall -Wempty-body -Wignored-qualifiers -Wpointer-arith -Wsign-compare -Wtype-limits -Wunreachable-code -Wno-error=maybe-uninitialized -Wno-error=deprecated-declarations -Wno-error=array-bounds -fno-lifetime-dse -Os -fsigned-char -fno-strict-aliasing -fno-strict-aliasing -fno-math-errno -pthread -pipe<br>
+-----<br>
+Compiler: /home/webdino/rzg1-iwg20m-2.0/build/tmp/sysroots/x86_64-linux/usr/bin/arm-poky-linux-gnueabi/arm-poky-linux-gnueabi-g++ -march=armv7-a -mfloat-abi=hard -mfpu=neon -mtune=cortex-a15 --sysroot=/home/webdino/rzg1-iwg20m-2.0/build/tmp/sysroots/iwg20m -std=gnu++11<br>
+  Version: 5.2.1<br>
+    Compiler flags: -Wall -Wc++11-compat -Wempty-body -Wignored-qualifiers -Woverloaded-virtual -Wpointer-arith -Wsign-compare -Wtype-limits -Wunreachable-code -Wwrite-strings -Wno-invalid-offsetof -Wc++14-compat -Wno-error=maybe-uninitialized -Wno-error=deprecated-declarations -Wno-error=array-bounds -fno-lifetime-dse -Os -fsigned-char -fno-strict-aliasing -fvisibility-inlines-hidden -fno-exceptions -fno-strict-aliasing -fno-rtti -fno-exceptions -fno-math-errno -pthread -pipe -freorder-blocks -Os -fomit-frame-pointer<br>
+-----<br>
+Configure options:<br>
+--host=x86_64-linux --target=arm-poky-linux-gnueabi --enable-application=browser --disable-tests --with-toolchain-prefix=arm-poky-linux-gnueabi- 'CC=arm-poky-linux-gnueabi-gcc -march=armv7-a -mfloat-abi=hard -mfpu=neon -mtune=cortex-a15 --sysroot=/home/webdino/rzg1-iwg20m-2.0/build/tmp/sysroots/iwg20m' 'CXX=arm-poky-linux-gnueabi-g++ -march=armv7-a -mfloat-abi=hard -mfpu=neon -mtune=cortex-a15 --sysroot=/home/webdino/rzg1-iwg20m-2.0/build/tmp/sysroots/iwg20m' 'HOST_CC=gcc ' 'HOST_CXX=g++ ' --disable-debug-symbols --enable-system-ffi --enable-default-toolkit=cairo-gtk3-wayland --with-gl-provider=EGL MAKE=make --disable-crashreporter --disable-elf-hack --disable-gconf --disable-gold --disable-install-strip --enable-mobile-optimize --disable-necko-wifi --enable-pulseaudio --enable-startup-notification --disable-strip --enable-system-pixman --disable-updater --prefix=/usr --with-system-bz2 --with-system-libevent --with-system-zlib<br>
+
+
+  
+</details>
+
 #### JS/CSS系
 * **[Pure CSS Slides](http://ondras.zarovi.cz/demos/nojs/)**
   * > :target 疑似クラス を使ってクリックすると #anchor が切り替わり適用対象のスタイルが変化し各要素 (ページ) の Transition が発生するようにしている (ついでに :hover とかも)
