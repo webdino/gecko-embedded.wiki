@@ -2,7 +2,7 @@
 
 ### Gecko を追加したい
 ビルドするためのレシピは [meta-browser](https://github.com/webdino/meta-browser/) リポジトリに入っている。
-そちらの [Wiki](https://github.com/webdino/meta-browser/wiki) の説明を参照
+手順についてもボードごとにそちらの [Wiki](https://github.com/webdino/meta-browser/wiki) に説明があるのでそれを参照
 
 ### Node.js を追加したい
 meta-nodejs リポジトリをクローン:
@@ -12,19 +12,22 @@ git clone https://github.com/imyller/meta-nodejs.git
 
 build/conf/bblayers.conf に先ほど clone した meta-nodejs を追加する:
 ```
-
+BBLAYERS += " ${TOPDIR}/../meta-nodejs "
 ```
 
 build/conf/local.conf に nodejs を追加しその設定も指定する:
 ```
-
-
+# Install Node.js
+IMAGE_INSTALL_append = " nodejs nodejs-npm "
+PACKAGECONFIG_append_pn-nodejs = " zlib openssl "
+PREFERRED_VERSION_nodejs = "6%"
 ```
 
 ### curl, git などのコマンドを追加したい
 build/conf/local.conf に追加するだけで良い:
 ```
-
+IMAGE_INSTALL_append = " packagegroup-core-buildessential "
+IMAGE_INSTALL_append = " curl git "
 ```
 
 ### ビルドする
