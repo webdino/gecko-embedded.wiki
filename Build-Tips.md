@@ -2,7 +2,12 @@
 
 ### Gecko を追加したい
 ビルドするためのレシピは [meta-browser](https://github.com/webdino/meta-browser/) リポジトリに入っている。
-手順についてもボードごとにそちらの [Wiki](https://github.com/webdino/meta-browser/wiki) に説明があるのでそれを参照
+手順についてもボードごとにそちらの [Wiki](https://github.com/webdino/meta-browser/wiki) に説明があるのでそれを参照する。
+
+ビルドするときに気をつけるポイント:
+* SoC、ボード、BSP (Yocto ver.) など毎に分けてビルドするので適切にディレクトリ管理
+* ターゲットとする BSP やブラウザバージョンのブランチ、コミットになっていることを確認
+* ドライバは別途配布されているバイナリをダウンロードして入れる必要があることが多い
 
 ### Node.js を追加したい
 meta-nodejs リポジトリをクローン:
