@@ -1,4 +1,4 @@
-## Yocto (Open Embedded) で Gecko などをビルドするときのメモ
+## Yocto (Open Embedded) で Gecko などをビルドする HowTo と Tips
 
 ### Gecko を追加したい
 ビルドするためのレシピは [meta-browser](https://github.com/webdino/meta-browser/) リポジトリに入っている。
@@ -8,6 +8,13 @@
 * SoC、ボード、BSP (Yocto ver.) など毎に分けてビルドするので適切にディレクトリ管理
 * ターゲットとする BSP やブラウザバージョンのブランチ、コミットになっていることを確認
 * ドライバは別途配布されているバイナリをダウンロードして入れる必要があることが多い
+
+### Firefox を起動したい
+実機上のターミナルなら単に `firefox` として起動できる。SSH などリモートコンソールで操作しているときは環境変数を指定して起動する必要があることに注意:
+```
+# WAYLAND_DISPLAY=wayland-0 firefox
+```
+コマンドラインオプションは [MDN のドキュメントを参照](https://developer.mozilla.org/ja/docs/Mozilla/Command_Line_Options)。
 
 ### Node.js を追加したい
 meta-nodejs リポジトリをクローン:
