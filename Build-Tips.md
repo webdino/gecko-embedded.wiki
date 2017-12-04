@@ -1,5 +1,10 @@
 ## Yocto (Open Embedded) で Gecko などをビルドする HowTo と Tips
 
+### はじめに
+Yocto のビルド (bitbake) を行う時にはビルド対象のレイヤを読み込むディレクトリを \<builddir>/conf/bblayers.conf ファイルで指定、ビルド対象とするものや設定などは \<builddir>/conf/local.conf ファイルで指定する。基本的には必要なリポジトリをクローン、チェックアウトもしくはダウンロードして展開やパッチの適用を済ませた上で、bblayers.conf と local.conf の設定を書き換えてビルドするだけ。
+
+bblayers.conf と local.conf のテンプレートは開発ボード毎に、[meta-renesas リポジトリに用意されている](https://github.com/renesas-rz/meta-renesas/tree/master/meta-rzg1/templates) のでそれを元に書き換えることになる。
+
 ### Gecko を追加したい
 ビルドするためのレシピは [meta-browser](https://github.com/webdino/meta-browser/) リポジトリに入っている。
 手順についてもボードごとにそちらの [Wiki](https://github.com/webdino/meta-browser/wiki) に説明があるのでそれを参照する。
