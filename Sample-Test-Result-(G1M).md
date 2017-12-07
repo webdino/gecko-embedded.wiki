@@ -67,7 +67,7 @@ Configure options:<br>
   * ライセンスは未確認だが、ソースコードはGitHubで[公開されている](https://github.com/edankwan/PerspectiveTransform.js)
 #### WebGL系
 #### WebRTC系 
-** 開発途上のビルドであったため不安定、その後のビルドで解決済み **
+> note: 開発途上のビルドであったため不安定、その後のビルドで解決済み
 
 とりあえず[WebRTC Test Landing Page](https://mozilla.github.io/webrtc-landing/)のMulti-person video chatのサイトを一つずつ試してみる。
 現状ではデバイスを取得してローカルのみでカメラ映像を表示することは可能だが、リモートと接続しようとすると失敗する模様。
