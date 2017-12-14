@@ -2,6 +2,8 @@
 
 * Project GEM = Project **G**ecko **EM**bedded
   * This is the main project.
+* [Project Amber](https://github.com/webdino/amber)
+  * Light specific gravity HTML loader on the top of Firefox (not artificial build).
 * [Project Tanzanite](Project-Tanzanite)
   * Demo contents for Project GEM (Smart Home Concept)
 * [Project Onyx](Project-Onyx) = work for 96Boards
