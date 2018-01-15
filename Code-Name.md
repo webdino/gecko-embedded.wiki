@@ -11,3 +11,8 @@
 * Project Polish (or Loose) = work for students
   * Let's polish gemstone (raw stone) and make loose of GEM. 
   * note: Loose (stone) means polished GEM.
+* 
+
+
+## Relating Code/Product Name (should avoid to use for public projects)
+* [Corundum](https://en.wikipedia.org/wiki/Corundum)
