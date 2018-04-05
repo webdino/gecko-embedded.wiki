@@ -62,13 +62,15 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 ## DOM ベンチマーク
 ### [Speedometer](http://browserbench.org/Speedometer/) 
 
-| Board          | Browser    | Result       | Note                |
-| -------------: | ---------: | -----------: | ------------------: |
-| iWave RZ/G1M   | Firefox 52 | 6.985 ±0.056 | 画面解像度: 800x480 |
-| iWave RZ/G1M   | Firefox 60 | 11.9 ±0.15   | 画面解像度: 800x480, 201803 build, BSP2.0 |
-| Raspberry Pi 3 | Chromium 60| 15.26 ±0.10  | 画面解像度: 640x480 |
+| Board          | Browser     | Result       | Note                |
+| -------------: | ----------: | -----------: | ------------------: |
+| iWave RZ/G1M   | Firefox 52  | 6.985 ±0.056 | 画面解像度: 800x480 |
+| iWave RZ/G1M   | Firefox 60  | 11.9 ±0.15   | 画面解像度: 800x480, 201803 build, BSP2.0 |
+| Raspberry Pi 3 | Chromium 60 | 15.26 ±0.10  | 画面解像度: 640x480 |
+| Raspberry Pi 3 | Firefox XX |   | 要計測 |
 
-iWave RZ/G1M の Firefox 60 では実行中にフリーズすることがありまだ不安定 (201803 時点)
+* iWave RZ/G1M の Firefox 60 では実行中にフリーズすることがありまだ不安定 (201803 時点)
+* このベンチマークは Macbook Pro () の Firefox 59 で 79, Chrome 65 で 132 というように圧倒的に Chrome が得意
 
 ## Animation ベンチマーク
 ### [MotionMark](http://browserbench.org/MotionMark/)
