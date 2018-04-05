@@ -159,3 +159,13 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
   * 201711 build, BSP2.0
     * Linux 4.4 の BSP 2.0 リリース向けの Firefox 52 をビルドしたモノ
     * egl, openmax, webgl, canvas-gpu を有効化したビルド
+  * 201803 build, BSP2.0
+    * Linux 4.4 の BSP 2.0 リリース向けの Firefox 60 移植中、起動できるようになった時点の移植途上ビルド
+    * webgl は有効化できていない
+
+## 関連リンク
+
+* Mozilla が自動テストしている Talos のテスト
+  * https://github.com/mozilla/gecko-dev/tree/master/testing/talos/talos/tests
+* WebKit のパフォーマンステスト
+  * https://svn.webkit.org/repository/webkit/trunk/PerformanceTests/
