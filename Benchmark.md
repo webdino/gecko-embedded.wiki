@@ -137,6 +137,11 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
   * Safari 9.1 = 370
   * Safari 9.0 = 360
 
+| Board             | Browser     | Result   | Note                 |
+| ----------------: | ----------: | -------: | -------------------: |
+| iWave RZ/G1M      | Firefox 52  |          | 201711 build, BSP2.0 |
+| iWave RZ/G1M      | Firefox 60  | 485      | 201803 build, BSP2.0 |
+
 ## 計測環境
 
 測定環境についてのメモ
