@@ -14,17 +14,19 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | SABRE             | Firefox 45  | 1873.9ms |                      |
 | SABRE             | Chromium 40 | 2424.9ms |                      |
 | iWave RZ/G1M      | Firefox 52  | 1119.5ms | 201711 build, BSP2.0 |
+| iWave RZ/G1M      | Firefox 60  | 1171.6ms | 201803 build, BSP2.0 |
 | Raspberry Pi 3    | Firefox 52  | 1733.7ms |                      |
 
 ### [Octan 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
 
-| Board             | Browser     | Result | Note              |
-| ----------------: | ----------: | -----: | ----------------: |
-| Dragon Board 410c | Firefox 45  | 2830   | (aarch32)         |
-| Dragon Board 410c | Chromium 56 | 2672   | Android (aarch64) |
-| iWave RZ/G1M      | Firefox 52  | 3715   |                   |
-| Raspberry Pi 3    | Chromium 60 | 2510   |                   |
-| Raspberry Pi 3    | Firefox 52  | 2700   |                   |
+| Board             | Browser     | Result | Note                 |
+| ----------------: | ----------: | -------: | -------------------: |
+| Dragon Board 410c | Firefox 45  | 2830   | (aarch32)            |
+| Dragon Board 410c | Chromium 56 | 2672   | Android (aarch64)    |
+| iWave RZ/G1M      | Firefox 52  | 3715   | 201711 build, BSP2.0 |
+| iWave RZ/G1M      | Firefox 60  | 5000   | 201803 build, BSP2.0 |
+| Raspberry Pi 3    | Chromium 60 | 2510   |                     |
+| Raspberry Pi 3    | Firefox 52  | 2700   |                     |
 
 ### [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
 
@@ -40,26 +42,31 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Dragon Board 410c | Firefox 45  | 13031.2ms |      |
 | SABRE             | Firefox 45  | 16920.9ms |      |
 | SABRE             | Chromium 40 | 17495.6ms |      |
-| iWave RZ/G1M      | Firefox 52  | 7690.4ms  |      |
+| iWave RZ/G1M      | Firefox 52  | 7690.4ms  | 201711 build, BSP2.0 |
+| iWave RZ/G1M      | Firefox 60  | 7695.4ms  | 201803 build, BSP2.0 |
 | Raspberry Pi 3    | Chromium 60 | 13840.4ms |      |
 | Raspberry Pi 3    | Firefox 52  | 13302.4ms |      |
 
-### [JetStream](http://browserbench.org/JetStream/)
+note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CRASH するがウィンドウなら大丈夫っぽい
+
+### [JetStream (Higher is better)](http://browserbench.org/JetStream/)
 
 | Board             | Browser              | Result | Note |
 | ----------------: | -------------------: | -----: | ---: |
 | Dragon Board 410c | Firefox 45 (aarch32) | 18.464 |      |
 | iWave RZ/G1M      | Firefox 52           | 26.990 |      |
+| iWave RZ/G1M      | Firefox 60           | 28.059 | 201803 build, BSP2.0 |
 | Raspberry Pi 3    | Chromium 60          | 15.240 |      |
 | Raspberry Pi 3    | Firefox 52           | 17.226 |      |
 
 ## DOM ベンチマーク
 ### [Speedometer](http://browserbench.org/Speedometer/) 
 
-| Board        | Browser    | Result       | Note                |
-| -----------: | ---------: | -----------: | ------------------: |
-| iWave RZ/G1M | Firefox 52 | 6.985 ±0.056 | 画面解像度: 800x480 |
-|Raspberry Pi 3| Chromium 60| 15.26 ±0.10  | 画面解像度: 640x480 |
+| Board          | Browser    | Result       | Note                |
+| -------------: | ---------: | -----------: | ------------------: |
+| iWave RZ/G1M   | Firefox 52 | 6.985 ±0.056 | 画面解像度: 800x480 |
+| iWave RZ/G1M   | Firefox 60 |  | 201803 build, BSP2.0, 画面解像度: 800x480 |
+| Raspberry Pi 3 | Chromium 60| 15.26 ±0.10  | 画面解像度: 640x480 |
 
 
 ## Animation ベンチマーク
