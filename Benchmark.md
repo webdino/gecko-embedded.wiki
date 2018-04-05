@@ -65,7 +65,7 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 | Board          | Browser    | Result       | Note                |
 | -------------: | ---------: | -----------: | ------------------: |
 | iWave RZ/G1M   | Firefox 52 | 6.985 ±0.056 | 画面解像度: 800x480 |
-| iWave RZ/G1M   | Firefox 60 |  | 201803 build, BSP2.0, 画面解像度: 800x480 |
+| iWave RZ/G1M   | Firefox 60 |  | 画面解像度: 800x480, 201803 build, BSP2.0 |
 | Raspberry Pi 3 | Chromium 60| 15.26 ±0.10  | 画面解像度: 640x480 |
 
 
@@ -75,6 +75,7 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 | Board        | Browser    | Result      | Note                |
 | -----------: | ---------: | ----------: | ------------------: |
 | iWave RZ/G1M | Firefox 52 | 1.04 ±8.95% | 画面解像度: 800x480 |
+| iWave RZ/G1M | Firefox 60 | 1.03 ±8.81% | 画面解像度: 800x480, 201803 build, BSP2.0 |
 
 ## asm.js / WebAssembly ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
@@ -84,6 +85,7 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 | Board        | Browser    | Result | Note |
 | -----------: | ---------: | -----: | ---: |
 | iWave RZ/G1M | Firefox 52 | 1208   |      |
+| iWave RZ/G1M | Firefox 60 | 1216   | 201803 build, BSP2.0 |
 
 Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR ではデフォルト無効化されているので注意)。
 
@@ -97,6 +99,7 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | ----------------: | -------------------: | -------: | ------------------: |
 | Dragon Board 410c | Firefox 45 (aarch32) | 19.03fps |                     |
 | iWave RZ/G1M      | Firefox 52           | 42.49fps | 画面解像度: 800x480 |
+| iWave RZ/G1M      | Firefox 60           | 7.89fps | 画面解像度: 800x480, 201803 build, BSP2.0 |
 
 ### [GUIMark3 HTML5 Bitmap Cache](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap_cache.html)
 
@@ -118,6 +121,7 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | ----------------: | -------------------: | -------: | ------------------: |
 | Dragon Board 410c | Firefox 45 (aarch32) | 19.17fps |                     |
 | iWave RZ/G1M      | Firefox 52           | 42.49fps | 画面解像度: 800x480 |
+| iWave RZ/G1M      | Firefox 60           | 10.69fps | 画面解像度: 800x480, 201803 build, BSP2.0 |
 
 
 ## HTML5test (参考)
