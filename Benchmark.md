@@ -72,6 +72,14 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 * iWave RZ/G1M の Firefox 60 では実行中にフリーズすることがありまだ不安定 (201803 時点)
 * このベンチマークは Macbook Pro () の Firefox 59 で 79, Chrome 65 で 132 というように圧倒的に Chrome が得意
 
+## Style/Layout ベンチマーク
+### [StyleBench](http://perftest.dynamis.jp/StyleBench/)
+
+| Board        | Browser    | Result      | Note                |
+| -----------: | ---------: | ----------: | ------------------: |
+| iWave RZ/G1M | Firefox 52 |  | 画面解像度: 800x480 |
+| iWave RZ/G1M | Firefox 60 |  | 画面解像度: 800x480, 201803 build, BSP2.0 |
+
 ## Animation ベンチマーク
 ### [MotionMark](http://browserbench.org/MotionMark/)
 
@@ -168,4 +176,4 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 * Mozilla が自動テストしている Talos のテスト
   * https://github.com/mozilla/gecko-dev/tree/master/testing/talos/talos/tests
 * WebKit のパフォーマンステスト
-  * https://svn.webkit.org/repository/webkit/trunk/PerformanceTests/
+  * https://svn.webkit.org/repository/webkit/trunk/PerformanceTests/ - Web でアクセス可能にコピー (2018/04 時点のコード): http://perftest.dynamis.jp/
