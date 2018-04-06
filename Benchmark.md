@@ -78,7 +78,7 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 | Board        | Browser    | Result      | Note                |
 | -----------: | ---------: | ----------: | ------------------: |
 | iWave RZ/G1M | Firefox 52 |  | 画面解像度: 800x480 |
-| iWave RZ/G1M | Firefox 60 |  | 画面解像度: 800x480, 201803 build, BSP2.0 |
+| iWave RZ/G1M | Firefox 60 | 5.47 ±0.088 | 画面解像度: 800x480, 201803 build, BSP2.0 |
 
 ## Animation ベンチマーク
 ### [MotionMark](http://browserbench.org/MotionMark/)
