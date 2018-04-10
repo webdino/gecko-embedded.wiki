@@ -43,7 +43,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | SABRE             | Firefox 45  | 16920.9ms |      |
 | SABRE             | Chromium 40 | 17495.6ms |      |
 | iWave RZ/G1M      | Firefox 52  | 7690.4ms  | 201711 build, BSP2.0 |
-| iWave RZ/G1M      | Firefox 52  | 6988.0ms  | 201712 build, BSP2.0 |
+| iWave RZ/G1M      | Firefox 52  | 6988.0ms, 7213.3ms  | 201712 build, BSP2.0 |
 | iWave RZ/G1M      | Firefox 60  | 7695.4ms  | 201803 build, BSP2.0 |
 | Raspberry Pi 3    | Chromium 60 | 13840.4ms |      |
 | Raspberry Pi 3    | Firefox 52  | 13302.4ms |      |
