@@ -2,7 +2,7 @@
 
 Yocto で bitbake するとビルドイメージだけでなく build/tmp/deploy/ipk にソフトウェアの ipk ファイルができ、そのボード向けの (ターゲットアーキテクチャが一致するのであれば他のボードでも) 追加ソフトウェアとしてこちらを配付することも可能。勿論 conf/bblayers.conf と conf/local.conf などでビルド対象に含めておいてイメージに含めるのが良いが、後で追加したいときは `opkg install <ipk-file>` することがある。このページではよく使う追加パッケージに関するメモ
 
-### node
+### nodejs (node & npm)
 
 ```
 # install nodejs_<version>_<targetarch>.ipk
