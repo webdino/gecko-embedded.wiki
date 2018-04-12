@@ -1,0 +1,41 @@
+# Gecko の設定について
+
+Gecko Embedded で使って言う上で設定変更したくなることがよくある設定 (about:config ページや prefs ファイルで指定する項目) に関するメモです。
+
+## エンジンの動作設定
+
+### e10s (マルチプロセス) 関連
+
+* browser.tabs.remote.force-enable
+  * 
+* browser.tabs.remote.force-disable
+  * 
+* browser.tabs.remote.autostart
+* browser.tabs.remote.autostart.2
+  * 
+* dom.ipc.processCount
+  * e10s 有効化時のプロセス数。多くするとメモリ消費が大きくなりすぎるので注意
+
+### タッチイベント
+
+* dom.w3c_touch_events.enabled
+  * 標準のタッチイベントに対して無効 (0)、有効 (1)、自動検出 (2) を指定でき、既定値は自動検出 (2)
+
+## デバッグ関連
+
+### フレームレート表示
+
+* layers.acceleration.draw-fps
+  * true にすると左上にフレームレートが表示される
+
+### レイヤー境界の表示
+
+* layers.draw-borders
+  * true にするとコンポジットレイヤーの境界線が表示される。CSS Transition/Animation の開始が遅い場合などは適切なレイヤーが検出されているか確認、されていなければ will-change 設定をして指示をするといった対応が必要。
+
+### リモートデバッグ
+
+* devtools.debugger.remote-enabled
+  * リモートでバッグを許可するには true を設定。次の項目も合わせて true にする必要あり
+* devtools.debugger.usb.enabled = true
+  * USB 経由のリモートでバッグを許可するには true を設定
