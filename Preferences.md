@@ -43,4 +43,4 @@ RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つ
 * devtools.debugger.usb.enabled = true
   * USB 経由のリモートでバッグを許可するには true を設定
 * devtools.debugger.prompt-connection
-  * 接続時に許可ボタンを押さなくとも自動接続させたければ true を設定
+  * 接続時に許可ボタンを押さなくとも自動接続させたければ false を設定
