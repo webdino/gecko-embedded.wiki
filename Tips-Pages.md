@@ -11,3 +11,6 @@ Tips ページがいくつかリポジトリに分散してあるのでリンク
 
 * RZ/G1 の設定 Tips
   * https://github.com/webdino/meta-browser/wiki/Tips-RZ-G1
+
+* Gecko の Preferences 設定
+  * https://github.com/webdino/gecko-embedded/wiki/Preferences
