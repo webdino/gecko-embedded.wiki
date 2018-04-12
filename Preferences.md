@@ -16,6 +16,8 @@ Gecko Embedded で使って言う上で設定変更したくなることがよ�
 * dom.ipc.processCount
   * e10s 有効化時のプロセス数。多くするとメモリ消費が大きくなりすぎるので注意
 
+RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つしか作れない都合、egl による GPU アクセラレーションと canvas-gpu アクセラレーションや (未検証だが) WebGL などと共存できないため e10s はオフにすることになりそう。
+
 ### タッチイベント
 
 * dom.w3c_touch_events.enabled
