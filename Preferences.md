@@ -6,13 +6,14 @@ Gecko Embedded で使って言う上で設定変更したくなることがよ�
 
 ### e10s (マルチプロセス) 関連
 
+* browser.tabs.remote.autostart, browser.tabs.remote.autostart.2
+  * e10s 有効化の基本設定。有効化するには true を設定
 * browser.tabs.remote.force-enable
-  * 
+  * true にすると a11y 機能による e10s 無効化を無視。see: https://bugzilla.mozilla.org/show_bug.cgi?id=1198459
+* extensions.e10sBlocksEnabling, extensions.e10sBlockedByAddons
+  * false にするとアドオンによる e10s 無効化を無視。see: https://bugzilla.mozilla.org/show_bug.cgi?id=1232274
 * browser.tabs.remote.force-disable
-  * 
-* browser.tabs.remote.autostart
-* browser.tabs.remote.autostart.2
-  * 
+  * e10s 強制無効化
 * dom.ipc.processCount
   * e10s 有効化時のプロセス数。多くするとメモリ消費が大きくなりすぎるので注意
 
