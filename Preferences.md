@@ -6,6 +6,8 @@ Gecko Embedded で使って言う上で設定変更したくなることがよ�
 
 ### e10s (マルチプロセス) 関連
 
+e10s の有効・無効や有効時のプロセス数の設定。設定変更結果は about:support の「マルチプロセスウインドウ: 2/2 (ユーザー設定により有効)」などで確認できる。
+
 * browser.tabs.remote.autostart, browser.tabs.remote.autostart.2
   * e10s 有効化の基本設定。有効化するには true を設定
 * browser.tabs.remote.force-enable
@@ -18,6 +20,13 @@ Gecko Embedded で使って言う上で設定変更したくなることがよ�
   * e10s 有効化時のプロセス数。多くするとメモリ消費が大きくなりすぎるので注意
 
 RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つしか作れない都合、egl による GPU アクセラレーションと canvas-gpu アクセラレーションや (未検証だが) WebGL などと共存できないため e10s はオフにすることになりそう。
+
+### Stylo
+
+Servo から移植したスタイルエンジン Stylo の有効・無効の設定。設定変更結果は about:support の「Stylo: content = true (デフォルトで有効), chrome = true (デフォルトで有効)」で確認できる。see: https://wiki.mozilla.org/Quantum/Stylo
+
+* layout.css.servo.enabled
+  * true にすると有効かされる。
 
 ### タッチイベント
 
