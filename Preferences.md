@@ -4,6 +4,13 @@ Gecko Embedded で使って言う上で設定変更したくなることがよ�
 
 ## エンジンの動作設定
 
+### Hardware Acceleration
+
+* layers.acceleration.disabled
+  * 
+* layers.acceleration.force-enabled
+  * これを true にすると HW Compositing が利用できないと判定された場合でも GPU を利用する
+
 ### e10s (マルチプロセス) 関連
 
 e10s の有効・無効や有効時のプロセス数の設定。設定変更結果は about:support の「マルチプロセスウインドウ: 2/2 (ユーザー設定により有効)」などで確認できる。
