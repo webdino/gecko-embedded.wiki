@@ -92,7 +92,8 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 
 | Board        | Browser    | Result      | Note                |
 | -----------: | ---------: | ----------: | ------------------: |
-| iWave RZ/G1M | Firefox 52 | 12-13fps@10fish, 3-4fps@100fish | 画面解像度: 800x480, GPU Composition OFF |
+| iWave RZ/G1M | Firefox 52 | 13-14fps@1fish, 10-12fps@5fish, 8-11fps@10fish, 6fps@25fish, 4-5fps@50fish, 3-4fps@100fish | 画面解像度: 800x480, GPU Composition OFF |
+| iWave RZ/G1M | Firefox 52 | 60fps@~5fish, 43-44fps@10fish, 13-14fps@25fish, 8fps@50fish | 画面解像度: 800x480, GPU Composition OFF, fish & FPS only |
 | iWave RZ/G1M | Firefox 52 | 60fps@~25fish, 38-42fps@50fish, 19-21fps@100fish, 9-11fps@250fish, 5-6fps@500fish, 3-4fps@1000fish | 画面解像度: 800x480 |
 | iWave RZ/G1M | Firefox 60 |  | 画面解像度: 800x480, 201803 build, BSP2.0 |
 
