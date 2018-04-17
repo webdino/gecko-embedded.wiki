@@ -110,7 +110,7 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 
 | Board        | Browser    | Result      | Note                |
 | -----------: | ---------: | ----------: | ------------------: |
-| iWave RZ/G1M | Firefox 52 | XXXX sec (12-13fps, average draw 75ms) | 画面解像度: 800x480, GPU Composition OFF |
+| iWave RZ/G1M | Firefox 52 | 1348 sec (12fps, average draw 80ms) | 画面解像度: 800x480, GPU Composition OFF |
 | iWave RZ/G1M | Firefox 52 | 873 sec (40fps, average draw 25ms) | 画面解像度: 800x480 |
 | iWave RZ/G1M | Firefox 60 |  | 画面解像度: 800x480, 201803 build, BSP2.0 |
 
