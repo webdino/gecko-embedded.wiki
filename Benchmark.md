@@ -73,6 +73,7 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 * iWave RZ/G1M の Firefox 60 では実行中にフリーズすることがありまだ不安定 (201803 時点)
 * このベンチマークは Macbook Pro () の Firefox 59 で 79, Chrome 65 で 132 というように圧倒的に Chrome が得意
 
+
 ## Style/Layout ベンチマーク
 ### [StyleBench](http://perftest.dynamis.jp/StyleBench/)
 
@@ -83,6 +84,18 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 | Raspberry Pi 3 | Chromium 60 |  ±0.10  | 画面解像度: 640x480 |
 
 * 正確な測定には最低 800x650 の解像度が必要とされていることに注意 (低解像度のモノは要再測定)
+
+## Graphics ベンチマーク
+### [HTML5 Fish Bowl](https://testdrive-archive.azurewebsites.net/performance/fishbowl/)
+
+多数の背景透過レイヤーを重ね合わせつつ移動させるアニメーションの FPS を測定する、伝統的な水槽デモのベンチ。
+
+| Board        | Browser    | Result      | Note                |
+| -----------: | ---------: | ----------: | ------------------: |
+| iWave RZ/G1M | Firefox 52 | 12-13fps@10fish, 3-4fps@100fish | 画面解像度: 800x480, GPU Composition OFF |
+| iWave RZ/G1M | Firefox 52 | 60fps@~25fish, 38-42fps@50fish, 19-21fps@100fish, 9-11fps@250fish, 5-6fps@500fish, 3-4fps@1000fish | 画面解像度: 800x480 |
+| iWave RZ/G1M | Firefox 60 |  | 画面解像度: 800x480, 201803 build, BSP2.0 |
+
 
 ## Animation ベンチマーク
 ### [MotionMark](http://browserbench.org/MotionMark/)
