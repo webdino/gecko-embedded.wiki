@@ -101,8 +101,8 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 
 | Board        | Browser    | Result      | Note                |
 | -----------: | ---------: | ----------: | ------------------: |
-| iWave RZ/G1M | Firefox 52 |  | 画面解像度: 800x480, GPU Composition OFF |
-| iWave RZ/G1M | Firefox 52 |  | 画面解像度: 800x480 |
+| iWave RZ/G1M | Firefox 52 | 30-56fps@10, 34-46fps@20, 20-29fps@50, 19-27fps@100, 10-12fps@250, 6fps@500 | 画面解像度: 800x480, GPU Composition OFF |
+| iWave RZ/G1M | Firefox 52 | 52-58fps@10, 53-59fps@20, 55-60fps@50, 41-46fps@100, 26-27fps@250, 15-16fps@500, 8-9fps@1000 | 画面解像度: 800x480 |
 | iWave RZ/G1M | Firefox 60 |  | 画面解像度: 800x480, 201803 build, BSP2.0 |
 
 ### [HTML5 Speed Reading (Shorter is Better)](https://testdrive-archive.azurewebsites.net/Performance/SpeedReading/Default.html)
