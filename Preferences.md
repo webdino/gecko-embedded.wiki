@@ -2,7 +2,7 @@
 
 Gecko Embedded で使って言う上で設定変更したくなることがよくある設定 (about:config ページや prefs ファイルで指定する項目) に関するメモです。
 
-## エンジンの動作設定
+## Gecko エンジンの動作設定
 
 ### Hardware Acceleration
 
@@ -39,6 +39,17 @@ Servo から移植したスタイルエンジン Stylo の有効・無効の設�
 
 * dom.w3c_touch_events.enabled
   * 標準のタッチイベントに対して無効 (0)、有効 (1)、自動検出 (2) を指定でき、既定値は自動検出 (2)
+
+## SpiderMonkey の動作設定
+
+* javascript.options.baselinejit
+  * ベースライン JIT の有効・無効を切り替える (ブラウザ自体の再起動不要)
+* javascript.options.ion
+  * IonMonkey による最適化 JIT の有効・無効を切り替える (ブラウザ自体の再起動不要)
+  * ベースライン JIT 無効化時はこちらも無効になっているハズ
+* dom.max_script_run_time
+  * コンテンツの JavaScript が重すぎる場合に中断するかどうか確認するまでの時間を指定する。重たいベンチを動作させるときに事前に設定しておくとよい。
+
 
 ## デバッグ関連
 
