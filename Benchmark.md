@@ -13,6 +13,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Dragon Board 410c | Chromium 56 | 1716.1ms | Android (aarch64)    |
 | SABRE             | Firefox 45  | 1873.9ms |                      |
 | SABRE             | Chromium 40 | 2424.9ms |                      |
+| iWave RZ/G1M      | Firefox 52  | 11754.5ms | 201711 build, BSP2.0, JIT 無効化 |
 | iWave RZ/G1M      | Firefox 52  | 1119.5ms | 201711 build, BSP2.0 |
 | iWave RZ/G1M      | Firefox 60  | 1171.6ms | 201803 build, BSP2.0 |
 | Raspberry Pi 3    | Firefox 52  | 1733.7ms |                      |
