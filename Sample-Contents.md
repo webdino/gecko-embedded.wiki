@@ -113,6 +113,11 @@
 * [Mother Earth](http://oos.moxiecode.com/js_webgl/world/)
 * [ROME](http://www.ro.me/) - 完全に PC 向けで圧巻のデモ
 
+### PlayCanvas
+
+* [Build your Home Lift](http://build.aritcohomelifts.com/)
+* [RZR とう車のカスタマイズ](https://rzr.polaris.com/en-us/rzr-xp-turbo-s-red/build/)
+
 ### WebVR
 * [A-FRAME](https://aframe.io/)
 * [WebVR Showcase](http://vrlist.io/)
