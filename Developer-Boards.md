@@ -285,8 +285,9 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * RAM: 3GB
   * WiFi: 802.11ac
   * Other: Bluetooth 4.2, GPS
-  * 発表から発売までかなり時間がかかったが、組み込み向けとしてはハイエンドボードになる。
+  * 発表から発売までかなり時間がかかったが、組み込み向けとしてはかなり高性能 (メモリが必要な用途だと HiKey 960, 970 等の方が良い)
   * DragonBoard 820c の入手先: [チップワンストップ - 未扱い？](http://sp.chip1stop.com/snapdragon/), [Arrow.com - $199](https://www.arrow.com/en/products/dragonboard820c/arrow-development-tools)
+  * 技適に関する情報は不明
 
 * [HiKey Board (LeMaker)](http://www.96boards.org/product/hikey/) - with HiSilicon Kirin 620
   * Dimension: 85x55mm (96Boards Consumer Edition)
@@ -303,13 +304,23 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * Dimension: 85x55mm (96Boards Consumer Edition)
   * CPU: Cortex-A73 1.8GHz 4 core + Cortex-A53 2.4GHz 4 core (big.LITTLE)
   * GPU: Mali G71 MP8
-  * RAM: 3GB LPDDR4 SDRAM
+  * RAM: 3GB or 4GB LPDDR4 SDRAM
   * ROM: 32GB UFS Flash, microSDHC
   * WiFi: 802.11b/g/n/ac 2.4/5.0GHz
   * Other: Bluetooth 4.1LE
   * HiSilicon Kirin 960 は Huawei Mate 9 などスマホやタブレットで使われている SoC で [Qualcomm Snapdragon 820/821 よりちょっと遅いくらいの性能 (Kirin 960 が CPU は高速で GPU は遅い)](https://reameizu.com/kirin960-vs-kirin850-and-snapdragon821-exynos-8890/)
-  * HiKey 960 入手先: [seeed](https://www.seeedstudio.com/HiKey-960-Development-Board-p-2839.html) - $239, [Switch Science](https://www.switch-science.com/catalog/3251/) - 31000 円程度
+  * HiKey 960 入手先: [Amazon.com](https://www.amazon.com/dp/B07CRN48K5/) - $250, [seeed](https://www.seeedstudio.com/HiKey-960-Development-Board-p-2839.html) - $239, [Switch Science (4GB モデル)](https://www.switch-science.com/catalog/3545/) - 32000 円程度
   * [AOSP の開発ボードとして Google らとともに発表](http://www.96boards.org/blog/arm-aosp-developement-board-hikey960/)され [Android Source にも掲載されている](https://source.android.com/source/devices#hikey960)が HiKey (620) と同様に Linux も対応する見込み
+  * 技適については Switch Science によると「無線LANおよびBluetoothのコンボモジュールWL1837MODと、WL1837MODが工事設計認証番号201-140447として認証を通しているアンテナ、Pulse社のW3006を搭載しています。」とのこと
+
+* [HiKey 970](https://www.96boards.org/product/hikey970/)
+  * Dimension: 85x55mm (96Boards Consumer Edition)
+  * CPU: Cortex-A73 MPCore4 2.36GHz, ARM Cortex-A53 MPCore4 1.8GHz
+  * GPU: Mali-G72 MP12
+  * RAM: 6GB LPDDR4X 1866MHz
+  * ROM: 32GB UFS Flash, microSDHC
+  * HiKey 970 入手先: [Amazon.com](https://www.amazon.com/dp/B07B6SD6WF/) - $299, [seed](https://www.seeedstudio.com/s/HiKey-970-Development-Board-p-3046.html) - $299, [Switch Science](https://www.switch-science.com/catalog/3775/) - 約4万円
+  * 技適については [Switch Science](https://www.switch-science.com/catalog/3775/) によると「無線LANおよびBluetoothのコンボモジュールWL1837MODと、WL1837MODが工事設計認証番号201-140447として認証を通しているアンテナ、Pulse社のW3006を搭載しています。」とのこと。技適問題の無いボードとしてはかなり高性能かつメモリ容量が多くて使いやすい
 
 * [MediaTek X20 Development Board](http://www.96boards.org/product/mediatek-x20/) - with MediaTek X20 (対象外)
   * Dimension: 85x54mm (96Boards Consumer Edition)
