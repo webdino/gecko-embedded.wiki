@@ -181,11 +181,11 @@ SOCIONEXT では [Platform SoC](http://www.socionext.com/jp/products/customsoc/p
 * [MB86S71](http://www.socionext.com/jp/products/customsoc/platformsoc/portable.html)
   * CPU: ~1.6GHz Cortex-A15 dual-core + ~1.2GHz Cortex-A7 dual-core
   * GPU: Mali-T624 single core 400MHz
-  * 開発ボード: [富士通エレクトロニクス F-Cue](http://www.fujitsu.com/jp/group/fei/services/fei/f-cue/) - [仕様表](http://www.fujitsu.com/jp/group/fei/services/fei/f-cue/spec/) - 30000円程度
+  * 開発ボード: [富士通エレクトロニクス F-Cue](http://www.fujitsu.com/jp/group/fei/business/products/f-cue/) - [仕様表](http://www.fujitsu.com/jp/group/fei/business/products/f-cue/spec/) - 30000円程度
     * CPU: 1.2GHz Cortex-A15 dual-core + 0.8GHz Cortex-A7 dual-core
+    * RAM: 2GB
     * 96Boards 仕様準拠 (Linaro としてのリリースではない)
-    * Linux BSP 以外に各種のミドルウェアを富士通エレクトロニクスが提供している
-
+    * Linux BSP 以外に各種のミドルウェアを富士通エレクトロニクスが提供している。当然技適も通している。
 
 
 ## Texas Instruments - Sitara  (本プロジェクト対応検討中)
