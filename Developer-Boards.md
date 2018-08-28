@@ -267,7 +267,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * 手軽にシリアルコンソールを使いたいだけなら [96Boards UART Serial Adapter](https://www.switch-science.com/catalog/2578/) が安いし便利。このアダプタでは UART0,1 いずれかを USB Serial から接続と、GPIOB で制御可能な LED が搭載されている。
   * [Grove](Grove) のセンサー類と組み合わせて使う場合 [96Boards Sensors](https://www.switch-science.com/catalog/2852/) がシリアルコンソールにも使えるし便利。これに各種センサー類をセットにした [Starter Kit](https://www.amazon.co.jp/dp/B01EJHGVIY) もありだが、販売元が Seedstudio などだと国内在庫ではなく到着まで 2-3 週間かかることがあるので注意。
 
-* **[Dragon Board 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)** - [2015/03 発表](http://www.linaro.org/blog/dragonboard-410c/)
+* **[DragonBoard 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)** - [2015/03 発表](http://www.linaro.org/blog/dragonboard-410c/)
   * Dimension: 85x55mm (96Boards Consumer Edition)
   * CPU: Cortex-A53 1.2GHz 4 core
   * GPU: Adreno 306 400MHz
@@ -275,8 +275,18 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * WiFi: 802.11a/b/g/n 2.4GHz (技適通過)
   * Other: Bluetooth 4.1, GPS
   * Qualcomm Snapdragon 410 はミドルレンジスマホなどで採用されている SoC で Embedded 向けにも使えると謳われている ([代理店インタビュー記事](http://www.aps-web.jp/magazine/qualcomm/v12/)なども参照)。Qualcomm 初の 64bit SoC でもある。[Yocto のビルド手順は Linaro の該当リポジトリ](https://github.com/Linaro/documentation/blob/master/Reference-Platform/CECommon/OE.md)参照。
-  * Dragon Board 410c の入手先: [チップワンストップ](http://www.chip1stop.com/dispDetail.do?partId=ARRD-0000033) が[日本独占販売中](http://sp.chip1stop.com/dragonboard410c/), [Switch Science のページはあるが入荷見込みなし](https://www.switch-science.com/catalog/2577/) - 11000 円で販売開始、9800 円に値下げされた (アメリカでは $75 とさらに安い)
+  * DragonBoard 410c の入手先: [チップワンストップ](http://www.chip1stop.com/dispDetail.do?partId=ARRD-0000033) が[日本独占販売中](http://sp.chip1stop.com/dragonboard410c/), [Switch Science のページはあるが入荷見込みなし](https://www.switch-science.com/catalog/2577/) - 11000 円で販売開始、9800 円に値下げされた (アメリカでは $75 とさらに安い)
   * 開発に関するメモは [Dragon Board 410c の個別ページ](Dragon-Board-410c)を参照してください
+
+* **[DragonBoard 820c (Arrow)](https://www.96boards.org/product/dragonboard820c/) - with [Qualcomm Snapdragon 820E](https://www.qualcomm.com/products/snapdragon-820e-embedded-platform)** - [2018/03 発売](http://www.arrowjapan.com/blog/pickup/17570/)
+  * Dimension: 85x55mm (96Boards Consumer Edition)
+  * CPU: 64-bit Kryo Quad-core up to 2.15GHz
+  * GPU: Adreno 530
+  * RAM: 3GB
+  * WiFi: 802.11ac
+  * Other: Bluetooth 4.2, GPS
+  * 発表から発売までかなり時間がかかったが、組み込み向けとしてはハイエンドボードになる。
+  * DragonBoard 820c の入手先: [チップワンストップ - 未扱い？](http://sp.chip1stop.com/snapdragon/), [Arrow.com - $199](https://www.arrow.com/en/products/dragonboard820c/arrow-development-tools)
 
 * [HiKey Board (LeMaker)](http://www.96boards.org/product/hikey/) - with HiSilicon Kirin 620
   * Dimension: 85x55mm (96Boards Consumer Edition)
@@ -306,17 +316,32 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * CPU: Cortex-A72 2.1GHz ~ 2.3GHz dual & Cortex-A53 1.85GHz quad & Cortex-A53 1.4GHz quad (合計10コア)
   * GPU: Mali-T880 ~800MHz
   * RAM: 2GB
-  * MediaTek のボードとしては良いのだけど今のところ Android のみサポートしているので対象外
+  * MediaTek のボードとしては良いのだけど今のところ Android 6.0 のみサポートで Linux 対応していないので対象外
   * http://en.alpha-star.org/mediatek-x20-development-board
 
+* [4IoT](https://www.96boards.org/product/4iot/) - 未発売
+  * Dimension: 60x30mm (96Boards IoT Edition)
+  * CPU: Cortex-A53 Quad 1.2 GHz
+  * GPU: Adreno 306 400MHz
+  * RAM: 2GB
+  * DragonBoard 410c の IoT Edition 版のような小型高性能ボードになりそう
+
 * [Orange Pi i96](https://www.96boards.org/product/orangepi-i96/) - with RDA8810PL (対象外)
-  * Dimension: 85x54mm (96Boards Consumer Edition)
+  * Dimension: 60x30mm (96Boards IoT Edition)
   * CPU: Cortex-A5 1.0GHz
   * GPU: Vivante GC860 3D GPU
   * RAM: 256MB
   * Orange Pi i96 入手先: [Aliexpress](https://www.aliexpress.com/store/product/Orange-Pi-i96-RDA-ARM-Cortex-A5-32bit-WIFI-Bluetooth-Nand-Support-ubuntu-linux-and-android/1553371_32819068354.html?spm=2114.12010611.0.0.zW1SFc)
 
-## Raspberry Pi (参考)
+* [iMX7-96](https://www.96boards.org/product/imx7-96/) - with i.MX7
+  * Dimension: 85x54mm (96Boards Consumer Edition)
+  * CPU: Dual Cortex-A7 1.2 GHz / Cortex-M4 200 MHz
+  * GPU: 
+  * RAM: 512MB
+  * iMX7-96 入手先: [Arrow.com](https://www.arrow.com/en/products/imx796board/arrow-development-tools) - $109
+  * i.MX7 のお手軽ボードだが、GPU 非搭載でグラフィックス向けではない
+
+## Raspberry Pi (比較参考用)
 組込製品向けのボードではないが比較参照用に。
 
 * [Raspberry Pi 3 Model B (BCM2837)](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
@@ -331,6 +356,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * CPU: Cortex-A7 900MHz quad
   * GPU: VideoCore IV 250MHz
   * RAM: 1GB
+
 
 ## ASUS Tinker Board (参考)
 組込製品向けのボードではないが OpenEmbedded のビルドもできるし比較参照用に。
