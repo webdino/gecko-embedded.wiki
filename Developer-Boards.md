@@ -267,7 +267,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * 手軽にシリアルコンソールを使いたいだけなら [96Boards UART Serial Adapter](https://www.switch-science.com/catalog/2578/) が安いし便利。このアダプタでは UART0,1 いずれかを USB Serial から接続と、GPIOB で制御可能な LED が搭載されている。
   * [Grove](Grove) のセンサー類と組み合わせて使う場合 [96Boards Sensors](https://www.switch-science.com/catalog/2852/) がシリアルコンソールにも使えるし便利。これに各種センサー類をセットにした [Starter Kit](https://www.amazon.co.jp/dp/B01EJHGVIY) もありだが、販売元が Seedstudio などだと国内在庫ではなく到着まで 2-3 週間かかることがあるので注意。
 
-* **[DragonBoard 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410](https://www.qualcomm.com/products/snapdragon/processors/410)** - [2015/03 発表](http://www.linaro.org/blog/dragonboard-410c/)
+* **[DragonBoard 410c (Arrow)](http://www.96boards.org/product/dragonboard410c/) - with [Qualcomm Snapdragon 410e](https://www.qualcomm.com/products/snapdragon/processors/410e)** - [2015/03 発表](http://www.linaro.org/blog/dragonboard-410c/)
   * Dimension: 85x55mm (96Boards Consumer Edition)
   * CPU: Cortex-A53 1.2GHz 4 core
   * GPU: Adreno 306 400MHz
@@ -300,7 +300,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * HiKey 96Board 入手先: [Switch Science](https://www.switch-science.com/catalog/2569/) - 15000 円程度
   * [Open Embedded のビルドなどのドキュメント](http://www.96boards.org/documentation/ConsumerEdition/HiKey/Downloads/OpenEmbedded.md/) も参照
 
-* [HiKey 960](http://www.96boards.org/product/hikey960/) - with Huawei Kirin 960 - [2017/04 発表](http://www.96boards.org/blog/arm-aosp-developement-board-hikey960/)
+* **[HiKey 960](http://www.96boards.org/product/hikey960/) - with Huawei Kirin 960** - [2017/04 発表](http://www.96boards.org/blog/arm-aosp-developement-board-hikey960/)
   * Dimension: 85x55mm (96Boards Consumer Edition)
   * CPU: Cortex-A73 1.8GHz 4 core + Cortex-A53 2.4GHz 4 core (big.LITTLE)
   * GPU: Mali G71 MP8
@@ -313,7 +313,7 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
   * [AOSP の開発ボードとして Google らとともに発表](http://www.96boards.org/blog/arm-aosp-developement-board-hikey960/)され [Android Source にも掲載されている](https://source.android.com/source/devices#hikey960)が HiKey (620) と同様に Linux も対応する見込み
   * 技適については Switch Science によると「無線LANおよびBluetoothのコンボモジュールWL1837MODと、WL1837MODが工事設計認証番号201-140447として認証を通しているアンテナ、Pulse社のW3006を搭載しています。」とのこと
 
-* [HiKey 970](https://www.96boards.org/product/hikey970/)
+* **[HiKey 970](https://www.96boards.org/product/hikey970/)**
   * Dimension: 85x55mm (96Boards Consumer Edition)
   * CPU: Cortex-A73 MPCore4 2.36GHz, ARM Cortex-A53 MPCore4 1.8GHz
   * GPU: Mali-G72 MP12
