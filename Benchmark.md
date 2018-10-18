@@ -42,15 +42,16 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 ### [Kraken (Smaller is Better)](http://krakenbenchmark.mozilla.org/)
 
 | Board             | Browser     | Result    | Note |
-| ----------------: | ----------: | --------: | ---: |
-| Dragon Board 410c | Firefox 45  | 13031.2ms |      |
-| SABRE             | Firefox 45  | 16920.9ms |      |
-| SABRE             | Chromium 40 | 17495.6ms |      |
-| iWave RZ/G1M      | Firefox 52  | 7690.4ms  | 201711 build, BSP2.0 |
-| iWave RZ/G1M      | Firefox 52  | 6988.0ms, 7213.3ms  | 201712 build, BSP2.0 |
-| iWave RZ/G1M      | Firefox 60  | 7695.4ms  | 201803 build, BSP2.0 |
-| Raspberry Pi 3    | Chromium 60 | 13840.4ms |      |
-| Raspberry Pi 3    | Firefox 52  | 13302.4ms |      |
+| -------------------: | ----------: | --------: | ---: |
+| Dragon Board 410c    | Firefox 45  | 13031.2ms |      |
+| SABRE                | Firefox 45  | 16920.9ms |      |
+| SABRE                | Chromium 40 | 17495.6ms |      |
+| iWave RZ/G1M         | Firefox 52  | 7690.4ms  | 201711 build, BSP2.0 |
+| iWave RZ/G1M         | Firefox 52  | 6988.0ms, 7213.3ms  | 201712 build, BSP2.0 |
+| iWave RZ/G1M         | Firefox 60  | 7695.4ms  | 201803 build, BSP2.0 |
+| Raspberry Pi 3       | Chromium 60 | 13840.4ms |      |
+| Raspberry Pi 3       | Firefox 52  | 13302.4ms |      |
+| R-Car M3 Starter Kit | Firefox 60  | 58018.3ms | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
 
 note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CRASH するがウィンドウなら大丈夫っぽい
 
