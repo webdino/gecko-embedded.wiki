@@ -218,6 +218,10 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
   * Firefox 60 201803 build, BSP2.0
     * Linux 4.4 の BSP 2.0 リリース向けの Firefox 60 移植中、起動できるようになった時点の移植途上ビルド
     * egl, openmax を有効化したビルド, webgl は有効化できていない, canvas-gpu は有効化していない
+* R-Car M3
+  * Firefox 60
+    * [Renesas-Yocto-v3.9.0](https://github.com/renesas-rcar/meta-renesas/releases/tag/Renesas-Yocto-v3.9.0)向けに[Firefox 60](https://github.com/webdino/meta-browser/tree/firefox-60esr) ([webdino/meta-browser:b4302ae403b7d6994a3ec1efab3728ffd462f9ef](https://github.com/webdino/meta-browser/commit/b4302ae403b7d6994a3ec1efab3728ffd462f9ef))をビルド
+    * egl, openmax, webgl, canvas-gpu を有効化したビルド
 
 ## 関連リンク
 
