@@ -121,7 +121,8 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 | -----------: | ---------: | ----------: | ------------------: |
 | iWave RZ/G1M | Firefox 52 | 1348 sec (12fps, average draw 80ms) | 画面解像度: 800x480, GPU Composition OFF |
 | iWave RZ/G1M | Firefox 52 | 873 sec (40fps, average draw 25ms) | 画面解像度: 800x480 |
-| iWave RZ/G1M | Firefox 60 |  | 画面解像度: 800x480, 201803 build, BSP2.0 |
+| iWave RZ/G1M | Firefox 60 | 727 sec (55fps, average draw 18ms) | 画面解像度: 800x480 |
+| R-Car M3 Starter Kit | Firefox 60  | 61 sec (52fps, average draw 19ms) | 画面解像度: 800x600 |
 
 
 ## Animation ベンチマーク
