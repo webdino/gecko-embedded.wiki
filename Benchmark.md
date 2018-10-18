@@ -141,7 +141,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Board        | Browser    | Result | Note |
 | -----------: | ---------: | -----: | ---: |
 | iWave RZ/G1M | Firefox 52 | 1208   |      |
-| iWave RZ/G1M | Firefox 60 | 1216   | 201803 build, BSP2.0 |
+| iWave RZ/G1M | Firefox 60 | 1189   |      |
 
 Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR ではデフォルト無効化されているので注意)。
 
