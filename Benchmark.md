@@ -156,7 +156,7 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | -------------------: | -------------------: | -------: | ------------------: |
 | Dragon Board 410c    | Firefox 45 (aarch32) | 19.03fps |                     |
 | iWave RZ/G1M         | Firefox 52           | 42.49fps | 画面解像度: 800x480 |
-| iWave RZ/G1M         | Firefox 60           | 7.89fps  | 画面解像度: 800x480, 201803 build, BSP2.0 |
+| iWave RZ/G1M         | Firefox 60           | 59.15fps | 画面解像度: 800x480 |
 | R-Car M3 Starter Kit | Firefox 60           | 60.09fps | 画面解像度: 800x600 |
 
 ### [GUIMark3 HTML5 Bitmap Cache](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap_cache.html)
@@ -164,8 +164,8 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | Board                | Browser              | Result   | Note                |
 | -------------------: | -------------------: | -------: | ------------------: |
 | Dragon Board 410c    | Firefox 45 (aarch32) | 20.05fps |                     |
-| iWave RZ/G1M         | Firefox 52           | 39.17fps | 画面解像度: 800x480 |
-| R-Car M3 Starter Kit | Firefox 60           | 59.89fps    | 画面解像度: 800x600 |
+| iWave RZ/G1M         | Firefox 52           | 59.22fps | 画面解像度: 800x480  |
+| R-Car M3 Starter Kit | Firefox 60           | 59.89fps | 画面解像度: 800x600  |
 
 ### [GUIMark3 Vector](http://www.craftymind.com/factory/guimark3/vector/GM3_JS_Vector.html)
 
@@ -173,6 +173,7 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | -------------------: | -------------------: | -------: | ------------------: |
 | Dragon Board 410c    | Firefox 45 (aarch32) | 6.36fps  |                     |
 | iWave RZ/G1M         | Firefox 52           | 46.27fps | 画面解像度: 800x480  |
+| iWave RZ/G1M         | Firefox 60           | 59.16fps | 画面解像度: 800x480  |
 | R-Car M3 Starter Kit | Firefox 60           | 57.93fps | 画面解像度: 800x600  |
 
 ### [GUIMark3 Compute (Canvas)](http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Compute.html)
@@ -180,8 +181,8 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | Board                | Browser              | Result   | Note                |
 | -------------------: | -------------------: | -------: | ------------------: |
 | Dragon Board 410c    | Firefox 45 (aarch32) | 19.17fps |                     |
-| iWave RZ/G1M         | Firefox 52           | 42.49fps | 画面解像度: 800x480 |
-| iWave RZ/G1M         | Firefox 60           | 10.69fps | 画面解像度: 800x480, 201803 build, BSP2.0 |
+| iWave RZ/G1M         | Firefox 52           | 42.49fps | 画面解像度: 800x480  |
+| iWave RZ/G1M         | Firefox 60           | 56.01fps | 画面解像度: 800x480  |
 | R-Car M3 Starter Kit | Firefox 60           | 16.28fps | 画面解像度: 800x600  |
 
 ## HTML5test (参考)
@@ -224,7 +225,7 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
   * Firefox 60 201803 build, BSP2.0
     * Linux 4.4 の BSP 2.0 リリース向けの Firefox 60 移植中、起動できるようになった時点の移植途上ビルド
     * egl, openmax を有効化したビルド, webgl は有効化できていない, canvas-gpu は有効化していない
-  * Firefox 60 201810 build
+  * Firefox 60 (201810 build, ビルド注記が無いものはこちらを使用)
     * [Firefox 60](https://github.com/webdino/meta-browser/tree/firefox-60esr) ([webdino/meta-browser:b4302ae403b7d6994a3ec1efab3728ffd462f9ef](https://github.com/webdino/meta-browser/commit/b4302ae403b7d6994a3ec1efab3728ffd462f9ef))をビルド
     * egl, openmax, webgl, canvas-gpu を有効化
 * R-Car M3
