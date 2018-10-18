@@ -152,11 +152,12 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 
 ### [GUIMark3 HTML5 Bitmap](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap.html)
   
-| Board             | Browser              | Result   | Note                |
-| ----------------: | -------------------: | -------: | ------------------: |
-| Dragon Board 410c | Firefox 45 (aarch32) | 19.03fps |                     |
-| iWave RZ/G1M      | Firefox 52           | 42.49fps | 画面解像度: 800x480 |
-| iWave RZ/G1M      | Firefox 60           | 7.89fps | 画面解像度: 800x480, 201803 build, BSP2.0 |
+| Board                | Browser              | Result   | Note                |
+| -------------------: | -------------------: | -------: | ------------------: |
+| Dragon Board 410c    | Firefox 45 (aarch32) | 19.03fps |                     |
+| iWave RZ/G1M         | Firefox 52           | 42.49fps | 画面解像度: 800x480 |
+| iWave RZ/G1M         | Firefox 60           | 7.89fps | 画面解像度: 800x480, 201803 build, BSP2.0 |
+| R-Car M3 Starter Kit | Firefox 60           | 60fps   | 画面解像度: 800x600 |
 
 ### [GUIMark3 HTML5 Bitmap Cache](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap_cache.html)
 
