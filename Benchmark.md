@@ -6,32 +6,31 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 ### [SunSpider (Smaller is Faster)](https://www2.webkit.org/perf/sunspider/sunspider.html)
 
-| Board             | Browser     | Result   | Note                 |
-| ----------------: | ----------: | -------: | -------------------: |
-| Dragon Board 410c | Firefox 45  | 1336.9ms | aarch32              |
-| Dragon Board 410c | Firefox 38  | 1239.0ms | Android default      |
-| Dragon Board 410c | Chromium 56 | 1716.1ms | Android (aarch64)    |
-| SABRE             | Firefox 45  | 1873.9ms |                      |
-| SABRE             | Chromium 40 | 2424.9ms |                      |
-| iWave RZ/G1M      | Firefox 52  | 11754.5ms | 201711 build, BSP2.0, Baseline JIT 無効化 |
-| iWave RZ/G1M      | Firefox 52  | 2611.6ms | 201711 build, BSP2.0, IonMonkey 無効化 |
-| iWave RZ/G1M      | Firefox 52  | 1119.5ms | 201711 build, BSP2.0 |
-| iWave RZ/G1M      | Firefox 60  | 1171.6ms | 201803 build, BSP2.0 |
-| Raspberry Pi 3    | Firefox 52  | 1733.7ms |                      |
+| Board                | Browser     | Result   | Note                 |
+| -------------------: | ----------: | -------: | -------------------: |
+| Dragon Board 410c    | Firefox 45  | 1336.9ms | aarch32              |
+| Dragon Board 410c    | Firefox 38  | 1239.0ms | Android default      |
+| Dragon Board 410c    | Chromium 56 | 1716.1ms | Android (aarch64)    |
+| SABRE                | Firefox 45  | 1873.9ms |                      |
+| SABRE                | Chromium 40 | 2424.9ms |                      |
+| iWave RZ/G1M         | Firefox 52  | 11754.5ms | 201711 build, BSP2.0, Baseline JIT 無効化 |
+| iWave RZ/G1M         | Firefox 52  | 2611.6ms | 201711 build, BSP2.0, IonMonkey 無効化 |
+| iWave RZ/G1M         | Firefox 52  | 1119.5ms | 201711 build, BSP2.0 |
+| iWave RZ/G1M         | Firefox 60  | 1171.6ms | 201803 build, BSP2.0 |
+| Raspberry Pi 3       | Firefox 52  | 1733.7ms |                      |
+| R-Car M3 Starter Kit | Firefox 60  | 1737.3ms | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
 
 ### [Octan 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
 
-| Board               | Browser     | Result | Note                 |
-| ------------------: | ----------: | -------: | -------------------: |
-| Dragon Board 410c   | Firefox 45  | 2830   | (aarch32)            |
-| Dragon Board 410c   | Chromium 56 | 2672   | Android (aarch64)    |
-| iWave RZ/G1M        | Firefox 52  | 3715   | 201711 build, BSP2.0 |
-| iWave RZ/G1M        | Firefox 60  | 5000   | 201803 build, BSP2.0 |
-| Raspberry Pi 3      | Chromium 60 | 2510   |                     |
-| Raspberry Pi 3      | Firefox 52  | 2700   |                     |
-| R-Car M3 Starter Kit| Firefox 60  | 820    | (aarch64)           |
-
-note: Firefox 60時点ではIonMonkeyがaarch64未対応（[Bug 1380129](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)）
+| Board                | Browser     | Result | Note                 |
+| -------------------: | ----------: | -----: | -------------------: |
+| Dragon Board 410c    | Firefox 45  | 2830   | (aarch32)            |
+| Dragon Board 410c    | Chromium 56 | 2672   | Android (aarch64)    |
+| iWave RZ/G1M         | Firefox 52  | 3715   | 201711 build, BSP2.0 |
+| iWave RZ/G1M         | Firefox 60  | 5000   | 201803 build, BSP2.0 |
+| Raspberry Pi 3       | Chromium 60 | 2510   |                      |
+| Raspberry Pi 3       | Firefox 52  | 2700   |                      |
+| R-Car M3 Starter Kit | Firefox 60  | 820    | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
 
 ### [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
 
