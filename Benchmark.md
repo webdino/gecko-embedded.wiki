@@ -16,7 +16,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | iWave RZ/G1M         | Firefox 52  | 11754.5ms | 201711 build, BSP2.0, Baseline JIT 無効化 |
 | iWave RZ/G1M         | Firefox 52  | 2611.6ms | 201711 build, BSP2.0, IonMonkey 無効化 |
 | iWave RZ/G1M         | Firefox 52  | 1119.5ms | 201711 build, BSP2.0 |
-| iWave RZ/G1M         | Firefox 60  | 1110.1ms | 201810 build         |
+| iWave RZ/G1M         | Firefox 60  | 1110.1ms |                      |
 | Raspberry Pi 3       | Firefox 52  | 1733.7ms |                      |
 | R-Car M3 Starter Kit | Firefox 60  | 1737.3ms | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
 
@@ -27,7 +27,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Dragon Board 410c    | Firefox 45  | 2830   | (aarch32)            |
 | Dragon Board 410c    | Chromium 56 | 2672   | Android (aarch64)    |
 | iWave RZ/G1M         | Firefox 52  | 3715   | 201711 build, BSP2.0 |
-| iWave RZ/G1M         | Firefox 60  | 4680   | 201810 build         |
+| iWave RZ/G1M         | Firefox 60  | 4680   |                      |
 | Raspberry Pi 3       | Chromium 60 | 2510   |                      |
 | Raspberry Pi 3       | Firefox 52  | 2700   |                      |
 | R-Car M3 Starter Kit | Firefox 60  | 820    | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
