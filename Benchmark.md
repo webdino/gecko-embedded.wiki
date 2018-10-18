@@ -21,14 +21,17 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 ### [Octan 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
 
-| Board             | Browser     | Result | Note                 |
-| ----------------: | ----------: | -------: | -------------------: |
-| Dragon Board 410c | Firefox 45  | 2830   | (aarch32)            |
-| Dragon Board 410c | Chromium 56 | 2672   | Android (aarch64)    |
-| iWave RZ/G1M      | Firefox 52  | 3715   | 201711 build, BSP2.0 |
-| iWave RZ/G1M      | Firefox 60  | 5000   | 201803 build, BSP2.0 |
-| Raspberry Pi 3    | Chromium 60 | 2510   |                     |
-| Raspberry Pi 3    | Firefox 52  | 2700   |                     |
+| Board              | Browser     | Result | Note                 |
+| -----------------: | ----------: | -------: | -------------------: |
+| Dragon Board 410c  | Firefox 45  | 2830   | (aarch32)            |
+| Dragon Board 410c  | Chromium 56 | 2672   | Android (aarch64)    |
+| iWave RZ/G1M       | Firefox 52  | 3715   | 201711 build, BSP2.0 |
+| iWave RZ/G1M       | Firefox 60  | 5000   | 201803 build, BSP2.0 |
+| Raspberry Pi 3     | Chromium 60 | 2510   |                     |
+| Raspberry Pi 3     | Firefox 52  | 2700   |                     |
+| R-Car M3 StarterKit| Firefox 60  | 820    | (aarch64)           |
+
+note: Firefox 60時点ではIonMonkeyがaarch64未対応（[Bug 1380129](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)）
 
 ### [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
 
