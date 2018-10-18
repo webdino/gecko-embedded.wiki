@@ -156,8 +156,8 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | -------------------: | -------------------: | -------: | ------------------: |
 | Dragon Board 410c    | Firefox 45 (aarch32) | 19.03fps |                     |
 | iWave RZ/G1M         | Firefox 52           | 42.49fps | 画面解像度: 800x480 |
-| iWave RZ/G1M         | Firefox 60           | 7.89fps | 画面解像度: 800x480, 201803 build, BSP2.0 |
-| R-Car M3 Starter Kit | Firefox 60           | 60fps   | 画面解像度: 800x600 |
+| iWave RZ/G1M         | Firefox 60           | 7.89fps  | 画面解像度: 800x480, 201803 build, BSP2.0 |
+| R-Car M3 Starter Kit | Firefox 60           | 60.09fps | 画面解像度: 800x600 |
 
 ### [GUIMark3 HTML5 Bitmap Cache](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap_cache.html)
 
@@ -165,14 +165,15 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | -------------------: | -------------------: | -------: | ------------------: |
 | Dragon Board 410c    | Firefox 45 (aarch32) | 20.05fps |                     |
 | iWave RZ/G1M         | Firefox 52           | 39.17fps | 画面解像度: 800x480 |
-| R-Car M3 Starter Kit | Firefox 60           | 60fps    | 画面解像度: 800x600 |
+| R-Car M3 Starter Kit | Firefox 60           | 59.89fps    | 画面解像度: 800x600 |
 
 ### [GUIMark3 Vector](http://www.craftymind.com/factory/guimark3/vector/GM3_JS_Vector.html)
 
-| Board             | Browser              | Result   | Note                |
-| ----------------: | -------------------: | -------: | ------------------: |
-| Dragon Board 410c | Firefox 45 (aarch32) | 6.36fps  |                     |
-| iWave RZ/G1M      | Firefox 52           | 46.27fps | 画面解像度: 800x480 |
+| Board                | Browser              | Result   | Note                |
+| -------------------: | -------------------: | -------: | ------------------: |
+| Dragon Board 410c    | Firefox 45 (aarch32) | 6.36fps  |                     |
+| iWave RZ/G1M         | Firefox 52           | 46.27fps | 画面解像度: 800x480 |
+| R-Car M3 Starter Kit | Firefox 60           | 57.93fps | 画面解像度: 800x600 |
 
 ### [GUIMark3 Compute (Canvas)](http://www.craftymind.com/factory/guimark3/compute/GM3_JS_Compute.html)
 
