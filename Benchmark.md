@@ -84,12 +84,12 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 ## Style/Layout ベンチマーク
 ### [StyleBench](http://perftest.dynamis.jp/StyleBench/)
 
-| Board                | Browser     | Result      | Note                |
-| -------------------: | ----------: | ----------: | ------------------: |
-| iWave RZ/G1M         | Firefox 52  | 3.77 ±0.061 | 画面解像度: 800x480, 201711 build, BSP2.0 |
-| iWave RZ/G1M         | Firefox 60  | 5.47 ±0.088 | 画面解像度: 800x480, 201803 build, BSP2.0 |
-| Raspberry Pi 3       | Chromium 60 |  ±0.10      | 画面解像度: 640x480 |
-| R-Car M3 Starter Kit | Firefox 60  | 6.24 ±0.080 | 画面解像度: 1024x768 |
+| Board                | Browser     | Result       | Note                |
+| -------------------: | ----------: | -----------: | ------------------: |
+| iWave RZ/G1M         | Firefox 52  | 3.77 ±0.061  | 画面解像度: 800x480, 201711 build, BSP2.0 |
+| iWave RZ/G1M         | Firefox 60  | 6.283 ±0.051 | 画面解像度: 800x480  |
+| Raspberry Pi 3       | Chromium 60 |  ±0.10       | 画面解像度: 640x480  |
+| R-Car M3 Starter Kit | Firefox 60  | 6.24 ±0.080  | 画面解像度: 1024x768 |
 
 * 正確な測定には最低 800x650 の解像度が必要とされていることに注意 (低解像度のモノは要再測定)
 
