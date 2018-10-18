@@ -73,7 +73,7 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 | -------------: | ----------: | -----------: | ------------------: |
 | iWave RZ/G1M   | Firefox 52  | 4.082 ±0.029 | 画面解像度: 800x480, GPU Composition OFF |
 | iWave RZ/G1M   | Firefox 52  | 6.985 ±0.056 | 画面解像度: 800x480 |
-| iWave RZ/G1M   | Firefox 60  | 11.9 ±0.15   | 画面解像度: 800x480, 201803 build, BSP2.0 |
+| iWave RZ/G1M   | Firefox 60  | 12.1 ±0.21   | 画面解像度: 800x480 |
 | Raspberry Pi 3 | Chromium 60 | 15.26 ±0.10  | 画面解像度: 640x480 |
 | Raspberry Pi 3 | Firefox XX |   | 要計測 |
 
