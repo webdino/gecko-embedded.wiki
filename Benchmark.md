@@ -57,13 +57,14 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 
 ### [JetStream (Higher is better)](http://browserbench.org/JetStream/)
 
-| Board             | Browser              | Result | Note |
-| ----------------: | -------------------: | -----: | ---: |
-| Dragon Board 410c | Firefox 45 (aarch32) | 18.464 |      |
-| iWave RZ/G1M      | Firefox 52           | 26.990 |      |
-| iWave RZ/G1M      | Firefox 60           | 28.059 | 201803 build, BSP2.0 |
-| Raspberry Pi 3    | Chromium 60          | 15.240 |      |
-| Raspberry Pi 3    | Firefox 52           | 17.226 |      |
+| Board                | Browser              | Result | Note |
+| -------------------: | -------------------: | -----: | ---: |
+| Dragon Board 410c    | Firefox 45 (aarch32) | 18.464 |      |
+| iWave RZ/G1M         | Firefox 52           | 26.990 |      |
+| iWave RZ/G1M         | Firefox 60           | 28.059 | 201803 build, BSP2.0 |
+| Raspberry Pi 3       | Chromium 60          | 15.240 |      |
+| Raspberry Pi 3       | Firefox 52           | 17.226 |      |
+| R-Car M3 Starter Kit | Firefox 60           | 7.0776 | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
 
 ## DOM ベンチマーク
 ### [Speedometer (Higher is Better)](http://browserbench.org/Speedometer/) 
