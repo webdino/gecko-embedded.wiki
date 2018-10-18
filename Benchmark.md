@@ -76,7 +76,6 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Raspberry Pi 3       | Firefox XX  |              | 要計測 |
 | R-Car M3 Starter Kit | Firefox 60  | 9.18 ±0.11   | 画面解像度: 1024x768 |
 
-* ~~iWave RZ/G1M の Firefox 60 では実行中にフリーズすることがありまだ不安定 (201803 時点)~~ 201810時点では恐らく問題なし
 * このベンチマークは Macbook Pro () の Firefox 59 で 79, Chrome 65 で 132 というように圧倒的に Chrome が得意
 
 
