@@ -128,11 +128,11 @@ note: 201803 build, BSP2.0 では F11 フルスクリーンにしていると CR
 ## Animation ベンチマーク
 ### [MotionMark](http://browserbench.org/MotionMark/)
 
-| Board        | Browser    | Result      | Note                |
-| -----------: | ---------: | ----------: | ------------------: |
-| iWave RZ/G1M | Firefox 52 | 1.04 ±8.95% | 画面解像度: 800x480 |
-| iWave RZ/G1M | Firefox 60 | 1.03 ±8.81% | 画面解像度: 800x480, 201803 build, BSP2.0 |
-| R-Car M3 Starter Kit | Firefox 60  | 16.65 ±16.43% | 画面解像度: 800x600 |
+| Board                | Browser    | Result        | Note                |
+| -------------------: | ---------: | ------------: | ------------------: |
+| iWave RZ/G1M         | Firefox 52 | 1.04 ±8.95%   | 画面解像度: 800x480 |
+| iWave RZ/G1M         | Firefox 60 | 16.45 ±10.26% | 画面解像度: 800x480 |
+| R-Car M3 Starter Kit | Firefox 60 | 16.65 ±16.43% | 画面解像度: 800x600 |
 
 ## asm.js / WebAssembly ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
