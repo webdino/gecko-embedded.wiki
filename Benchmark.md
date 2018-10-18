@@ -201,6 +201,7 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | -------------------: | ----------: | -------: | -------------------: |
 | iWave RZ/G1M         | Firefox 52  |          | 201711 build, BSP2.0 |
 | iWave RZ/G1M         | Firefox 60  | 485      | 201803 build, BSP2.0 |
+| iWave RZ/G1M         | Firefox 60  | 477      | 201810 build         |
 | R-Car M3 Starter Kit | Firefox 60  | 477      |                      |
 
 ## 計測環境
