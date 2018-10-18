@@ -16,7 +16,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | iWave RZ/G1M         | Firefox 52  | 11754.5ms | 201711 build, BSP2.0, Baseline JIT 無効化 |
 | iWave RZ/G1M         | Firefox 52  | 2611.6ms | 201711 build, BSP2.0, IonMonkey 無効化 |
 | iWave RZ/G1M         | Firefox 52  | 1119.5ms | 201711 build, BSP2.0 |
-| iWave RZ/G1M         | Firefox 60  | 1171.6ms | 201803 build, BSP2.0 |
+| iWave RZ/G1M         | Firefox 60  | 1110.1ms | 201810 build         |
 | Raspberry Pi 3       | Firefox 52  | 1733.7ms |                      |
 | R-Car M3 Starter Kit | Firefox 60  | 1737.3ms | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
 
