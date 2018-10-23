@@ -192,10 +192,12 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | iWave RZ/G1M         | Firefox 60           | 56.01fps | 画面解像度: 800x480  |
 | R-Car M3 Starter Kit | Firefox 60           | 16.28fps | 画面解像度: 800x600  |
 
-## 総合ベンチ (参考)
+## その他のベンチマーク (参考)
 
 * Basemark の Basemark Web 3.0: https://web.basemark.com/
-  * 老舗ベンチマーク企業のものらしいが重すぎて組み込みテストには向かない
+  * 老舗ベンチマーク企業の総合ベンチマークだが重すぎて組み込みテストには向かない
+* WebAudio Benchmark https://github.com/padenot/webaudio-benchmark
+  * Mozilla が自動テストで監視しているが WebAudio の処理速度は用途的に重要度が低いので計測不要
 
 ## HTML5test (参考)
 * [HTML5 test](http://html5test.com/)
@@ -244,6 +246,9 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 
 ## 関連リンク
 
+* Mozilla が日々開発版ビルドで自動テストして結果を公開しているサイト (主に JS テスト用)
+  * https://arewefastyet.com/
+  * 自動テスト用のツール Raptor: https://wiki.mozilla.org/Performance_sheriffing/Raptor
 * Mozilla が自動テストしている Talos のテスト
   * https://github.com/mozilla/gecko-dev/tree/master/testing/talos/talos/tests
 * WebKit のパフォーマンステスト
