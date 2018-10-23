@@ -145,6 +145,13 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR ではデフォルト無効化されているので注意)。
 
+### [PSPDFKit WASM Benchmark](https://pspdfkit.com/webassembly-benchmark/)
+
+まだあまりない＆これが定番というのが確定していない、Wasm の実アプリケーションベースベンチマーク。
+
+解説ページ: https://pspdfkit.com/blog/2018/a-real-world-webassembly-benchmark/
+
+
 ## [GUIMark3](http://www.craftymind.com/guimark3/) (Canvas 系ベンチマーク)
 ゲーム的なコンテンツを作る場合じゃない限り重要性は高くないが、Canvas の描画安定性確認にも便利。
 画面解像度がある程度大きくないと描画対象が一部だけになるため注意
@@ -184,6 +191,11 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | iWave RZ/G1M         | Firefox 52           | 42.49fps | 画面解像度: 800x480  |
 | iWave RZ/G1M         | Firefox 60           | 56.01fps | 画面解像度: 800x480  |
 | R-Car M3 Starter Kit | Firefox 60           | 16.28fps | 画面解像度: 800x600  |
+
+## 総合ベンチ (参考)
+
+* Basemark の Basemark Web 3.0: https://web.basemark.com/
+  * 老舗ベンチマーク企業のものらしいが重すぎて組み込みテストには向かない
 
 ## HTML5test (参考)
 * [HTML5 test](http://html5test.com/)
