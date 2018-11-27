@@ -125,7 +125,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 
 ## Animation ベンチマーク
-### [MotionMark](http://browserbench.org/MotionMark/)
+### [MotionMark](http://browserbench.org/MotionMark/) - [リリース時の説明](https://webkit.org/blog/6943/motionmark-a-new-graphics-benchmark/)
 
 | Board                | Browser    | Result        | Note                |
 | -------------------: | ---------: | ------------: | ------------------: |
