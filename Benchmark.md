@@ -133,7 +133,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | iWave RZ/G1M         | Firefox 60 | 16.45 ±10.26% | 画面解像度: 800x480 |
 | R-Car M3 Starter Kit | Firefox 60 | 16.65 ±16.43% | 画面解像度: 800x600 |
 
-画面サイズ依存に注意。また、[リリース記事](https://webkit.org/blog/6943/motionmark-a-new-graphics-benchmark/)に書かれているとおりターゲット解像度によって動作モードが変わるため、実行時のモードも記録しておきたい
+画面サイズ依存に注意。また、[リリース記事](https://webkit.org/blog/6943/motionmark-a-new-graphics-benchmark/) や [about ページ](https://browserbench.org/MotionMark/about.html) に書かれているとおりターゲット解像度によって動作モードが変わるため、実行時のモードも記録しておきたい
 - Small: 568 x 320, targeting mobile phones
 - Medium: 900 x 600, targeting tablets and laptops
 - Large: 1600 x 800, targeting desktops
