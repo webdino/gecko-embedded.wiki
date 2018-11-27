@@ -101,7 +101,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | iWave RZ/G1M | Firefox 52 | 13-14fps@1fish, 10-12fps@5fish, 8-11fps@10fish, 6fps@25fish, 4-5fps@50fish, 3-4fps@100fish | 画面解像度: 800x480, GPU Composition OFF |
 | iWave RZ/G1M | Firefox 52 | 60fps@~5fish, 43-44fps@10fish, 13-14fps@25fish, 8fps@50fish | 画面解像度: 800x480, GPU Composition OFF, fish & FPS only |
 | iWave RZ/G1M | Firefox 52 | 60fps@~25fish, 38-42fps@50fish, 19-21fps@100fish, 9-11fps@250fish, 5-6fps@500fish, 3-4fps@1000fish | 画面解像度: 800x480 |
-| iWave RZ/G1M | Firefox 60 | 60fps@~25fish, 44-54fps@50fish, 32-35fps@100fish, 14-15fps@250fish, 8fps@500fish, 3-4fps@100fish | 画面解像度: 800x480 |
+| iWave RZ/G1M | Firefox 60 | 60fps@~25fish, 44-54fps@50fish, 32-35fps@100fish, 14-15fps@250fish, 8fps@500fish, 3-4fps@1000fish | 画面解像度: 800x480 |
 | R-Car M3 Starter Kit | Firefox 60  | 60fps@~50fish, 55 - 60fps@100fish, 26fps@250fish, 13-14fps@500fish, 7fps@1000fish | 画面解像度: 800x600 |
 
 ### [Fish IE Tank](https://testdrive-archive.azurewebsites.net/Performance/FishIETank/)
