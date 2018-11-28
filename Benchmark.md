@@ -138,6 +138,9 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 - Medium: 900 x 600, targeting tablets and laptops
 - Large: 1600 x 800, targeting desktops
 
+### [MortionMark 1.1](https://browserbench.org/MotionMark1.1/)
+
+[2018/10 に新しいバージョンをリリース](https://webkit.org/blog/8434/motionmark-1-1/)
 
 ## asm.js / WebAssembly ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
