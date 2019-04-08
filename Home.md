@@ -74,26 +74,23 @@ This wiki is for documenting notes considering the whole projects. Reference [th
 * GitHub Issues 
   * https://github.com/webdino/gecko-embedded/issues
   * 現在、いわゆる Issue 以外にも開発の進捗記録、質問への回答、イベントの計画などにも Issues を利用しています。
+* Slack
+  * https://gecko-embedded.slack.com
+  * [こちらのリンクから参加できます](https://join.slack.com/t/gecko-embedded/shared_invite/enQtNjAzNTI2Njc2NjI5LTczNDIwYjM5Njk5N2IzZDhmNDE0YmQ4ZDgyYWM5MGI0ZjVmYjM0OWRlOTIwYjlmNWM1ZmE5NWEyYTczZTY0MTc)
 * Bugzilla
   * [Bug 1305341 - Port Gecko/Firefox to Yocto](https://bugzilla.mozilla.org/show_bug.cgi?id=1305341)
   * Mozilla 本体への Upstream 用には Bugzilla で議論をします。
-* Blog @ dev.mozilla.jp
-  * https://dev.mozilla.jp/project/gecko-embedded/
-  * ブログ記事的なモノを書くときにはこちらが利用できます。
-* Gecko Embedded ML (Google Group)
-  * https://groups.google.com/d/forum/gecko-embedded
 * コミットメール: webdino@ml.commit-email.info
   * 参加方法: http://www.commit-email.info/ を参考に、webdino@ml.commit-email.info にsubscribeメールを投げてください。
 
 * GitHub Issues 
   * https://github.com/webdino/gecko-embedded/issues
   * We currently use issues for development memo, Q&A, event planning etc too, not only issue tracking.
+* Slack
+  * https://gecko-embedded.slack.com
+  * [Join Slack from this link](https://join.slack.com/t/gecko-embedded/shared_invite/enQtNjAzNTI2Njc2NjI5LTczNDIwYjM5Njk5N2IzZDhmNDE0YmQ4ZDgyYWM5MGI0ZjVmYjM0OWRlOTIwYjlmNWM1ZmE5NWEyYTczZTY0MTc)
 * Bugzilla
   * [Bug 1305341 - Port Gecko/Firefox to Yocto](https://bugzilla.mozilla.org/show_bug.cgi?id=1305341)
   * We use Mozilla's bugzilla for upstream
-* Blog @ dev.mozilla.jp
-  * https://dev.mozilla.jp/project/gecko-embedded/
-* Gecko Embedded ML (Google Group)
-  * https://groups.google.com/d/forum/gecko-embedded
 * Commit mail: webdino@ml.commit-email.info
   * If you want to receive commit mail, please send subscribe mail to webdino@ml.commit-email.info. See http://www.commit-email.info/ for more information.
