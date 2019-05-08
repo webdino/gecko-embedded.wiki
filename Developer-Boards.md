@@ -124,7 +124,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * Kernelバージョン：LTSI-3.10
 * RZ/G1,2 各グループ内の製品は性能レンジの下から RZ/GxE (Economical), RZ/GxN, RZ/GxM (Mid-Range), RZ/GxH (Highest Performance) という命名規則になっている
 
-### Renesas Electronics - RZ/G1
+### [Renesas Electronics - RZ/G1](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rz/rzg/rzg1.html)
 
 * [RZ/G1C](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1c.html)
   * CPU: Cortex-A7 1.0GHz dual
@@ -176,7 +176,9 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * **開発キット: [iWave RZ/G1H-PF Q7 開発キット](http://www.iwavejapan.co.jp/product/RENESASRZG1H_DEV.html)
     * Renesas Marketplace: [iWave RZ/G1H 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000001.html)
 
-### Renesas Electronics - RZ/G2
+### [Renesas Electronics - RZ/G2](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rz/rzg/rzg2.html)
+- (RZ/G2 64-BIT MPUs with VERIFIED LINUX PACKAGE (チラシ PDF)](https://www.renesas.com/jp/ja/doc/products/mpumcu/doc/rz/r01pf0174jj0100-rzg2.pdf)
+
 * [RZ/G2E](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rz/rzg/rzg2e.html)
   * CPU: Cortex-A53 1.2GHz dual
   * GPU: [PowerVR](Power-VR) GE8300 600MHz
