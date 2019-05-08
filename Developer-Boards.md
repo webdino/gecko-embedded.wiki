@@ -122,6 +122,9 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * Linux BSP: http://elinux.org/RZ-G
   * U-Boot、Kernel、ルートファイルシステムはYocto Projectを利用して提供されます
   * Kernelバージョン：LTSI-3.10
+* RZ/G1,2 各グループ内の製品は性能レンジの下から RZ/GxE (Economical), RZ/GxN, RZ/GxM (Mid-Range), RZ/GxH (Highest Performance) という命名規則になっている
+
+### Renesas Electronics - RZ/G1
 
 * [RZ/G1C](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1c.html)
   * CPU: Cortex-A7 1.0GHz dual
@@ -172,6 +175,22 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   * GPU: [PowerVR](Power-VR) G6400 520MHz
   * **開発キット: [iWave RZ/G1H-PF Q7 開発キット](http://www.iwavejapan.co.jp/product/RENESASRZG1H_DEV.html)
     * Renesas Marketplace: [iWave RZ/G1H 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000001.html)
+
+### Renesas Electronics - RZ/G2
+* [RZ/G2E](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rz/rzg/rzg2e.html)
+  * CPU: Cortex-A53 1.2GHz dual
+  * GPU: [PowerVR](Power-VR) GE8300 600MHz
+  * **開発キット: シリコンリナックス RZ/G2E Reference board** (公式サイトに情報無し？)
+    * Renesas Marketplace: [シリコンリナックス RZ/G2E Reference board](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000011.html)
+    * 2GB DDR3L
+
+* [RZ/G2M](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rz/rzg/rzg2m.html)
+  * CPU: Cortex-A57 1.5GHz dual + Cortex-A53 1.2GHz quad
+  * GPU: [PowerVR](Power-VR) GX6250 600MHz
+  * **開発キット: シリコンリナックス RZ/G2M Reference board** (公式サイトに情報無し？)
+    * Renesas Marketplace: [シリコンリナックス RZ/G2M Reference board](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000012.html)
+    * 4GB DDR4
+
 
 
 
