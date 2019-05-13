@@ -1,8 +1,7 @@
 Tips ページがいくつかリポジトリに分散してあるのでリンク集です
 
 * Yocto / Build Tips
-  * https://github.com/webdino/gecko-embedded/wiki/Build-Tips
-
+  * https://github.com/webdino/gecko-embedded/wiki/Build-and-Bitbake-Tips
 * bitbake の小ネタ集
   * https://github.com/webdino/meta-browser/wiki/Tips-bitbake
 
