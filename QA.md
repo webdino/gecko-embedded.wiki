@@ -54,6 +54,7 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
 - Style/Layout ベンチマーク
   - [ ] Style Bench http://perftest.dynamis.jp/StyleBench/
 - Animation ベンチマーク
-  - [ ] MotionMark https://browserbench.org/MotionMark/
+  - [ ] MotionMark 1.1 https://browserbench.org/MotionMark1.1/
+    - [画面解像度に応じて 3 パターンのモードがある](https://browserbench.org/MotionMark/about.html)。画面が大きいと負荷が高すぎてまともに動かなくなることに注意。
 - Graphics ベンチマーク (WebGL 必須)
   - [ ] Fish Bowl https://testdrive-archive.azurewebsites.net/performance/fishbowl/
