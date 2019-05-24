@@ -19,10 +19,6 @@
 * [Material Interaction](http://material.cmiscm.com/)
   * Polymer を利用したサンプル。
 
-* [HMI Project](http://www.hmi-project.com/) by [HMI Logic](http://www.hmi-logic.com/?lang=de)
-  * ドイツの組込機器向けデザイン会社で HTML5 によるユーザインターフェイスで [iF DESIGN AWARD 2015](http://ifworlddesignguide.com/search?q=hmi#/pages/page/entry/177271-kamcos-20) などを授賞しているもののサンプルデモが公開されている。コントローラの拡大時にはかなり広範囲にリペイントするため重たいなど、低スペック組込機器向けの実装ではない。
-  * [**HMI System Showcase Demo**](http://demo.hmi-project.com/system/) - [Video-Screencast](https://player.vimeo.com/video/122581864)
-
 * [Home Assistant](https://home-assistant.io/)
   * Python 3 で書かれた OSS のホームオートメーションプラットフォーム。読み込みが重たい。
   * [**Home Assistant Demo**](https://home-assistant.io/demo/)
@@ -52,8 +48,8 @@
 * [Star Wars: The Force Awakens in CSS](http://codepen.io/donovanh/full/pJzwEw/)
 
 #### CSS 3D Transform
-* [Carousel](https://desandro.github.io/3dtransforms/examples/carousel-02-dynamic.html)
 * [Flux Slider](http://www.joelambert.co.uk/flux/)
+* [Carousel](https://desandro.github.io/3dtransforms/examples/carousel-02-dynamic.html)
 * [A sphere built with CSS 3D transforms](http://paulrhayes.com/experiments/sphere/)
 * [Webflow - 3D Transform](http://3d-transforms.webflow.com/)
 * [CSS 3D Earth](http://www.edankwan.com/lab/css3dEarth)
