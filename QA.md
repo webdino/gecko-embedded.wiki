@@ -37,6 +37,11 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
 - Web Fonts
   - [ ] https://pankajladhar.github.io/GFontsSpace/
     - 複数のフォントで任意テキストを表示して比較確認できるサンプル React アプリ。`Write Something ...` と書かれているところに何か入力したら右の PROPETIES でフォントファミリー名を指定し、`+ Compare` ボタンで入力欄を追加してフォントの違いを確認する。
+- WebGL
+  - [ ] BMW Car https://playcanv.as/p/RqJJ9oU9/?overlay=false
+    - 車を十字キーなどで走らせる様子を見せるデモ。車体のカラーリング変更も可能。
+  - [ ] Build your Home Lift http://build.aritcohomelifts.com/?ch1=2225&ct1=0&smc=no
+    - 家庭用エレベーターのデザインやオプションを選ぶ画面
 
 ## 負荷テスト
 重たいページで警告を出して JS 実行を中断させてしまう `dom.max_script_run_time` pref を変更してから実行すること。
