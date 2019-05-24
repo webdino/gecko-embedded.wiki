@@ -28,8 +28,6 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
       - 絵文字リストのと文字入力に対するリアルタイム絞り込み検索
     - [ ] Github Battle https://react-course-project.netlify.com/
       - GitHub 検索結果を表に出力する
-    - [ ] Hacker News Clone React/GraphQL http://www.hnclone.win/
-      - React 実装の HackerNews クローンサイト。テキストコンテンツ例
   - Angular
     - [ ] Material Dashboard https://demos.creative-tim.com/material-dashboard-pro-angular2/dashboard
       - Material Design のダッシュボードデザインサンプル。グラフや Google Map 埋め込みなどもアリ
