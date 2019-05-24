@@ -1,12 +1,8 @@
 ## HTML のサンプルコンテンツリンク集
-組込機器で動かすことを想定した書き方と内容のサンプルで公開されているものは見つからないので作ります。
-
-* [デモコンテンツ検討開始時のスライド](http://www.slideshare.net/dynamis/demo-for-gecko-embedded)
-* [デモコンテンツ作成関連 Issues](https://github.com/mozilla-japan/gecko-embedded/milestone/1)
-
-それができるまでは以下のサンプルコンテンツや要素技術の動作確認ができるコンテンツを参考までに。
 
 ### サンプルコンテンツ
+- **[Tanzanite](https://gem-tanzanite.github.io/)**
+  - 組込MHI向けサンプルを作る [Project Tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io) で用意したもの。タッチ操作限定でスワイプ、2D/3D トランジション、動画再生などを確認するのに使える
 
 * **[Flux Slider](http://www.joelambert.co.uk/flux/)**
   * 2D/3D Transform でスライドをめくる処理のサンプル
