@@ -16,9 +16,6 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
 - CSS Transform/Animations
   - [ ] Flux Slider http://www.joelambert.co.uk/flux/
     - 2D Transitions, 3D Transitions の各ボタンを押して画像の切替が滑らかに行われるか確認する
-- Web Fonts
-  - [ ] https://pankajladhar.github.io/GFontsSpace/
-    - 複数のフォントで任意テキストを表示して比較確認できるサンプル React アプリ。`Write Something ...` と書かれているところに何か入力したら右の PROPETIES でフォントファミリー名を指定し、`+ Compare` ボタンで入力欄を追加してフォントの違いを確認する。
 - フレームワークの利用例
   - React
     - [ ] Pokedex https://alik0211.github.io/pokedex/
@@ -26,7 +23,7 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
     - [ ] Emoji Search https://ahfarmer.github.io/emoji-search/
       - 絵文字リストのと文字入力に対するリアルタイム絞り込み検索。大量の画像を読むのでは無いため軽量
     - [ ] Github Battle https://react-course-project.netlify.com/
-      - GitHub 検索結果を表に出力する
+      - GitHub リポジトリの検索結果を表に出力する
   - Angular
     - [ ] Material Dashboard https://demos.creative-tim.com/material-dashboard-pro-angular2/dashboard
       - Material Design のダッシュボードデザインサンプル。詰め込みすぎで少し重たいがグラフや Google Map 埋め込みなどもある
@@ -36,6 +33,10 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
     - 
   - Oncen UI
     - [ ] 花王カタログ http://hkusu.github.io/gp-kao-catalog/
+      - スマホ画面サイズぐらい向けの単純なカタログアプリサンプル
+- Web Fonts
+  - [ ] https://pankajladhar.github.io/GFontsSpace/
+    - 複数のフォントで任意テキストを表示して比較確認できるサンプル React アプリ。`Write Something ...` と書かれているところに何か入力したら右の PROPETIES でフォントファミリー名を指定し、`+ Compare` ボタンで入力欄を追加してフォントの違いを確認する。
 
 ## 負荷テスト
 重たいページで警告を出して JS 実行を中断させてしまう `dom.max_script_run_time` pref を変更してから実行すること。
