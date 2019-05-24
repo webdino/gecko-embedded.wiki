@@ -201,13 +201,3 @@ Monaca チームによるハイブリッドアプリ向けフレームワーク
   * http://visjs.org/examples/graph2d/08_performance.html
 * Network Groups
   * http://visjs.org/examples/network/nodeStyles/groups.html
-
-
-### B2G について
-Firefox ブラウザではなく B2G OS のビルドとすればスマホやテレビのホーム画面や設定画面 (Gaia) をデモに使うことも可能。その場合には以下の点に注意。B2G OS 自体がアーキテクチャや UI 変更の過渡期にあたるバージョンをベースにしているため製品として安定した UI を使ってのデモにはならない。
-
-* ホームボタン
-  * Gaia は画面下からのスクロールでホームボタンの代わり
-  * ホームボタン無しでは長押しできず、アプリ切り替え画面に遷移できない
-* ウィンドウ管理
-  * 画面端から左右スワイプでウィンドウの切替が正常動作しない？
