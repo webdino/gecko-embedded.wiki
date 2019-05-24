@@ -23,7 +23,7 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
   - [ ] Flux Slider http://www.joelambert.co.uk/flux/
     - 2D Transitions, 3D Transitions の各ボタンを押して画像の切替が滑らかに行われるか確認する
 - Canvas
-  - https://codepen.io/dissimulate/full/dJgMaO/
+  - Pacman https://pacman-e281c.firebaseapp.com/
   - ...
 - フレームワークの利用例
   - React
