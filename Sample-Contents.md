@@ -8,7 +8,7 @@
 
 ### サンプルコンテンツ
 
-* [Flux Slider](http://www.joelambert.co.uk/flux/)
+* **[Flux Slider](http://www.joelambert.co.uk/flux/)**
   * 2D/3D Transform でスライドをめくる処理のサンプル
 * **[HTML5 Video Effect](http://www.adobe.com/inspire-apps/video_effects_part2_examples-1113/examples_part2.html)**
   * HTML5 動画の再生＋Transform などを行うビデオデモ
