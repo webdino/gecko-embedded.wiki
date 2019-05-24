@@ -87,7 +87,6 @@
 以下、ほぼ PC 向けのでもばかりで重たいが参考になりそうなモノを取捨選択していく
 
 * MDN - [Web GL テクノロジーデモ](https://developer.mozilla.org/ja/docs/Web/Demos_of_open_web_technologies)
-  * 
 * [WebGL Samples](http://webglsamples.org/)
   * [WebGL Aauarium](http://webglsamples.org/aquarium/aquarium.html) - Web 伝統の水槽デモ
   * [Dynamic Cubemap](http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html)
@@ -125,8 +124,6 @@
 「スマホのような動作」を再現したい場合には Material Design の Polymer が便利
 
 * デモコンテンツ
-  * [**Topeka - Quiz App**](https://polymer-topeka.appspot.com/) - [GitHub](https://github.com/Polymer/topeka)
-    * シンプルで非常に分かりやすい。
   * [**Polymer Shop Demo**](https://shop.polymer-project.org/)
 
 * [Build with Polymer - Polymer 採用コンテンツ集](https://builtwithpolymer.org/)
@@ -169,11 +166,6 @@ Monaca チームによるハイブリッドアプリ向けフレームワーク
 
 * サンプル
   * [花王 カタログ](http://hkusu.github.io/gp-kao-catalog/)
-
-#### ...
-ほかにもいろいろあるフレームワーク...
-
-ダメ絶対: アニメーションを JavaScript の setTimeout とかでやってしまう古典的フレームワークやライブラリ
 
 ### グラフィックスライブラリ
 #### Processing.js
