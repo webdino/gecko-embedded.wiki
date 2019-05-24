@@ -23,8 +23,9 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
   - [ ] Flux Slider http://www.joelambert.co.uk/flux/
     - 2D Transitions, 3D Transitions の各ボタンを押して画像の切替が滑らかに行われるか確認する
 - Canvas
+  - CanvasMark http://www.kevs3d.co.uk/dev/canvasmark/
+    - 単なる Canvas 利用例として試す。30fps に落ちるまでオブジェクトを増やすテストなどがあるが最初から 30fps 未満なケースなどベンチとしては不適
   - Pacman https://pacman-e281c.firebaseapp.com/
-  - ...
 - フレームワークの利用例
   - React
     - [ ] Pokedex https://alik0211.github.io/pokedex/
