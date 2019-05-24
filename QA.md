@@ -46,9 +46,9 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
   - [ ] Octane 2.0 http://octane-benchmark.googlecode.com/svn/latest/index.html
   - [ ] Kraken http://krakenbenchmark.mozilla.org/
   - [ ] JetStream http://browserbench.org/JetStream/
-- Graphics ベンチマーク
-  - [ ] Fish Bowl https://testdrive-archive.azurewebsites.net/performance/fishbowl/
 - Style/Layout ベンチマーク
   - [ ] Style Bench http://perftest.dynamis.jp/StyleBench/
 - Animation ベンチマーク
   - [ ] MotionMark https://browserbench.org/MotionMark/
+- Graphics ベンチマーク (WebGL 必須)
+  - [ ] Fish Bowl https://testdrive-archive.azurewebsites.net/performance/fishbowl/
