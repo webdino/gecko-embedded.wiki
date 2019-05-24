@@ -14,8 +14,6 @@
   * HTML5 動画の再生＋Transform などを行うビデオデモ
 * [**HackerNews7**](http://guillaumebiton.github.io/HackerNews7/)
   * Framework7 を利用したニュースビューア。シンプルな UI 遷移例
-* [**Topeka - Quiz App**](https://polymer-topeka.appspot.com/)
-  * Polymer を利用したサンプルアプリ。ズームインアウトの UI 遷移例。キー入力必須なので注意
 * [Material Interaction](http://material.cmiscm.com/)
   * Polymer を利用したサンプル。
 
