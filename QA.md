@@ -22,6 +22,9 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
 - CSS Transform/Animations
   - [ ] Flux Slider http://www.joelambert.co.uk/flux/
     - 2D Transitions, 3D Transitions の各ボタンを押して画像の切替が滑らかに行われるか確認する
+- Canvas
+  - https://codepen.io/dissimulate/full/dJgMaO/
+  - ...
 - フレームワークの利用例
   - React
     - [ ] Pokedex https://alik0211.github.io/pokedex/
