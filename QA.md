@@ -27,8 +27,6 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
   - Angular
     - [ ] Material Dashboard https://demos.creative-tim.com/material-dashboard-pro-angular2/dashboard
       - Material Design のダッシュボードデザインサンプル。詰め込みすぎで少し重たいがグラフや Google Map 埋め込みなどもある
-    - [ ] ngx admin http://akveo.com/ngx-admin/pages/dashboard
-      - Material Dashboard とほぼ同様で違うデザインのサンプル。ちょっと組込には重すぎるか。
   - Vue
     - ...
   - Polymer
