@@ -11,6 +11,12 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
 - [Reftest](https://web-platform-tests.org/writing-tests/reftests.html)
   - [TEST THE WEB FORWARD HOW TO WRITE A REFTEST](http://opensource.adobe.com/web-platform/presentations/testtwf-how-to-write-a-reftest/) - [japanese ver.](http://opensource.adobe.com/web-platform/presentations/testtwf-how-to-write-a-reftest-jp/)
 
+## Test
+
+- [HTML 5 TEST](https://html5test.com/)
+  - 正常ビルドと比べて点数が低くなっていないことで、簡易的な機能確認テストを行うのに使える
+  - OS やブラウザバージョンによって点数も変わるし、このサイトのテスト内容自体も日々変わる
+
 ## サンプルコンテンツ
 
 - CSS Transform/Animations
