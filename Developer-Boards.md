@@ -199,6 +199,12 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
     * Renesas Marketplace: [シリコンリナックス RZ/G2M Reference board](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000012.html)
     * 4GB DDR4
 
+### [Renesas Electronics - R-Car](https://www.renesas.com/jp/ja/solutions/automotive/soc.html)
+- [R-Car E3](https://www.renesas.com/jp/ja/solutions/automotive/soc/r-car-e3.html)
+  - CPU: Cortex-A53 dual + Cortex-R7
+  - GPU: [PowerVR](Power-VR) GE8300
+  - Renesas R-Car Gen3 evaluation boards の Standard 版が [Ebisu (Ebisu-4D) board](https://elinux.org/R-Car/Boards/Ebisu)
+
 
 --------------------------------------------------------------------------------
 ## SOCIONEXT - Platform SoC (本プロジェクト対応検討中)
