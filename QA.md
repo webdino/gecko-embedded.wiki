@@ -12,12 +12,15 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
   - [TEST THE WEB FORWARD HOW TO WRITE A REFTEST](http://opensource.adobe.com/web-platform/presentations/testtwf-how-to-write-a-reftest/) - [japanese ver.](http://opensource.adobe.com/web-platform/presentations/testtwf-how-to-write-a-reftest-jp/)
 
 ## Test
+WPT を実行するのは時間が掛かるので、極めて簡易的・部分的なものではあるが、やらないよりはマシというレベルで。
 
 - [ ] [HTML 5 TEST](https://html5test.com/)
+  - サポートしているべき項目がエラーになっていないか確認する
   - 正常ビルドと比べて点数が低くなっていないことで、簡易的な機能確認テストを行うのに使える
   - OS やブラウザバージョンによって点数も変わるし、このサイトのテスト内容自体も日々変わる
 
 ## サンプルコンテンツ
+一般的なウェブサイト、フレームワーク利用り例での表示確認以外に、GPU やハードウェアに依存する実装部分については個別のテストページでの挙動を目視で確認するためのサンプルページ集です。
 
 - CSS Transform/Animations
   - [ ] Flux Slider http://www.joelambert.co.uk/flux/
