@@ -58,7 +58,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] 双方向ビデオチャット https://appr.tc/r/rzg
     - 複数台または PC と同じ URL を開いてビデオチャットが出来るか (リアルタイムエンコード＆デコード＆通信のフル動作確認)
 - WebGL
-  - [ ] BMW Car https://playcanv.as/p/RqJJ9oU9/?overlay=false
+  - [ ] BMW i8 https://playcanv.as/p/RqJJ9oU9/?overlay=false
     - 車を十字キーなどで走らせる様子を見せるデモ。車体のカラーリング変更も可能。
   - [ ] Build your Home Lift http://build.aritcohomelifts.com/?ch1=2225&ct1=0&smc=no
     - 家庭用エレベーターのデザインやオプションを選ぶ画面
