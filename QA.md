@@ -49,7 +49,11 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
     - 複数のフォントで任意テキストを表示して比較確認できるサンプル React アプリ。`Write Something ...` と書かれているところに何か入力したら右の PROPETIES でフォントファミリー名を指定し、`+ Compare` ボタンで入力欄を追加してフォントの違いを確認する。
 - WebRTC
   - [ ] getUserMedia Test Page https://mozilla.github.io/webrtc-landing/gum_test.html
-    - その他: WebRTC Test Landing Page (by Mozilla) https://mozilla.github.io/webrtc-landing/
+    - USB カメラからの入力が得られるかどうか (だけの) 確認
+  - [ ] getUserMedia + CSS filters https://webrtc.github.io/samples/src/content/getusermedia/filter/
+    - USB カメラから得た入力を取得して加工する処理まで確認
+  - [ ] 双方向ビデオチャット https://appr.tc/r/rzg
+    - 複数台または PC と同じ URL を開いてビデオチャットが出来るか (リアルタイムエンコード＆デコード＆通信のフル動作確認)
 - WebGL
   - [ ] BMW Car https://playcanv.as/p/RqJJ9oU9/?overlay=false
     - 車を十字キーなどで走らせる様子を見せるデモ。車体のカラーリング変更も可能。
