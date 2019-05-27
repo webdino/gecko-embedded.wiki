@@ -13,7 +13,7 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
 
 ## Test
 
-- [HTML 5 TEST](https://html5test.com/)
+- [ ] [HTML 5 TEST](https://html5test.com/)
   - 正常ビルドと比べて点数が低くなっていないことで、簡易的な機能確認テストを行うのに使える
   - OS やブラウザバージョンによって点数も変わるし、このサイトのテスト内容自体も日々変わる
 
@@ -23,9 +23,9 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
   - [ ] Flux Slider http://www.joelambert.co.uk/flux/
     - 2D Transitions, 3D Transitions の各ボタンを押して画像の切替が滑らかに行われるか確認する
 - Canvas
-  - CanvasMark http://www.kevs3d.co.uk/dev/canvasmark/
+  - [ ] CanvasMark http://www.kevs3d.co.uk/dev/canvasmark/
     - 単なる Canvas 利用例として試す。30fps に落ちるまでオブジェクトを増やすテストなどがあるが最初から 30fps 未満なケースなどベンチとしては不適
-  - Pacman https://pacman-e281c.firebaseapp.com/
+  - [ ] Pacman https://pacman-e281c.firebaseapp.com/
 - フレームワークの利用例
   - React
     - [ ] Pokedex https://alik0211.github.io/pokedex/
@@ -56,7 +56,7 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
   - [ ] Build your Home Lift http://build.aritcohomelifts.com/?ch1=2225&ct1=0&smc=no
     - 家庭用エレベーターのデザインやオプションを選ぶ画面
 
-## 負荷テスト
+## 負荷試験 (安定性と性能確認用)
 重たいページで警告を出して JS 実行を中断させてしまう `dom.max_script_run_time` pref を変更してから実行すること。
 折角実行したらスコアは [ベンチマークページ](https://github.com/webdino/gecko-embedded/wiki/Benchmark) に記録しておく。
 
