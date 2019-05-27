@@ -63,9 +63,6 @@
 - **[HTML5 Video Destruction (Video x Canvas)](http://craftymind.com/factory/html5video/CanvasVideo.html)**
   - 640x360 Ogg Video を Canvas でタイル状に分割表示、クリックでタイルを散らすことが出来るデモ
 
-- **[HTML5 Video Effect](http://www.adobe.com/inspire-apps/video_effects_part2_examples-1113/examples_part2.html)**
-  - ビデオを動かしたり変形させたり、CSS の効果と組み合わせられるデモ。あと CSS Filter があればなお良いが…
-
 - JavaScript Piano - Audio 再生の反応性テストに
   - http://mrcoles.com/piano/
 
