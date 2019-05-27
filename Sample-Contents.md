@@ -4,114 +4,115 @@
 - **[Tanzanite](https://gem-tanzanite.github.io/)**
   - 組込MHI向けサンプルを作る [Project Tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io) で用意したもの。タッチ操作限定でスワイプ、2D/3D トランジション、動画再生などを確認するのに使える
 
-* **[Flux Slider](http://www.joelambert.co.uk/flux/)**
-  * 2D/3D Transform でスライドをめくる処理のサンプル
-* **[HTML5 Video Effect](http://www.adobe.com/inspire-apps/video_effects_part2_examples-1113/examples_part2.html)**
-  * HTML5 動画の再生＋Transform などを行うビデオデモ
-* [**HackerNews7**](http://guillaumebiton.github.io/HackerNews7/)
-  * Framework7 を利用したニュースビューア。シンプルな UI 遷移例
-* [Material Interaction](http://material.cmiscm.com/)
-  * Polymer を利用したサンプル。
+- **[Flux Slider](http://www.joelambert.co.uk/flux/)**
+  - 2D/3D Transform でスライドをめくる処理のサンプル
+- **[HTML5 Video Effect](http://www.adobe.com/inspire-apps/video_effects_part2_examples-1113/examples_part2.html)**
+  - HTML5 動画の再生＋Transform などを行うビデオデモ
+- [**HackerNews7**](http://guillaumebiton.github.io/HackerNews7/)
+  - Framework7 を利用したニュースビューア。シンプルな UI 遷移例
+- [Material Interaction](http://material.cmiscm.com/)
+  - Polymer を利用したサンプル。
 
-* [Home Assistant](https://home-assistant.io/)
-  * Python 3 で書かれた OSS のホームオートメーションプラットフォーム。読み込みが重たい。
-  * [**Home Assistant Demo**](https://home-assistant.io/demo/)
+- [Home Assistant](https://home-assistant.io/)
+  - Python 3 で書かれた OSS のホームオートメーションプラットフォーム。読み込みが重たい。
+  - [**Home Assistant Demo**](https://home-assistant.io/demo/)
 
-* [OAS (Open Automation Software) Web HMI](https://www.openautomationsoftware.com/products/hmi-scada-for-web/web-hmi/)
-  * [Live Demo](http://www.opcweb.com/)
-  * デザイン的には結構古典的な組み込みデバイス向けなので参考程度
+- [OAS (Open Automation Software) Web HMI](https://www.openautomationsoftware.com/products/hmi-scada-for-web/web-hmi/)
+  - [Live Demo](http://www.opcweb.com/)
+  - デザイン的には結構古典的な組み込みデバイス向けなので参考程度
 
-* [20 Things I learned About Browser and the Web](http://www.20thingsilearned.com/ja-JP/home)
-  * 絵本的なコンテンツサンプル
-  * ページめくり効果は CSS Transitions/Animations ではなく Canvas で描いている。
+- [20 Things I learned About Browser and the Web](http://www.20thingsilearned.com/ja-JP/home)
+  - 絵本的なコンテンツサンプル
+  - ページめくり効果は CSS Transitions/Animations ではなく Canvas で描いている。
 
 ### 単体技術デモ
 #### CSS Transitions & Animations
 組込機器で使われるアニメーション処理で一番大事になる技術。GPU アクセラレーション (特に Composition) の効果が特に大きく表れる。
 
-* **[Pure CSS Slides](http://ondras.zarovi.cz/demos/nojs/)**
-  * 回転や平行移動を見やすい形で使っているので比較用に便利
-  * [:target 疑似クラス](https://developer.mozilla.org/ja/docs/Web/CSS/:target) を使ってクリックすると #anchor が切り替わり適用対象のスタイルが変化し各要素 (ページ) の Transition が発生するようにしている (ついでに :hover とかも)
-* [WWDC 2015 Logo](https://cssanimation.rocks/demo/wwdc15/)
-* [Pure CSS transition effects for off-canvas views](http://mac81.github.io/pure-drawer/)
-* [Animation on Compositor thread demo](http://dbaron.org/log/20150916-compositor-animations-smoothness-demo)
-  * 裏で重たい JS を動かしつつ試すサンプル
-  * ref: http://dbaron.org/log/20150916-compositor-animations
-* [Dozing Bird](http://codepen.io/pmk/full/ByXOOq)
-* [Swiper](http://idangero.us/swiper/demos/)
-* [Star Wars: The Force Awakens in CSS](http://codepen.io/donovanh/full/pJzwEw/)
+- **[Pure CSS Slides](http://ondras.zarovi.cz/demos/nojs/)**
+  - 回転や平行移動を見やすい形で使っているので比較用に便利
+  - [:target 疑似クラス](https://developer.mozilla.org/ja/docs/Web/CSS/:target) を使ってクリックすると #anchor が切り替わり適用対象のスタイルが変化し各要素 (ページ) の Transition が発生するようにしている (ついでに :hover とかも)
+- [WWDC 2015 Logo](https://cssanimation.rocks/demo/wwdc15/)
+- [Pure CSS transition effects for off-canvas views](http://mac81.github.io/pure-drawer/)
+- [Animation on Compositor thread demo](http://dbaron.org/log/20150916-compositor-animations-smoothness-demo)
+  - 裏で重たい JS を動かしつつ試すサンプル
+  - ref: http://dbaron.org/log/20150916-compositor-animations
+- [Dozing Bird](http://codepen.io/pmk/full/ByXOOq)
+- [Swiper](http://idangero.us/swiper/demos/)
+- [Star Wars: The Force Awakens in CSS](http://codepen.io/donovanh/full/pJzwEw/)
 
 #### CSS 3D Transform
-* [Flux Slider](http://www.joelambert.co.uk/flux/)
-* [Carousel](https://desandro.github.io/3dtransforms/examples/carousel-02-dynamic.html)
-* [A sphere built with CSS 3D transforms](http://paulrhayes.com/experiments/sphere/)
-* [Webflow - 3D Transform](http://3d-transforms.webflow.com/)
-* [CSS 3D Earth](http://www.edankwan.com/lab/css3dEarth)
-* [CSS 3D Clouds](https://www.clicktorelease.com/code/css3dclouds/)
-* [CSS scroll effects](http://lab.hakim.se/scroll-effects/)
-  * サンプルをスクロールするためには、各サンプルをクリックしてから上下キーで操作
+- [Flux Slider](http://www.joelambert.co.uk/flux/)
+- [Carousel](https://desandro.github.io/3dtransforms/examples/carousel-02-dynamic.html)
+- [A sphere built with CSS 3D transforms](http://paulrhayes.com/experiments/sphere/)
+- [Webflow - 3D Transform](http://3d-transforms.webflow.com/)
+- [CSS 3D Earth](http://www.edankwan.com/lab/css3dEarth)
+- [CSS 3D Clouds](https://www.clicktorelease.com/code/css3dclouds/)
+- [CSS scroll effects](http://lab.hakim.se/scroll-effects/)
+  - サンプルをスクロールするためには、各サンプルをクリックしてから上下キーで操作
 
 #### Multimedia
 
-* GUIMark3 - ビデオコーデックテスト用
-  * http://www.craftymind.com/factory/guimark3/video/
-  * http://www.craftymind.com/factory/guimark3/video/html5_360p_base.html
-  * http://www.craftymind.com/factory/guimark3/video/html5_480p_base.html
-  * http://www.craftymind.com/factory/guimark3/video/html5_720p_base.html
-  * http://www.craftymind.com/factory/guimark3/video/html5_720p_high.html
+- GUIMark3 - ビデオコーデックテスト用
+  - http://www.craftymind.com/factory/guimark3/video/
+  - http://www.craftymind.com/factory/guimark3/video/html5_360p_base.html
+  - http://www.craftymind.com/factory/guimark3/video/html5_480p_base.html
+  - http://www.craftymind.com/factory/guimark3/video/html5_720p_base.html
+  - http://www.craftymind.com/factory/guimark3/video/html5_720p_high.html
 
-* **[HTML5 Video Destruction (Video x Canvas)](http://craftymind.com/factory/html5video/CanvasVideo.html)**
-  * 640x360 Ogg Video を Canvas でタイル状に分割表示、クリックでタイルを散らすことが出来るデモ
+- **[HTML5 Video Destruction (Video x Canvas)](http://craftymind.com/factory/html5video/CanvasVideo.html)**
+  - 640x360 Ogg Video を Canvas でタイル状に分割表示、クリックでタイルを散らすことが出来るデモ
 
-* **[HTML5 Video Effect](http://www.adobe.com/inspire-apps/video_effects_part2_examples-1113/examples_part2.html)**
-  * ビデオを動かしたり変形させたり、CSS の効果と組み合わせられるデモ。あと CSS Filter があればなお良いが…
+- **[HTML5 Video Effect](http://www.adobe.com/inspire-apps/video_effects_part2_examples-1113/examples_part2.html)**
+  - ビデオを動かしたり変形させたり、CSS の効果と組み合わせられるデモ。あと CSS Filter があればなお良いが…
 
-* JavaScript Piano - Audio 再生の反応性テストに
-  * http://mrcoles.com/piano/
+- JavaScript Piano - Audio 再生の反応性テストに
+  - http://mrcoles.com/piano/
 
 #### Web フォント
 ... フォントのデモも ...
 
 #### WebRTC
-* [WebRTC Samples](https://webrtc.github.io/samples/)
-* [getUserMedia (カメラ映像取得) 基礎](https://webrtc.github.io/samples/src/content/getusermedia/gum/)
-* [カメラ映像にフィルタをかけて Canvas にスナップショット](https://webrtc.github.io/samples/src/content/getusermedia/filter/)
-* [getUserMedia 解像度指定](https://webrtc.github.io/samples/src/content/getusermedia/resolution/)
-* [双方向ビデオチャット](https://appr.tc/r/rzg1m)
+- [WebRTC Samples](https://webrtc.github.io/samples/)
+- [getUserMedia (カメラ映像取得) 基礎](https://webrtc.github.io/samples/src/content/getusermedia/gum/)
+- [カメラ映像にフィルタをかけて Canvas にスナップショット](https://webrtc.github.io/samples/src/content/getusermedia/filter/)
+- [getUserMedia 解像度指定](https://webrtc.github.io/samples/src/content/getusermedia/resolution/)
+- [双方向ビデオチャット (AppRTC video chat)](https://appr.tc/r/rzg)
+  - 細かな設定は URL パラメータで https://apprtc.appspot.com/params.html
 
 #### WebGL
 以下、ほぼ PC 向けのでもばかりで重たいが参考になりそうなモノを取捨選択していく
 
-* MDN - [Web GL テクノロジーデモ](https://developer.mozilla.org/ja/docs/Web/Demos_of_open_web_technologies)
-* [WebGL Samples](http://webglsamples.org/)
-  * [WebGL Aauarium](http://webglsamples.org/aquarium/aquarium.html) - Web 伝統の水槽デモ
-  * [Dynamic Cubemap](http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html)
-  * [WebGL field](http://webglsamples.org/field/field.html)
-* [PlayCanvas](https://playcanvas.com/explore) - スマホゲームなどで使われること多く mozilla も支援・採用してるフレームワーク
-  * [TANK](https://tanx.playcanvas.com/?u=AiJQRoUJImhbENDP)
-  * [SWOOP](https://playcanv.as/p/JtL2iqIH/)
-* [Philo GL](http://www.senchalabs.org/philogl/demos.html) - WebGL のビジュアライゼーションフレームワーク
-  * [WebGL Globe](https://www.chromeexperiments.com/globe)
+- MDN - [Web GL テクノロジーデモ](https://developer.mozilla.org/ja/docs/Web/Demos_of_open_web_technologies)
+- [WebGL Samples](http://webglsamples.org/)
+  - [WebGL Aauarium](http://webglsamples.org/aquarium/aquarium.html) - Web 伝統の水槽デモ
+  - [Dynamic Cubemap](http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html)
+  - [WebGL field](http://webglsamples.org/field/field.html)
+- [PlayCanvas](https://playcanvas.com/explore) - スマホゲームなどで使われること多く mozilla も支援・採用してるフレームワーク
+  - [TANK](https://tanx.playcanvas.com/?u=AiJQRoUJImhbENDP)
+  - [SWOOP](https://playcanv.as/p/JtL2iqIH/)
+- [Philo GL](http://www.senchalabs.org/philogl/demos.html) - WebGL のビジュアライゼーションフレームワーク
+  - [WebGL Globe](https://www.chromeexperiments.com/globe)
     * [World Population](http://globe.chromeexperiments.com/) - これくらいが動くと格好いい
-  * [GitHub リポジトリ](https://github.com/senchalabs/philogl)
-* [WebGL Car](http://helloracer.com/webgl/) - キー操作で走らせるのが楽しい
-* [WebGL Water](http://madebyevan.com/webgl-water/) - 物理演算との組み合わせ例
-* [Jenga](http://chandlerprall.github.io/Physijs/examples/jenga.html)
-* [Reflective Ball](http://lab.aerotwist.com/webgl/reactive-ball/)
-* [Bookcase](http://bookcase.chromeexperiments.com/)
-* [Mother Earth](http://oos.moxiecode.com/js_webgl/world/)
-* [ROME](http://www.ro.me/) - 完全に PC 向けで圧巻のデモ
+  - [GitHub リポジトリ](https://github.com/senchalabs/philogl)
+- [WebGL Car](http://helloracer.com/webgl/) - キー操作で走らせるのが楽しい
+- [WebGL Water](http://madebyevan.com/webgl-water/) - 物理演算との組み合わせ例
+- [Jenga](http://chandlerprall.github.io/Physijs/examples/jenga.html)
+- [Reflective Ball](http://lab.aerotwist.com/webgl/reactive-ball/)
+- [Bookcase](http://bookcase.chromeexperiments.com/)
+- [Mother Earth](http://oos.moxiecode.com/js_webgl/world/)
+- [ROME](http://www.ro.me/) - 完全に PC 向けで圧巻のデモ
 
 ### PlayCanvas
 
-* [Build your Home Lift](http://build.aritcohomelifts.com/)
-* [RZR とう車のカスタマイズ](https://rzr.polaris.com/en-us/rzr-xp-turbo-s-red/build/)
-* [BMW のカラーリング変更確認](https://playcanv.as/p/RqJJ9oU9/?overlay=false)
+- [Build your Home Lift](http://build.aritcohomelifts.com/)
+- [RZR とう車のカスタマイズ](https://rzr.polaris.com/en-us/rzr-xp-turbo-s-red/build/)
+- [BMW のカラーリング変更確認](https://playcanv.as/p/RqJJ9oU9/?overlay=false)
 
 ### WebVR
-* [A-FRAME](https://aframe.io/)
-* [WebVR Showcase](http://vrlist.io/)
-* [VR Browser](https://sketchfab.com/vr-browser)
+- [A-FRAME](https://aframe.io/)
+- [WebVR Showcase](http://vrlist.io/)
+- [VR Browser](https://sketchfab.com/vr-browser)
 
 ### UI フレームワーク
 多くは PC やスマホ向けのフレームワークで組み込み系には重たすぎることが点には注意
@@ -119,81 +120,81 @@
 #### [Polymer](https://www.polymer-project.org/)
 「スマホのような動作」を再現したい場合には Material Design の Polymer が便利
 
-* デモコンテンツ
-  * [**Polymer Shop Demo**](https://shop.polymer-project.org/)
+- デモコンテンツ
+  - [**Polymer Shop Demo**](https://shop.polymer-project.org/)
 
-* [Build with Polymer - Polymer 採用コンテンツ集](https://builtwithpolymer.org/)
-  * [Daily Stock Forecast](http://1.daily-stock-forecast.appspot.com/)
-  * [Polymer Mail (need Gmail sign-in)](https://poly-mail.appspot.com/)
-  * [Polymer Element Cagalog](https://elements.polymer-project.org/)
+- [Build with Polymer - Polymer 採用コンテンツ集](https://builtwithpolymer.org/)
+  - [Daily Stock Forecast](http://1.daily-stock-forecast.appspot.com/)
+  - [Polymer Mail (need Gmail sign-in)](https://poly-mail.appspot.com/)
+  - [Polymer Element Cagalog](https://elements.polymer-project.org/)
 
 #### Material Design Samples
-* [Inbox by Gmail](https://www.google.com/inbox/)
-  * Material Design で作られたサイトの例として
+- [Inbox by Gmail](https://www.google.com/inbox/)
+  - Material Design で作られたサイトの例として
 
-* [Material Interaction](http://material.cmiscm.com/)
-  * Material Design のフルページデモ
-  * コンテンツ感の遷移は CSS Transitions/Animations で、個別のコンテンツは Canvas で描いている。
+- [Material Interaction](http://material.cmiscm.com/)
+  - Material Design のフルページデモ
+  - コンテンツ感の遷移は CSS Transitions/Animations で、個別のコンテンツは Canvas で描いている。
 
-* デバイスフォームファクタ別の Material Design について
-  * [Android Phone & Tablets](https://developer.android.com/design/handhelds/)
-  * [Android Wear](https://developer.android.com/design/wear/)
-  * [Android TV](https://developer.android.com/design/tv/)
-  * [Android Auto](https://developer.android.com/design/auto/)
+- デバイスフォームファクタ別の Material Design について
+  - [Android Phone & Tablets](https://developer.android.com/design/handhelds/)
+  - [Android Wear](https://developer.android.com/design/wear/)
+  - [Android TV](https://developer.android.com/design/tv/)
+  - [Android Auto](https://developer.android.com/design/auto/)
 
 #### [Ionic](http://ionicframework.com)
 Angular JS ベースのフレームワーク。Cordova のように Android/iOS 向けアプリ作成が主用途のようだが Web アプリ作成も対象。
 
-* サンプルアプリ
-  * [Pocket Guide](http://ashpocketguides.hematology.org/#/app/home)
-  * [Qiita の新着投稿表示デモ](http://hkusu.github.io/ionic-website-demo/dist/#/main/top)
+- サンプルアプリ
+  - [Pocket Guide](http://ashpocketguides.hematology.org/#/app/home)
+  - [Qiita の新着投稿表示デモ](http://hkusu.github.io/ionic-website-demo/dist/#/main/top)
     * [ionic でリッチなモバイルWEBサイトを実現する](http://qiita.com/hkusu/items/528b906320305b1f5be4)
 
 #### [Framework7](http://framework7.io/)
 Android/iOS のハイブリッドモバイルアプリ向けフレームワーク
 
-* [Demo Apps](http://framework7.io/apps/)
-  * [HackerNews7](http://guillaumebiton.github.io/HackerNews7/)
-  * [Contacts7-MVC](http://framework7.io/apps/Framework7-Contacts7-MVC/)
-  * [Bug Reporter7](http://framework7.io/apps/Bug-Reporter7/)
+- [Demo Apps](http://framework7.io/apps/)
+  - [HackerNews7](http://guillaumebiton.github.io/HackerNews7/)
+  - [Contacts7-MVC](http://framework7.io/apps/Framework7-Contacts7-MVC/)
+  - [Bug Reporter7](http://framework7.io/apps/Bug-Reporter7/)
 
 #### [Onsen UI](https://ja.onsen.io/)
 Monaca チームによるハイブリッドアプリ向けフレームワーク
 
-* サンプル
-  * [花王 カタログ](http://hkusu.github.io/gp-kao-catalog/)
+- サンプル
+  - [花王 カタログ](http://hkusu.github.io/gp-kao-catalog/)
 
 ### グラフィックスライブラリ
 #### Processing.js
-* Circle 
-  * http://haptic-data.com/toxiclibsjs/examples/circle3-points
-* Polar Unravel
-  * http://haptic-data.com/toxiclibsjs/examples/polar-unravel
-* my life aquatic (NOTE: 音楽あり)
-  * http://mylifeaquatic.herokuapp.com/
+- Circle 
+  - http://haptic-data.com/toxiclibsjs/examples/circle3-points
+- Polar Unravel
+  - http://haptic-data.com/toxiclibsjs/examples/polar-unravel
+- my life aquatic (NOTE: 音楽あり)
+  - http://mylifeaquatic.herokuapp.com/
 
 #### D3.js
-* Collision Detection
-  * http://bl.ocks.org/mbostock/3231298
-* The Wealth & Health of Nations
-  * https://bost.ocks.org/mike/nations/
-* Chord Diagram
-  * http://bl.ocks.org/mbostock/1046712
+- Collision Detection
+  - http://bl.ocks.org/mbostock/3231298
+- The Wealth & Health of Nations
+  - https://bost.ocks.org/mike/nations/
+- Chord Diagram
+  - http://bl.ocks.org/mbostock/1046712
 
 #### Raphaël (SVG)
-* Image Rotation
-  * http://dmitrybaranovskiy.github.io/raphael/image-rotation.html
-* Chart
-  * http://dmitrybaranovskiy.github.io/raphael/chart.html
-* Clock
-  * http://dmitrybaranovskiy.github.io/raphael/polar-clock.html
-* Gear
-  * http://dmitrybaranovskiy.github.io/raphael/gear.html
+- Image Rotation
+  - http://dmitrybaranovskiy.github.io/raphael/image-rotation.html
+- Chart
+  - http://dmitrybaranovskiy.github.io/raphael/chart.html
+- Clock
+  - http://dmitrybaranovskiy.github.io/raphael/polar-clock.html
+- Gear
+  - http://dmitrybaranovskiy.github.io/raphael/gear.html
 
 #### Vis.js
-* Group 2D
-  * http://visjs.org/examples/graph2d/03_groups.html
-* Graph 2D
-  * http://visjs.org/examples/graph2d/08_performance.html
-* Network Groups
-  * http://visjs.org/examples/network/nodeStyles/groups.html
+- Group 2D
+  - http://visjs.org/examples/graph2d/03_groups.html
+- Graph 2D
+  - http://visjs.org/examples/graph2d/08_performance.html
+- Network Groups
+  - http://visjs.org/examples/network/nodeStyles/groups.html
