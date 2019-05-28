@@ -251,7 +251,11 @@ SunSpider などのような JavaScript ベンチからレイアウトテスト�
 
 * Dragon Board 410c
   * 購入時初期の Android には Firefox 38 が同梱されている
-  * Chromium や Firefox 
+  * Chromium や Firefox のビルドをして動作可能
+* Raspberry Pi 3
+  * Raspbian 標準では Chromium が同梱されている
+  * `apt-get install firefox-esr` で Firefox ESR をインストールしたもの
+    * Firefox 52 時点では Compositing は Basic だし AzureCanvasAccelerated = 0, HW_COMPOSITING = blocked, OPENGL_COMPOSITING = unavailable となっているビルド (設定)
 * iWave RZ/G1M
   * Firefox 52 201711 build, BSP2.0
     * [Linux 4.4 の BSP 2.0 リリース](https://github.com/renesas-rz/meta-renesas/releases/tag/certified-linux-v2.0.0)向けの Firefox 52 をビルドしたモノ
