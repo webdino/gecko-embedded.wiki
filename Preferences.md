@@ -7,9 +7,11 @@ Gecko Embedded で使って言う上で設定変更したくなることがよ�
 ### Hardware Acceleration
 
 * layers.acceleration.disabled
-  * 
+  * HW Compopsiting ([OpenGL OMTC](https://wiki.mozilla.org/Platform/GFX/OffMainThreadCompositing)) を無効化するかどうか
 * layers.acceleration.force-enabled
   * これを true にすると HW Compositing が利用できないと判定された場合でも GPU を利用する
+* gfx.canvas.azure.accelerated
+  * Canvas での Hardware Acceleration を利用するかどうか
 
 ### e10s (マルチプロセス) 関連
 
@@ -28,12 +30,14 @@ e10s の有効・無効や有効時のプロセス数の設定。設定変更結
 
 RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つしか作れない都合、egl による GPU アクセラレーションと canvas-gpu アクセラレーションや (未検証だが) WebGL などと共存できないため e10s はオフにすることになりそう。
 
-### Stylo
+### Stylo/WebRender
 
 Servo から移植したスタイルエンジン Stylo の有効・無効の設定。設定変更結果は about:support の「Stylo: content = true (デフォルトで有効), chrome = true (デフォルトで有効)」で確認できる。see: https://wiki.mozilla.org/Quantum/Stylo
 
 * layout.css.servo.enabled
-  * true にすると有効かされる。
+  * true にすると Styloo を利用する
+* gfx.webrender.enabled
+  * true にすると WebRender を利用する
 
 ### タッチイベント
 
@@ -48,7 +52,7 @@ Servo から移植したスタイルエンジン Stylo の有効・無効の設�
   * IonMonkey による最適化 JIT の有効・無効を切り替える (ブラウザ自体の再起動不要)
   * ベースライン JIT 無効化時はこちらも無効になっているハズ
 * dom.max_script_run_time
-  * コンテンツの JavaScript が重すぎる場合に中断するかどうか確認するまでの時間を指定する。重たいベンチを動作させるときに事前に設定しておくとよい。
+  * コンテンツの JavaScript が重すぎる場合に中断するかどうか確認するまでの時間を指定する。重たいベンチを動作させるときに事前に設定しておくとよい。デフォルト 10 なのを 1000 にするなどだが、場合によっては 0 (無限) に設定する。
 
 
 ## デバッグ関連
