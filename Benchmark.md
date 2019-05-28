@@ -208,14 +208,17 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 ## 総合ベンチマーク
 ### [AnTuTu HTML5 Benchmark](https://www.antutu.com/html5/)
 SunSpider などのような JavaScript ベンチからレイアウトテスト、SVG テストから GUIMark のような Canvas 系のベンチなどの組み合わせ。
-元々スマホ向けで過度に重たくなく個別テスト毎のスコアも出してくれ知名度もあるので比較的使いやすい。但し時々トータルスコアが激減して何かと思ったら一部のテストの計測に失敗してスコアが 0 となっていたり、実行できてもバラツキのあるテストがあったりする点に注意。
+元々スマホ向けで過度に重たくなく個別テスト毎のスコアも出してくれ知名度もあるので比較的使いやすい。但し時々トータルスコアが激減して何かと思ったら一部のテストの計測に失敗してスコアが 0 となっていたり、実行できてもバラツキのあるテストがあったりする点に注意。また、グラフィックス系テストも一部 JS エンジン速度依存が大きい点にも注意。
 
 | Board                | Browser              | Result   | Note                |
 | -------------------: | -------------------: | -------: | ------------------: |
-| Raspberry Pi 3       | Firefox 52           | 7501 | JS 2369, Layout 167, SVG 115, Periodic 282, Tree 2130, Birds 542, Invaders 1122, Collision 774 (エラーメッセージでて個別のスコアは画面で確認できない), 画面解像度 1280x720 | 
-| Raspberry Pi 3       | Firefox 52           | 7251 | JS 2453, Layout 155, SVG 109, Periodic 274, Tree 1986, Birds 515, Invaders 1083, Collision 676 (エラーメッセージでて個別のスコアは画面で確認できない), 画面解像度 FullHD | 
+| Raspberry Pi 3       | Firefox 52           | 7501 | JS 2369, Layout 167, SVG 115, Periodic 282, Tree 2130, Birds 542, Invaders 1122, Collision 774, 画面解像度 1280x720 | 
+| Raspberry Pi 3       | Firefox 52           | 7251 | JS 2453, Layout 155, SVG 109, Periodic 274, Tree 1986, Birds 515, Invaders 1083, Collision 676, 画面解像度 FullHD | 
+| Raspberry Pi 3       | Firefox 52 (no Ion)  | 4466 | JS 203, Layout 155, SVG 107, Periodic 265, Tree 1930, Birds 394, Invaders 918, Collision 494, 画面解像度 FullHD, IonMonkey 無効化したときのスコア。 | 
 | iWave RZ/G1M         | Firefox 60           | todo... |  |
-| RZ/G2E               | Firefox 60           | 3276 | 初期ビルド。 JS 246, Layout 217, SVG 182, Periodic 176, Tree 988, Birds 476, Invaders 553, Collision 438 |
+| RZ/G2E               | Firefox 60 (no Ion)  | 3276 | 初期ビルド。 JS 246, Layout 217, SVG 182, Periodic 176, Tree 988, Birds 476, Invaders 553, Collision 438 |
+
+Raspberry Pi 3 の Firefox 52 で実行したら結果のランキング表示でエラーがでるがコンソールのログから個別スコアが分かる。
 
 ## その他のベンチマーク (参考)
 
