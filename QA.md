@@ -74,7 +74,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] WebGL Dynamic Cubemap http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html
     - 比較的ロードが短く WebGL を動かしている感じのするサンプル
   - [ ] BMW i8 https://playcanv.as/p/RqJJ9oU9/?overlay=false
-    - 車を十字キーなどで走らせる様子を見せるデモ。車体のカラーリング変更も可能。
+    - 少し重たいデモ。車を十字キーなどで走らせる様子を見せるデモ。車体のカラーリング変更も可能。
   - [ ] Build your Home Lift http://build.aritcohomelifts.com/?ch1=2225&ct1=0&smc=no
     - 家庭用エレベーターのデザインやオプションを選ぶ画面
 - Web Assembly
