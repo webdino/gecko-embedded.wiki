@@ -201,6 +201,16 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | iWave RZ/G1M         | Firefox 60           | 56.01fps | 画面解像度: 800x480  |
 | R-Car M3 Starter Kit | Firefox 60           | 16.28fps | 画面解像度: 800x600  |
 
+## 総合ベンチマーク
+### [AnTuTu HTML5 Benchmark](https://www.antutu.com/html5/)
+SunSpider などのような JavaScript ベンチからレイアウトテスト、SVG テストから GUIMark のような Canvas 系のベンチなどの組み合わせ。
+元々スマホ向けで過度に重たくなく個別テスト毎のスコアも出してくれ知名度もあるので比較的使いやすい。
+
+| Board                | Browser              | Result   | Note                |
+| -------------------: | -------------------: | -------: | ------------------: |
+| iWave RZ/G1M         | Firefox 60           | todo... |  |
+| RZ/G2E               | Firefox 60           | 3276 | 初期ビルド。 JS 246, Layout 217, SVG 182, Periodic 176, Tree 988, Birds 476, Invaders 553, Collision 438 |
+
 ## その他のベンチマーク (参考)
 
 * Basemark の Basemark Web 3.0: https://web.basemark.com/
