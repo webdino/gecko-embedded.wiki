@@ -165,7 +165,7 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 
 ## [GUIMark3](http://www.craftymind.com/guimark3/) (Canvas 系ベンチマーク)
 ゲーム的なコンテンツを作る場合じゃない限り重要性は高くないが、Canvas の描画安定性確認にも便利。
-画面解像度がある程度大きくないと描画対象が一部だけになるため注意
+画面解像度がある程度大きくないと描画対象が一部だけになること、60fps で頭打ちになるので低性能ボード間の比較にしか使えないことに注意。
 
 ### [GUIMark3 HTML5 Bitmap](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap.html)
   
