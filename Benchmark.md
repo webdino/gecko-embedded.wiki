@@ -267,7 +267,10 @@ SunSpider などのような JavaScript ベンチからレイアウトテスト�
     * [Renesas-Yocto-v3.9.0](https://github.com/renesas-rcar/meta-renesas/releases/tag/Renesas-Yocto-v3.9.0)向けに[Firefox 60](https://github.com/webdino/meta-browser/tree/firefox-60esr) ([webdino/meta-browser:b4302ae403b7d6994a3ec1efab3728ffd462f9ef](https://github.com/webdino/meta-browser/commit/b4302ae403b7d6994a3ec1efab3728ffd462f9ef))をビルド
     * egl, openmax, webgl, canvas-gpu を有効化
     * Firefox 60時点では[IonMonkeyにaarch64対応が入っていない](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)ため、JavaScriptの実行は遅い
-* RZ/G2E
+* [R-Car E3 (Ebisu-4D)](https://elinux.org/R-Car/Boards/Ebisu)
+  * Firefox 60
+    * R-Car M3 のものに準じる。
+* RZ/G2E Reference board
   * Firefox 60
     * R-Car M3 のものに準じる。
 
