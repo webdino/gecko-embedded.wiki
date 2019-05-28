@@ -29,6 +29,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] CanvasMark http://www.kevs3d.co.uk/dev/canvasmark/
     - 単なる Canvas 利用例として試す。30fps に落ちるまでオブジェクトを増やすテストなどがあるが最初から 30fps 未満なケースなどベンチとしては不適
   - [ ] Pacman https://pacman-e281c.firebaseapp.com/
+    - みんな大好きパックマン。Canvas 実装ゲームのサンプル。
 - フレームワークの利用例
   - React
     - [ ] Pokedex https://alik0211.github.io/pokedex/
@@ -47,12 +48,19 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - Oncen UI
     - [ ] 花王カタログ http://hkusu.github.io/gp-kao-catalog/
       - スマホ画面サイズぐらい向けの単純なカタログアプリサンプル
+- Forms
+  - todo: フォーム動作確認用ページを追加
+    - フォームはネイティブウィジェット依存になる部分があるので実機環境のテストが必要
+- Vertical Text
+  - todo: 縦書きテストサンプルを追加
 - Web Fonts
   - [ ] https://pankajladhar.github.io/GFontsSpace/
     - 複数のフォントで任意テキストを表示して比較確認できるサンプル React アプリ。`Write Something ...` と書かれているところに何か入力したら右の PROPETIES でフォントファミリー名を指定し、`+ Compare` ボタンで入力欄を追加してフォントの違いを確認する。
 - Video
-  - [ ] https://www.quirksmode.org/html5/tests/video.html
+  - [ ] HTML5 tests - video https://www.quirksmode.org/html5/tests/video.html
     - H.264/MP4, WebM, Ogg/Theora の動画デコードの動作確認用ページ
+  - [ ] HTML5 Video Destruction http://craftymind.com/factory/html5video/CanvasVideo.html
+    - ビデオデコードして Canvas に描画させるデモ。動画をクリックしたらバラバラになりつつ再生されることを確認する
 - WebRTC
   - [ ] getUserMedia Test Page https://mozilla.github.io/webrtc-landing/gum_test.html
     - USB カメラからの入力が得られるかどうか (だけの) 確認
@@ -69,6 +77,8 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - 車を十字キーなどで走らせる様子を見せるデモ。車体のカラーリング変更も可能。
   - [ ] Build your Home Lift http://build.aritcohomelifts.com/?ch1=2225&ct1=0&smc=no
     - 家庭用エレベーターのデザインやオプションを選ぶ画面
+- Web Assembly
+  - ...tbd...
 
 ## 負荷試験 (安定性と性能確認用)
 重たいページで警告を出して JS 実行を中断させてしまう `dom.max_script_run_time` pref を変更してから実行すること。
