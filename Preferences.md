@@ -39,6 +39,12 @@ Servo から移植したスタイルエンジン Stylo の有効・無効の設�
 * gfx.webrender.enabled
   * true にすると WebRender を利用する
 
+### Video Codecs
+* media.mediasource.enabled
+  * MSE の有効化
+* media.mediasource.mp4.enabled
+  * MSE での mp4 サポートの有効化
+
 ### タッチイベント
 
 * dom.w3c_touch_events.enabled
@@ -75,3 +81,19 @@ Servo から移植したスタイルエンジン Stylo の有効・無効の設�
   * USB 経由のリモートでバッグを許可するには true を設定
 * devtools.debugger.prompt-connection
   * 接続時に許可ボタンを押さなくとも自動接続させたければ false を設定
+
+## その他
+
+* browser.sessionstore.interval
+  * セッション情報の自動保存。デフォルト 15 秒 (15000) だが長くすればディスクアクセスが減る
+* browser.sessionstore.resume_from_crash
+  * false に設定するとセッション情報の自動保存自体を無効化することも可能
+
+## references
+
+* MozillaZine KB
+  * http://kb.mozillazine.org/Category:Preferences
+  * http://kb.mozillazine.org/Category:Tweaking_preferences
+* archlinux
+  * https://wiki.archlinux.org/index.php/Firefox/Tweaks
+  * https://wiki.archlinux.jp/index.php/Firefox_%E8%A8%AD%E5%AE%9A
