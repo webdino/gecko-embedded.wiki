@@ -223,8 +223,11 @@ SunSpider などのような JavaScript ベンチからレイアウトテスト�
 ## HTML5test (参考)
 * [HTML5 test](http://html5test.com/)
   * 一般的な PC 版でのスコア例 (組み込みボードでは一部 API が動かなかったりするとスコアが低くなる):
+  * Firefox 60 = 497
+  * Firefox 52 = 474
   * Firefox 45 = 456
   * Firefox 40 = 429
+  * Chromium 60 = 523
   * Chromium 50 = 489
   * Chromium 40 = 456
   * Edge 13 = 433
@@ -264,6 +267,9 @@ SunSpider などのような JavaScript ベンチからレイアウトテスト�
     * [Renesas-Yocto-v3.9.0](https://github.com/renesas-rcar/meta-renesas/releases/tag/Renesas-Yocto-v3.9.0)向けに[Firefox 60](https://github.com/webdino/meta-browser/tree/firefox-60esr) ([webdino/meta-browser:b4302ae403b7d6994a3ec1efab3728ffd462f9ef](https://github.com/webdino/meta-browser/commit/b4302ae403b7d6994a3ec1efab3728ffd462f9ef))をビルド
     * egl, openmax, webgl, canvas-gpu を有効化
     * Firefox 60時点では[IonMonkeyにaarch64対応が入っていない](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)ため、JavaScriptの実行は遅い
+* RZ/G2E
+  * Firefox 60
+    * R-Car M3 のものに準じる。
 
 ## 関連リンク
 
