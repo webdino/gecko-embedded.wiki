@@ -1,5 +1,7 @@
 # テスト・検証について
 
+short url: http://urls.jp/gemqa
+
 ## Web Platform Test
 ビルドした Gecko の QA テストは [Mozilla が実行しているテスト](https://developer.mozilla.org/en-US/docs/Mozilla/QA) を参考にする。Renesas RZ/G シリーズではサブセットとして W3C がホストしているテストケース集 [WPT (Web Platform Test)](https://developer.mozilla.org/en-US/docs/Mozilla/QA/web-platform-tests) を実行している。
 
