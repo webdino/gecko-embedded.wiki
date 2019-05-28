@@ -131,6 +131,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 | Board                | Browser    | Result        | Note                |
 | -------------------: | ---------: | ------------: | ------------------: |
+| Raspberry Pi 3B      | Firefox 52 | 5.20 ±6.98%   | 画面解像度: 1280x720 |
 | iWave RZ/G1M         | Firefox 52 | 1.04 ±8.95%   | 画面解像度: 800x480 |
 | iWave RZ/G1M         | Firefox 60 | 16.45 ±10.26% | 画面解像度: 800x480 |
 | R-Car M3 Starter Kit | Firefox 60 | 16.65 ±16.43% | 画面解像度: 800x600 |
@@ -172,6 +173,7 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | Board                | Browser              | Result   | Note                |
 | -------------------: | -------------------: | -------: | ------------------: |
 | Dragon Board 410c    | Firefox 45 (aarch32) | 19.03fps |                     |
+| Raspberry Pi 3       | Firefox 52           | 50.71fps | 画面解像度: 1280x72   |
 | iWave RZ/G1M         | Firefox 52           | 42.49fps | 画面解像度: 800x480 |
 | iWave RZ/G1M         | Firefox 60           | 59.15fps | 画面解像度: 800x480 |
 | R-Car M3 Starter Kit | Firefox 60           | 60.09fps | 画面解像度: 800x600 |
@@ -210,6 +212,7 @@ SunSpider などのような JavaScript ベンチからレイアウトテスト�
 
 | Board                | Browser              | Result   | Note                |
 | -------------------: | -------------------: | -------: | ------------------: |
+| Raspberry Pi 3       | Firefox 52           | 7501 | JS 2369, Layout 167, SVG 115, Periodic 282, Tree 2130, Birds 542, Invaders 1122, Collision 774 (エラーメッセージでて個別のスコアは画面で確認できない), 画面解像度 1280x720 | 
 | iWave RZ/G1M         | Firefox 60           | todo... |  |
 | RZ/G2E               | Firefox 60           | 3276 | 初期ビルド。 JS 246, Layout 217, SVG 182, Periodic 176, Tree 988, Birds 476, Invaders 553, Collision 438 |
 
