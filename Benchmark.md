@@ -213,6 +213,7 @@ SunSpider などのような JavaScript ベンチからレイアウトテスト�
 | Board                | Browser              | Result   | Note                |
 | -------------------: | -------------------: | -------: | ------------------: |
 | Raspberry Pi 3       | Firefox 52           | 7501 | JS 2369, Layout 167, SVG 115, Periodic 282, Tree 2130, Birds 542, Invaders 1122, Collision 774 (エラーメッセージでて個別のスコアは画面で確認できない), 画面解像度 1280x720 | 
+| Raspberry Pi 3       | Firefox 52           | 7251 | JS 2453, Layout 155, SVG 109, Periodic 274, Tree 1986, Birds 515, Invaders 1083, Collision 676 (エラーメッセージでて個別のスコアは画面で確認できない), 画面解像度 FullHD | 
 | iWave RZ/G1M         | Firefox 60           | todo... |  |
 | RZ/G2E               | Firefox 60           | 3276 | 初期ビルド。 JS 246, Layout 217, SVG 182, Periodic 176, Tree 988, Birds 476, Invaders 553, Collision 438 |
 
