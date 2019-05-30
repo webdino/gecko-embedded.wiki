@@ -7,6 +7,8 @@ short url: http://urls.jp/gembench
 JavaScript 単体の速度はそんなに重要じゃないと思うが一応。レシピが公開されている Chromium 40 の結果との比較も参考までに。[応答のないスクリプトの警告](https://support.mozilla.org/ja/kb/warning-unresponsive-script) ダイアログが出てしまう場合は `dom.max_script_run_time` の設定を変更しておく (デフォルトは 10 秒だが十分に長い時間を設定する)。
 
 ### [SunSpider (Smaller is Faster)](https://www2.webkit.org/perf/sunspider/sunspider.html)
+結果内訳まで保存したい場合は実行後の URL を記録する。
+
 
 | Board                | Browser     | Result   | Note                 |
 | -------------------: | ----------: | -------: | -------------------: |
@@ -229,6 +231,7 @@ Raspberry Pi 3 の Firefox 52 で実行したら結果のランキング表示�
 
 ## HTML5test (参考)
 * [HTML5 test](http://html5test.com/)
+  * 各項目の結果まで保存するときは `Save Results` で表示される QR コードを読み取るなどして結果 URL を記録する
   * 一般的な PC 版でのスコア例 (組み込みボードでは一部 API が動かなかったりするとスコアが低くなる):
   * Firefox 60 = 497
   * Firefox 52 = 474
@@ -248,8 +251,6 @@ Raspberry Pi 3 の Firefox 52 で実行したら結果のランキング表示�
 | iWave RZ/G1M         | Firefox 52  |          | 201711 build, BSP2.0 |
 | iWave RZ/G1M         | Firefox 60  | 477      | 201810 build         |
 | R-Car M3 Starter Kit | Firefox 60  | 477      |                      |
-
-詳細な結果は `Save Results` で表示される QR コードを読み取るなどして結果 URL を記録しておくと良い。
 
 ## 計測環境
 
