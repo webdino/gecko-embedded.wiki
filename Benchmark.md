@@ -249,6 +249,8 @@ Raspberry Pi 3 の Firefox 52 で実行したら結果のランキング表示�
 | iWave RZ/G1M         | Firefox 60  | 477      | 201810 build         |
 | R-Car M3 Starter Kit | Firefox 60  | 477      |                      |
 
+詳細な結果は `Save Results` で表示される QR コードを読み取るなどして結果 URL を記録しておくと良い。
+
 ## 計測環境
 
 測定環境についてのメモ
