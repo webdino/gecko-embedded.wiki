@@ -189,7 +189,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
     * CPU は Raspberry Pi 3B と同じ性能
   - GPU: [PowerVR](Power-VR) [GE8300](https://www.imgtec.com/powervr-gpu/ge8300/) 600MHz
   - **開発キット: シリコンリナックス RZ/G2E Reference board** (公式サイトに情報無し？)
-    * Renesas Marketplace: [シリコンリナックス RZ/G2E Reference board](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000011.html)
+    * Renesas Marketplace: [シリコンリナックス RZ/G2E Reference board (ek874)](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000011.html)
     * 2GB DDR3L
 
 - [RZ/G2M](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rz/rzg/rzg2m.html)
