@@ -88,7 +88,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 折角実行したらスコアは [ベンチマークページ](https://github.com/webdino/gecko-embedded/wiki/Benchmark) に記録しておく。
 
 - JS ベンチマーク
-  - [ ] Octane 2.0 http://octane-benchmark.googlecode.com/svn/latest/index.html
+  - [ ] Octane 2.0 http://chromium.github.io/octane/
   - [ ] Kraken http://krakenbenchmark.mozilla.org/
   - [ ] JetStream http://browserbench.org/JetStream/
 - Style/Layout ベンチマーク
