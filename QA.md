@@ -85,9 +85,9 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] HelloRacer https://www.websocket.org/demos/racer/run/
     - レーシングカーをキーボード操作できるデモ
   - [ ] BMW i8 https://playcanv.as/p/RqJJ9oU9/?overlay=false
-    - 少し重たいデモ。車を十字キーなどで走らせる様子を見せるデモ。車体のカラーリング変更も可能。
+    - HelloRacer より重たい。車を十字キーなどで走らせる様子を見せるデモ。車体のカラーリング変更も可能。
   - [ ] Build your Home Lift http://build.aritcohomelifts.com/?ch1=2225&ct1=0&smc=no
-    - 家庭用エレベーターのデザインやオプションを選ぶ画面
+    - 家庭用エレベーターのデザインやオプションを選ぶ操作アプリの例
 - Web Assembly
   - ...tbd...
 
