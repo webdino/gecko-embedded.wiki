@@ -90,6 +90,11 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - 家庭用エレベーターのデザインやオプションを選ぶ操作アプリの例
 - Web Assembly
   - ...tbd...
+- Service Worker
+  - [ ] Service worker demo https://mdn.github.io/sw-test/
+    - 非常にシンプルなオフライン対応デモ。
+    - [ESR では無効化されており](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/) about:config で `dom.serviceWorkers.enabled` をオンにすると (ある程度) 使える
+    - インストール済み Service Worker の確認・管理は about:debugging にて
 
 ## 負荷試験 (安定性と性能確認用)
 重たいページで警告を出して JS 実行を中断させてしまう `dom.max_script_run_time` pref を変更してから実行すること。
