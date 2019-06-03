@@ -12,7 +12,7 @@
 - [i.MX Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores:IMX_HOME)
   - [i.MX 6 Series Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-6-processors:IMX6X_SERIES?cof=0&am=0)
   - [i.MX 7 Series Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors:IMX7-SERIES)
-    * 低消費電力 IoT 向け。純粋な性能としては Coretex-A9 の i.MX6 シリーズの方が高い
+    - 低消費電力 IoT 向け。純粋な性能としては Coretex-A9 の i.MX6 シリーズの方が高い
   - [IMXLINUX: Embedded Linux for i.MX Applications Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx53-processors/embedded-linux-for-i.mx-applications-processors:IMXLINUX)
   - [i.MX @ Wikipedia(en)](https://en.wikipedia.org/wiki/I.MX), [i.MX @ Wikipedia(ja)](https://ja.wikipedia.org/wiki/I.MX)
 
@@ -22,7 +22,7 @@
   - **GPU なし**
   - Parallel LCD Display up to WXGA (1366x768)
   - 評価ボード: [MCIMX6UL-EVK: i.MX6 UltraLite Evaluation Kit](http://www.nxp.com/products/sensors/gyroscopes/i.mx6ultralite-evaluation-kit:MCIMX6UL-EVK) - $150, 2万円弱くらい
-    * Expansion port として Arduino header もある
+    - Expansion port として Arduino header もある
 
 - [i.MX6S: i.MX 6Solo](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-6-processors/i.mx6qp/i.mx-6solo-processors-single-core-multimedia-3d-graphics-arm-cortex-a9-core:i.MX6S)
   - CPU: Coretex-A9 up to 1GHz
@@ -30,9 +30,9 @@
   - GPU 2D (Vector Graphics) Emulated on GPU 3D
   - GPU 2D (Composition) - Vivante GC320 - 600Mpxl/s, BLIT
   - 搭載ボード: [Wandboard (WBSOLO)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $79
-    * WandBoard (WBSOLO) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBSOLO/1406-0001-ND/3900189)
-    * RAM 512MB
-    * GPIO/I2C などのピン配置は[ユーザガイド](http://wandboard.org/images/downloads/wandboard-user-guide-20130208.pdf) の P7 に記載。GPIO ピンの配置は [Wiki にも記載あり](http://wiki.wandboard.org/External_gpios)
+    - WandBoard (WBSOLO) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBSOLO/1406-0001-ND/3900189)
+    - RAM 512MB
+    - GPIO/I2C などのピン配置は[ユーザガイド](http://wandboard.org/images/downloads/wandboard-user-guide-20130208.pdf) の P7 に記載。GPIO ピンの配置は [Wiki にも記載あり](http://wiki.wandboard.org/External_gpios)
 
 - [**i.MX6DL: i.MX 6DualLite**](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors/i.mx-6-processors/i.mx6qp/i.mx-6duallite-processors-dual-core-3d-graphics-hd-video-arm-cortex-a9-core:i.MX6DL)
   - CPU: 2x Cortex-A9 up to 1GHz
@@ -40,11 +40,11 @@
   - GPU 2D(Vector Graphics) - Emulated on GPU 3D
   - GPU 2D(Composition) - Vivante GC320 - 600Mpxl/s, BLIT
   - **公式評価ボード: [SABRE Platform for Smart Devices](http://www.nxp.com/ja/products/software-and-tools/hardware-development-tools/sabre-development-system/sabre-platform-for-smart-devices-based-on-the-i.mx-6-series:RDIMX6SABREPLAT?#MCIMX6Q-SDP)**
-    * このプロジェクトの i.MX シリーズ対応開発のメインで使用しているボードです。
+    - このプロジェクトの i.MX シリーズ対応開発のメインで使用しているボードです。
   - 搭載ボード: [Wandboard (WBDUAL)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $99
-    * WandBoard (WBDUAL) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBDUAL/1406-0004-ND/3900192) - 本プロジェクトではまだ利用していません (貢献者募集中)
-    * RAM 1GB
-    * WiFi/Bluetooth にも対応しているが技適は通してないので注意 (技適通過ボードとしては [ConnectCore 6](http://www.digi-intl.co.jp/products/wireless-wired-embedded-solutions/solutions-on-module/connectcore/connectcore-imx6.html) などがあるが本プロジェクトでは未対応)
+    - WandBoard (WBDUAL) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBDUAL/1406-0004-ND/3900192) - 本プロジェクトではまだ利用していません (貢献者募集中)
+    - RAM 1GB
+    - WiFi/Bluetooth にも対応しているが技適は通してないので注意 (技適通過ボードとしては [ConnectCore 6](http://www.digi-intl.co.jp/products/wireless-wired-embedded-solutions/solutions-on-module/connectcore/connectcore-imx6.html) などがあるが本プロジェクトでは未対応)
 
 - [i.MX6D: i.MX 6Dual](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-6-processors/i.mx6qp/i.mx-6dual-processors-dual-core-3d-graphics-hd-video-multimedia-arm-cortex-a9-core:i.MX6D)
   - CPU: 2x Cortex-A9 up to 1.2GHz
@@ -58,11 +58,11 @@
   - GPU 2D(Vector Graphics): Vivante GC355 - 300Mpxl/s, OpenVG 1.1
   - GPU 2D(Composition): Vivante GC320 - 600Mpxl/s, BLIT
   - 搭載ボード: [Wandboard (WBQUAD)](http://www.wandboard.org/) - [Wiki](http://wiki.wandboard.org) - $129
-    * WandBoard (WBQUAD) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBQUAD/1406-0005-ND/4156518) - 本プロジェクトではまだ利用していません (貢献者募集中)
-    * RAM 2GB
-    * WiFi/Bluetooth にも対応しているが技適は通してないので注意 (技適通過ボードとしては [ConnectCore 6](http://www.digi-intl.co.jp/products/wireless-wired-embedded-solutions/solutions-on-module/connectcore/connectcore-imx6.html) などがあるが本プロジェクトでは未対応)
-    * GPIO/I2C などのピン配置は[ユーザガイド (Quad 用)](http://www.wandboard.org/images/downloads/wbquad-revb1-userguide.pdf) の P7 に記載。GPIO ピンの配置は [Wiki にも記載あり](http://wiki.wandboard.org/External_gpios)
-    * 使い方やビルドなどが書かれた記事も参照: [Wandboard Quad Unboxing, Getting Started with Android and Linux (via The Yocto Project)](http://www.cnx-software.com/2013/07/25/wandboard-quad-unboxing-getting-started-with-android-and-linux-via-the-yocto-project/) 
+    - WandBoard (WBQUAD) 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/wandboard-org/WBQUAD/1406-0005-ND/4156518) - 本プロジェクトではまだ利用していません (貢献者募集中)
+    - RAM 2GB
+    - WiFi/Bluetooth にも対応しているが技適は通してないので注意 (技適通過ボードとしては [ConnectCore 6](http://www.digi-intl.co.jp/products/wireless-wired-embedded-solutions/solutions-on-module/connectcore/connectcore-imx6.html) などがあるが本プロジェクトでは未対応)
+    - GPIO/I2C などのピン配置は[ユーザガイド (Quad 用)](http://www.wandboard.org/images/downloads/wbquad-revb1-userguide.pdf) の P7 に記載。GPIO ピンの配置は [Wiki にも記載あり](http://wiki.wandboard.org/External_gpios)
+    - 使い方やビルドなどが書かれた記事も参照: [Wandboard Quad Unboxing, Getting Started with Android and Linux (via The Yocto Project)](http://www.cnx-software.com/2013/07/25/wandboard-quad-unboxing-getting-started-with-android-and-linux-via-the-yocto-project/) 
 
 ### NXP - i.MX7
 - [i.MX7S: i.MX 7Solo](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors/i.mx-7solo-processors-heterogeneous-processing-with-arm-cortex-a7-and-cortex-m4-cores:i.MX7S)
@@ -70,8 +70,8 @@
 - [i.MX7D: i.MX 7Dual Processors](http://www.nxp.com/ja/products/microcontrollers-and-processors/arm-processors/i.mx-applications-processors-based-on-arm-cores/i.mx-7-processors/i.mx-7dual-processors-heterogeneous-processing-with-dual-arm-cortex-a7-cores-and-cortex-m4-core:i.MX7D)
   - CPU: Cortex-A7 1GHz dual and Cortex-M4 266MHz
   - 搭載ボード: [Armadillo-X1](http://armadillo.atmark-techno.com/armadillo-x1) - 製品向け量産ボード (開発中)
-    * RAM 512MB
-    * タッチパネル
+    - RAM 512MB
+    - タッチパネル
   - 搭載ボード: [i.MX7 96Boards](https://www.youtube.com/watch?v=F2EsjiLxGds) - 発表済みだが 2016/09 現在で未発売
 
 ### NXP - i.MX8
@@ -86,7 +86,7 @@
 - Snapdragon for Embedded
   - [Qualcomm Snapdragon Embedded Solutions (紹介スライド)](https://www.ioeday.com/sites/default/files/Breakout_Embedded_TiaCassett_English.pdf)
   - [Embedded Computing (組み込み採用事例など)](https://www.qualcomm.com/products/snapdragon/embedded-computing)
-    * [LinkNYC (ニューヨークの WiFi キオスク端末のタブレット部分)](https://www.qualcomm.com/news/onq/2016/02/19/linknyc-officially-launches-free-gigabit-wi-fi-powered-qualcomm-solutions) や [Compulab Utilite 2 (ポータブルコンピュータ)](https://www.qualcomm.com/products/snapdragon/portable-computers/compulab-utilite2) など比較的小規模採用事例
+    - [LinkNYC (ニューヨークの WiFi キオスク端末のタブレット部分)](https://www.qualcomm.com/news/onq/2016/02/19/linknyc-officially-launches-free-gigabit-wi-fi-powered-qualcomm-solutions) や [Compulab Utilite 2 (ポータブルコンピュータ)](https://www.qualcomm.com/products/snapdragon/portable-computers/compulab-utilite2) など比較的小規模採用事例
   - 2014 年当初は Snapdragon 410/600 が [Amazon Fire TV (STB)](https://www.qualcomm.com/news/snapdragon/2014/04/02/new-amazon-fire-tv-powered-snapdragon-600-processor), [LyveHome (Media Storage)](https://www.qualcomm.com/news/snapdragon/2014/02/07/lyvehome-demo-store-more-videos-and-photos) など AOSP ベースのモノから採用
   - [2014 年 6 月に Linaro と QR-Linux による Linux サポートも開始](https://www.qualcomm.com/news/snapdragon/2014/06/04/linux-now-available-embedded-snapdragon-processors)
 
@@ -94,7 +94,7 @@
   - CPU: Cortex-A53 1.2GHz quad core
   - GPU: Adreno 306 400MHz
   - 開発ボード: [Dragon Board 410c](https://developer.qualcomm.com/hardware/dragonboard-410c)
-    * Qualcomm Snapdragon 400 シリーズで最初にリリースされた開発ボード。Linaro 96Boards の一つであり、詳細はそちらの項目を参照。
+    - Qualcomm Snapdragon 400 シリーズで最初にリリースされた開発ボード。Linaro 96Boards の一つであり、詳細はそちらの項目を参照。
   - その他のボードは [Snapdragon 410 のページ](https://developer.qualcomm.com/hardware/snapdragon-410) を参照
 - [Snapdragon 600 (APQ8064)](https://developer.qualcomm.com/hardware/snapdragon-600)
   - CPU: ~1.9GHz Krait 300 quad core (Cortex-A15 対抗のコア)
@@ -134,19 +134,19 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   - GPU: [PowerVR](Power-VR) SGX531 260MHz
   - USB2.0, Gigabit Ethernet, CAN, GPIO, HDMI, LVDS
   - **開発キット**: [iWave RZ/G1C-PF 開発キット](http://www.iwavejapan.co.jp/product/embedded%20BSP%20G1C.html)
-    * Renesas Marketplace: [iWave RZ/G1C-PF開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000005.html)
-    * Raspberry Pi と一部コネクタの配置や 40pin I/O 拡張コネクタが共通化されているカードサイズボード (85mm x 56mm)
+    - Renesas Marketplace: [iWave RZ/G1C-PF開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000005.html)
+    - Raspberry Pi と一部コネクタの配置や 40pin I/O 拡張コネクタが共通化されているカードサイズボード (85mm x 56mm)
 
 - [**RZ/G1E**](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1e.html)
   - CPU: Cortex-A7 1.0GHz dual
   - GPU: [PowerVR](Power-VR) SGX540 260MHz
   - **公式評価ボード (Starter Kit): [RZ/G1E-SK = ISLAY](http://elinux.org/RZ-G/Boards/SK-RZG1E)**
-    * Starter Kit 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/renesas-electronics-america/YR8A77450S000BE/YR8A77450S000BE-ND/5956305) - [English Page](http://www.digikey.com/product-search/en?keywords=renesas%20rz%20G1E) - $300 程度
-    * ドライバが評価版になっており 3 時間以上連続起動できないことに注意 (issue #11)
+    - Starter Kit 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/renesas-electronics-america/YR8A77450S000BE/YR8A77450S000BE-ND/5956305) - [English Page](http://www.digikey.com/product-search/en?keywords=renesas%20rz%20G1E) - $300 程度
+    - ドライバが評価版になっており 3 時間以上連続起動できないことに注意 (issue #11)
   - 外部タッチパネル: [LCD-KIT-B01](http://www.apnet.co.jp/product/xg/items/lcd_kit_b01.html) - 2.5 万円くらい
   - **開発キット: [iWave RZ/G1E-PF 開発キット (iW-RainboW-G22D-SODIMM)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1e-dev-kit.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)**
-    * Renesas Marketplace: [iWave RZ/G1E 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000004.html)
-    * Memory 512MB, 4.3 インチタッチパネルの解像度は 480x272
+    - Renesas Marketplace: [iWave RZ/G1E 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000004.html)
+    - Memory 512MB, 4.3 インチタッチパネルの解像度は 480x272
   - 廉価版ボード: [LCB SILK](http://elinux.org/R-Car/Boards/SILK) - 本プロジェクトではまだ利用していません (貢献者募集中)
 
 - [RZ/G1N](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1n.html)
@@ -154,30 +154,30 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
   - GPU: [PowerVR](Power-VR) SGX544MP2 dual 312MHz
   - NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
   - **開発キット: [iWave RZ/G1N-PF 開発キット](http://www.iwavejapan.co.jp/product/RENESASRZPLATFORM.html)
-    * Renesas Marketplace: [iWave RZ/G1N 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000003.html)
+    - Renesas Marketplace: [iWave RZ/G1N 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000003.html)
 
 - [**RZ/G1M**](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1m.html)
   - CPU: Cortex-A15 1.5GHz dual
   - GPU: [PowerVR](Power-VR) SGX544MP2 dual 520MHz
   - NOTE: 発熱が大きめでヒートシンクを大きくするかファンが必要になることがある
   - **公式評価ボード (スターターキット): [RZ/G1M-SK = HIGHLAND](http://elinux.org/RZ-G/Boards/SK-RZG1M)**
-    * ドライバが評価版になっており 3 時間以上連続起動できないことに注意 (issue #11)
-    * Starter Kit 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/renesas-electronics-america/YR8A77430S000BE/YR8A77430S000BE-ND/5956304) - [English Page](http://www.digikey.com/product-detail/en/renesas-electronics-america/YR8A77430S000BE/YR8A77430S000BE-ND/5956304) - $400 程度
+    - ドライバが評価版になっており 3 時間以上連続起動できないことに注意 (issue #11)
+    - Starter Kit 入手先: [Digi-Key](http://www.digikey.jp/product-detail/ja/renesas-electronics-america/YR8A77430S000BE/YR8A77430S000BE-ND/5956304) - [English Page](http://www.digikey.com/product-detail/en/renesas-electronics-america/YR8A77430S000BE/YR8A77430S000BE-ND/5956304) - $400 程度
   - 評価ボード: [Armadillo-EVA 1500](http://armadillo.atmark-techno.com/armadillo-eva-1500)
-    * [Armadillo-EVA 1500 入手先リンク集](http://www.atmark-techno.com/purchase/onlineshop) - 10万円くらい
-    * Armadillo シリーズは製品用の量産ボード、Armadillo-EVA シリーズは SoC の評価ボード
-    * Yocto レシピは[別途 DVD を請求](http://armadillo.atmark-techno.com/news/20141212/yocto)する必要があるようです。
+    - [Armadillo-EVA 1500 入手先リンク集](http://www.atmark-techno.com/purchase/onlineshop) - 10万円くらい
+    - Armadillo シリーズは製品用の量産ボード、Armadillo-EVA シリーズは SoC の評価ボード
+    - Yocto レシピは[別途 DVD を請求](http://armadillo.atmark-techno.com/news/20141212/yocto)する必要があるようです。
   - **開発キット: [iWave RZ/G1M Q7 開発キット (RainboW-G20D Q7)](http://www.iwavejapan.co.jp/product/renesas%20rz-g1m-dev2.html) - [English Page](http://www.iwavesystems.com/rz-g1m-qseven-development-kit.html)**
-    * Renesas Marketplace: [iWave RZ/G1M 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000002.html)
-    * このプロジェクトの RZ/G シリーズ対応開発のメインで使用しているボードです
-    * Memory 1GB, 7' タッチパネルの解像度は 800x480 と低め
-    * 展示会などでのデモを見せるためのボードとして利用
+    - Renesas Marketplace: [iWave RZ/G1M 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000002.html)
+    - このプロジェクトの RZ/G シリーズ対応開発のメインで使用しているボードです
+    - Memory 1GB, 7' タッチパネルの解像度は 800x480 と低め
+    - 展示会などでのデモを見せるためのボードとして利用
 
 - [RZ/G1H](https://www.renesas.com/ja-jp/products/microcontrollers-microprocessors/rz/rzg/rzg1h.html)
   - CPU: Cortex-A15 1.4GHz quad + Cortex-A7 780MHz quad
   - GPU: [PowerVR](Power-VR) G6400 520MHz
   - **開発キット: [iWave RZ/G1H-PF Q7 開発キット](http://www.iwavejapan.co.jp/product/RENESASRZG1H_DEV.html)
-    * Renesas Marketplace: [iWave RZ/G1H 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000001.html)
+    - Renesas Marketplace: [iWave RZ/G1H 開発セット](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000001.html)
 
 
 ### [Renesas Electronics - RZ/G2](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rz/rzg/rzg2.html)
@@ -186,18 +186,19 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
 
 - [RZ/G2E](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rz/rzg/rzg2e.html)
   - CPU: Cortex-A53 1.2GHz dual
-    * CPU は Raspberry Pi 3B と同じ性能
+    - CPU は Raspberry Pi 3B と同じ性能
   - GPU: [PowerVR](Power-VR) [GE8300](https://www.imgtec.com/powervr-gpu/ge8300/) 600MHz
+    - GPU は [Raspberry Pi 3B (VideoCore-IV) より高性能](https://www.notebookcheck.net/VideoCore-IV-vs-PowerVR-GE8300_4017_9838.247598.0.html)
   - **開発キット: シリコンリナックス RZ/G2E Reference board** (公式サイトに情報無し？)
-    * Renesas Marketplace: [シリコンリナックス RZ/G2E Reference board (ek874)](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000011.html)
-    * 2GB DDR3L
+    - Renesas Marketplace: [シリコンリナックス RZ/G2E Reference board (ek874)](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000011.html)
+    - 2GB DDR3L
 
 - [RZ/G2M](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rz/rzg/rzg2m.html)
   - CPU: Cortex-A57 1.5GHz dual + Cortex-A53 1.2GHz quad
   - GPU: [PowerVR](Power-VR) GX6250 600MHz
   - **開発キット: シリコンリナックス RZ/G2M Reference board** (公式サイトに情報無し？)
-    * Renesas Marketplace: [シリコンリナックス RZ/G2M Reference board](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000012.html)
-    * 4GB DDR4
+    - Renesas Marketplace: [シリコンリナックス RZ/G2M Reference board](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000012.html)
+    - 4GB DDR4
 
 ### [Renesas Electronics - R-Car](https://www.renesas.com/jp/ja/solutions/automotive/soc.html)
 - [R-Car E3](https://www.renesas.com/jp/ja/solutions/automotive/soc/r-car-e3.html)
@@ -214,10 +215,10 @@ SOCIONEXT では [Platform SoC](http://www.socionext.com/jp/products/customsoc/p
   - CPU: ~1.6GHz Cortex-A15 dual-core + ~1.2GHz Cortex-A7 dual-core
   - GPU: Mali-T624 single core 400MHz
   - 開発ボード: [富士通エレクトロニクス F-Cue](http://www.fujitsu.com/jp/group/fei/business/products/f-cue/) - [仕様表](http://www.fujitsu.com/jp/group/fei/business/products/f-cue/spec/) - 30000円程度
-    * CPU: 1.2GHz Cortex-A15 dual-core + 0.8GHz Cortex-A7 dual-core
-    * RAM: 2GB
-    * 96Boards 仕様準拠 (Linaro としてのリリースではない)
-    * Linux BSP 以外に各種のミドルウェアを富士通エレクトロニクスが提供している。当然技適も通している。
+    - CPU: 1.2GHz Cortex-A15 dual-core + 0.8GHz Cortex-A7 dual-core
+    - RAM: 2GB
+    - 96Boards 仕様準拠 (Linaro としてのリリースではない)
+    - Linux BSP 以外に各種のミドルウェアを富士通エレクトロニクスが提供している。当然技適も通している。
 
 
 --------------------------------------------------------------------------------
@@ -226,7 +227,7 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
 
 - [Processor SDK Linux Software Developer’s Guide](http://processors.wiki.ti.com/index.php/Processor_SDK_Linux_Software_Developer%E2%80%99s_Guide)
   - [Processor SDK Linux Release Notes](http://processors.wiki.ti.com/index.php/Processor_SDK_Linux_Release_Notes)
-    * Linux Kernel: 4.4.19+ (2016 LTS), U-Boot: 2016.05, Yocto: 2.1 (Krogoth), Linaro Toolchain (5.3), Wayland: 1.9
+    - Linux Kernel: 4.4.19+ (2016 LTS), U-Boot: 2016.05, Yocto: 2.1 (Krogoth), Linaro Toolchain (5.3), Wayland: 1.9
   - Yocto Linux, Ubuntu, Debian などに対応。Ubuntu 14.04, 16.04 もサポート
 
 - TI E2E Support Community
@@ -249,15 +250,15 @@ TI のチップのうち [Sitara シリーズ](http://www.tij.co.jp/lsds/ti_ja/p
   - GPU 3D: [PowerVR](Power-VR) SGX544MP2 532MHz (?) dual
   - GPU 2D: GC320 single
   - **公式評価ボード: [AM572x Evaluation Module](http://www.ti.com/tool/tmdsevm572x)**
-    * AM572x Evaluation Module の入手先: [TI Store](https://store.ti.com/ProductAccessories.aspx?ProductId=49895), [Digi-Key](http://www.digikey.com/product-search/en?mpart=TMDSEVM572X) - $599
-    * 7" WVGA Capacitive Touch Screen LCD
+    - AM572x Evaluation Module の入手先: [TI Store](https://store.ti.com/ProductAccessories.aspx?ProductId=49895), [Digi-Key](http://www.digikey.com/product-search/en?mpart=TMDSEVM572X) - $599
+    - 7" WVGA Capacitive Touch Screen LCD
   - 開発ボード: [BeagleBoard X15](https://beagleboard.org/x15) [eLinux ページも参照](http://www.elinux.org/Beagleboard:BeagleBoard-X15) - $240 程度
 
 - [AM335x シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a8/am335x/overview.page)
   - CPU: Cortex-A8 300MHz ~ 1GHz single core
   - GPU: [PowerVR](Power-VR) SGX530 200MHz (GPU 搭載しているのは AM3359, AM3358, AM3354)
   - 開発ボード: [BeagleBone Black](https://beagleboard.org/black) - [eLinux ページも参照](http://elinux.org/Beagleboard:BeagleBoneBlack)
-    * CPU: AM3359 (Cortex-A8 1GHz) を搭載
+    - CPU: AM3359 (Cortex-A8 1GHz) を搭載
 
 - [AM437x シリーズ](http://www.tij.co.jp/lsds/ti_ja/processors/sitara/arm_cortex-a9/am437x/overview.page)
   - CPU: Cortex-A9 300MHz ~ 1GHz single core
