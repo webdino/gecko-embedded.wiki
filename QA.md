@@ -59,11 +59,17 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 - Web Fonts
   - [ ] https://pankajladhar.github.io/GFontsSpace/
     - 複数のフォントで任意テキストを表示して比較確認できるサンプル React アプリ。`Write Something ...` と書かれているところに何か入力したら右の PROPETIES でフォントファミリー名を指定し、`+ Compare` ボタンで入力欄を追加してフォントの違いを確認する。
+- Audio
+  - [ ] JavaScript Piano https://mrcoles.com/piano/
+    - Audio タグで音出しするピアノ。pulseaudio 起動していないときは起動させてテストする: `systemctl --user start pulseaudio`
 - Video
   - [ ] HTML5 tests - video https://www.quirksmode.org/html5/tests/video.html
     - H.264/MP4, WebM, Ogg/Theora の動画デコードの動作確認用ページ
   - [ ] HTML5 Video Destruction http://craftymind.com/factory/html5video/CanvasVideo.html
     - ビデオデコードして Canvas に描画させるデモ。動画をクリックしたらバラバラになりつつ再生されることを確認する
+- Web Audio
+  - Web Audio API samples https://webaudioapi.com/samples/microphone/
+    - WebAudio API のシンプルなサンプル集。WebRTC のマイク入力との組み合わせなどもあり
 - WebRTC
   - [ ] getUserMedia Test Page https://mozilla.github.io/webrtc-landing/gum_test.html
     - USB カメラからの入力が得られるかどうか (だけの) 確認
