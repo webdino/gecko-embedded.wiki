@@ -68,7 +68,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] HTML5 Video Destruction http://craftymind.com/factory/html5video/CanvasVideo.html
     - ビデオデコードして Canvas に描画させるデモ。動画をクリックしたらバラバラになりつつ再生されることを確認する
 - Web Audio
-  - [ ] Web Audio API samples https://webaudioapi.com/samples/microphone/
+  - [ ] Web Audio API samples https://webaudioapi.com/samples/
     - WebAudio API のシンプルなサンプル集。WebRTC のマイク入力との組み合わせなどもあり
 - WebRTC
   - [ ] getUserMedia Test Page https://mozilla.github.io/webrtc-landing/gum_test.html
