@@ -83,7 +83,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] WebGL Dynamic Cubemap http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html
     - 比較的ロードが短く WebGL を動かしている感じのするサンプル
   - [ ] HelloRacer https://www.websocket.org/demos/racer/run/
-    - レーシングカーをキーボード操作できるデモ
+    - レーシングカーをキーボード操作できるデモ。スマホからの操作機能は多分サーバダウンしていて使えない
   - [ ] BMW i8 https://playcanv.as/p/RqJJ9oU9/?overlay=false
     - HelloRacer より重たい。車を十字キーなどで走らせる様子を見せるデモ。車体のカラーリング変更も可能。
   - [ ] Build your Home Lift http://build.aritcohomelifts.com/?ch1=2225&ct1=0&smc=no
