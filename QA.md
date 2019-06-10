@@ -14,7 +14,7 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
   - [TEST THE WEB FORWARD HOW TO WRITE A REFTEST](http://opensource.adobe.com/web-platform/presentations/testtwf-how-to-write-a-reftest/) - [japanese ver.](http://opensource.adobe.com/web-platform/presentations/testtwf-how-to-write-a-reftest-jp/)
 
 ## Demos
-Gecko Embedded 向けに書かれている軽量な HTML コンテンツサンプル
+Gecko Embedded 向けに書かれている比較的シンプル・軽量な HTML コンテンツサンプル
 
 - [ ] GEM - Tanzanite https://gem-tanzanite.github.io/
   - repo: https://github.com/gem-tanzanite
