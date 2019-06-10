@@ -89,8 +89,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] 双方向ビデオチャット https://appr.tc/r/rzg
     - 複数台または PC と同じ URL を開いてビデオチャットが出来るか (リアルタイムエンコード＆デコード＆通信のフル動作確認)
 - WebGL
-  - [ ] WebGL Aauarium http://webglsamples.org/aquarium/aquarium.html
-    - 動的Webコンテンツで伝統の水槽デモ WebGL 版。
+  - [ ] Basic 2D Animation Example https://codepen.io/dynamis/full/ydBjRV
   - [ ] WebGL Dynamic Cubemap http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html
     - 比較的ロードが短く WebGL を動かしている感じのするサンプル
   - [ ] **HelloRacer https://www.websocket.org/demos/racer/run/**
@@ -121,4 +120,6 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] MotionMark 1.1 https://browserbench.org/MotionMark1.1/
     - [画面解像度に応じて 3 パターンのモードがある](https://browserbench.org/MotionMark/about.html)。画面が大きいと負荷が高すぎてまともに動かなくなることに注意。
 - Graphics ベンチマーク (WebGL 必須)
+  - [ ] WebGL Aquarium http://webglsamples.org/aquarium/aquarium.html
+    - 動的Webコンテンツで伝統の水槽デモ WebGL 版。
   - [ ] Fish Bowl https://testdrive-archive.azurewebsites.net/performance/fishbowl/
