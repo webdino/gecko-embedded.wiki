@@ -15,7 +15,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Dragon Board 410c    | Firefox 45  | 1336.9ms | aarch32              |
 | Dragon Board 410c    | Firefox 38  | 1239.0ms | Android default      |
 | Dragon Board 410c    | Chromium 56 | 1716.1ms | Android (aarch64)    |
-| Rock Pi 4B           | Firefox 60  | 1588.7ms | Debian (aarch64)       |
+| Rock Pi 4B           | Firefox 60  | 1588.7ms | Debian (aarch64)     |
 | SABRE                | Firefox 45  | 1873.9ms |                      |
 | SABRE                | Chromium 40 | 2424.9ms |                      |
 | iWave RZ/G1M         | Firefox 52  | 11754.5ms | 201711 build, BSP2.0, Baseline JIT 無効化 |
@@ -31,7 +31,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | -------------------: | ----------: | -----: | -------------------: |
 | Dragon Board 410c    | Firefox 45  | 2830   | (aarch32)            |
 | Dragon Board 410c    | Chromium 56 | 2672   | Android (aarch64)    |
-| Rock Pi 4B           | Firefox 60  | 936    | Debian (aarch64)       |
+| Rock Pi 4B           | Firefox 60  | 936    | Debian (aarch64)     |
 | iWave RZ/G1M         | Firefox 52  | 3715   | 201711 build, BSP2.0 |
 | iWave RZ/G1M         | Firefox 60  | 4680   |                      |
 | Raspberry Pi 3       | Chromium 60 | 2510   |                      |
@@ -91,9 +91,9 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 | Board                | Browser     | Result       | Note                |
 | -------------------: | ----------: | -----------: | ------------------: |
+| Rock Pi 4B           | Firefox 60  | 9.47 ±0.33   | 画面解像度: FullHD+, Debian (aarch64) |
 | iWave RZ/G1M         | Firefox 52  | 3.77 ±0.061  | 画面解像度: 800x480, 201711 build, BSP2.0 |
 | iWave RZ/G1M         | Firefox 60  | 6.283 ±0.051 | 画面解像度: 800x480  |
-| Raspberry Pi 3       | Chromium 60 |  ±0.10       | 画面解像度: 640x480  |
 | R-Car M3 Starter Kit | Firefox 60  | 6.24 ±0.080  | 画面解像度: 1024x768 |
 
 - 正確な測定には最低 800x650 の解像度が必要とされていることに注意 (低解像度のモノは要再測定)
