@@ -92,6 +92,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Board                | Browser     | Result       | Note                |
 | -------------------: | ----------: | -----------: | ------------------: |
 | Rock Pi 4B           | Firefox 60  | 9.47 ±0.33   | 画面解像度: FullHD+, Debian (aarch64) |
+| Rock Pi 4B           | Firefox 60  | 13.6 ±0.19   | 画面解像度: FullHD+, Debian (aarch64), max cpu/gpu |
 | iWave RZ/G1M         | Firefox 52  | 3.77 ±0.061  | 画面解像度: 800x480, 201711 build, BSP2.0 |
 | iWave RZ/G1M         | Firefox 60  | 6.283 ±0.051 | 画面解像度: 800x480  |
 | R-Car M3 Starter Kit | Firefox 60  | 6.24 ±0.080  | 画面解像度: 1024x768 |
@@ -273,6 +274,7 @@ Raspberry Pi 3 の Firefox 52 で実行したら結果のランキング表示�
   - RK3399 搭載で低価格高性能な Raspberry Pi 互換ボード
   - [Debian aarch64 4.4.154.c83 カスタムイメージ](https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases/tag/4.4.154.c83)
   - Firefox ESR 60.7 - apt install で導入可能
+  - max cpu/gpu と書いているものは CPU/GPU governor を performance (動作周波数最大) に設定している状態での計測
 - iWave RZ/G1M
   - Firefox 52 201711 build, BSP2.0
     - [Linux 4.4 の BSP 2.0 リリース](https://github.com/renesas-rz/meta-renesas/releases/tag/certified-linux-v2.0.0)向けの Firefox 52 をビルドしたモノ
