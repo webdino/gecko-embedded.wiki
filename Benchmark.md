@@ -15,7 +15,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Dragon Board 410c    | Firefox 45  | 1336.9ms | aarch32              |
 | Dragon Board 410c    | Firefox 38  | 1239.0ms | Android default      |
 | Dragon Board 410c    | Chromium 56 | 1716.1ms | Android (aarch64)    |
-| Rock Pi 4B           | Firefox 60  | 1588.7ms | Debian (arm64)       |
+| Rock Pi 4B           | Firefox 60  | 1588.7ms | Debian (aarch64)       |
 | SABRE                | Firefox 45  | 1873.9ms |                      |
 | SABRE                | Chromium 40 | 2424.9ms |                      |
 | iWave RZ/G1M         | Firefox 52  | 11754.5ms | 201711 build, BSP2.0, Baseline JIT 無効化 |
@@ -31,7 +31,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | -------------------: | ----------: | -----: | -------------------: |
 | Dragon Board 410c    | Firefox 45  | 2830   | (aarch32)            |
 | Dragon Board 410c    | Chromium 56 | 2672   | Android (aarch64)    |
-| Rock Pi 4B           | Firefox 60  | 936    | Debian (arm64)       |
+| Rock Pi 4B           | Firefox 60  | 936    | Debian (aarch64)       |
 | iWave RZ/G1M         | Firefox 52  | 3715   | 201711 build, BSP2.0 |
 | iWave RZ/G1M         | Firefox 60  | 4680   |                      |
 | Raspberry Pi 3       | Chromium 60 | 2510   |                      |
@@ -50,7 +50,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Board                | Browser     | Result    | Note |
 | -------------------: | ----------: | --------: | ---: |
 | Dragon Board 410c    | Firefox 45  | 13031.2ms |      |
-| Rock Pi 4B           | Firefox 60  | 48350.1ms | Debian (arm64)       |
+| Rock Pi 4B           | Firefox 60  | 48350.1ms | Debian (aarch64)       |
 | SABRE                | Firefox 45  | 16920.9ms |      |
 | SABRE                | Chromium 40 | 17495.6ms |      |
 | iWave RZ/G1M         | Firefox 52  | 7690.4ms  | 201711 build, BSP2.0 |
@@ -271,7 +271,7 @@ Raspberry Pi 3 の Firefox 52 で実行したら結果のランキング表示�
     - Firefox 52 時点では Compositing は Basic だし AzureCanvasAccelerated = 0, HW_COMPOSITING = blocked, OPENGL_COMPOSITING = unavailable となっているビルド (設定)
 - [Rock Pi 4](https://wiki.radxa.com/Rockpi4)
   - RK3399 搭載で低価格高性能な Raspberry Pi 互換ボード
-  - [Debian ARM64 4.4.154.c83 カスタムイメージ](https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases/tag/4.4.154.c83)
+  - [Debian aarch64 4.4.154.c83 カスタムイメージ](https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases/tag/4.4.154.c83)
   - Firefox ESR 60.7 - apt install で導入可能
 - iWave RZ/G1M
   - Firefox 52 201711 build, BSP2.0
