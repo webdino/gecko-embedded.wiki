@@ -15,6 +15,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Dragon Board 410c    | Firefox 45  | 1336.9ms | aarch32              |
 | Dragon Board 410c    | Firefox 38  | 1239.0ms | Android default      |
 | Dragon Board 410c    | Chromium 56 | 1716.1ms | Android (aarch64)    |
+| Rock Pi 4B           | Firefox 60  | 1588.7ms | Debian (arm64)       |
 | SABRE                | Firefox 45  | 1873.9ms |                      |
 | SABRE                | Chromium 40 | 2424.9ms |                      |
 | iWave RZ/G1M         | Firefox 52  | 11754.5ms | 201711 build, BSP2.0, Baseline JIT 無効化 |
@@ -30,6 +31,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | -------------------: | ----------: | -----: | -------------------: |
 | Dragon Board 410c    | Firefox 45  | 2830   | (aarch32)            |
 | Dragon Board 410c    | Chromium 56 | 2672   | Android (aarch64)    |
+| Rock Pi 4B           | Firefox 60  | 936    | Debian (arm64)       |
 | iWave RZ/G1M         | Firefox 52  | 3715   | 201711 build, BSP2.0 |
 | iWave RZ/G1M         | Firefox 60  | 4680   |                      |
 | Raspberry Pi 3       | Chromium 60 | 2510   |                      |
@@ -48,6 +50,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Board                | Browser     | Result    | Note |
 | -------------------: | ----------: | --------: | ---: |
 | Dragon Board 410c    | Firefox 45  | 13031.2ms |      |
+| Rock Pi 4B           | Firefox 60  | 48350.1ms | Debian (arm64)       |
 | SABRE                | Firefox 45  | 16920.9ms |      |
 | SABRE                | Chromium 40 | 17495.6ms |      |
 | iWave RZ/G1M         | Firefox 52  | 7690.4ms  | 201711 build, BSP2.0 |
@@ -80,7 +83,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Raspberry Pi 3       | Firefox XX  |              | 要計測 |
 | R-Car M3 Starter Kit | Firefox 60  | 9.18 ±0.11   | 画面解像度: 1024x768 |
 
-* このベンチマークは Macbook Pro () の Firefox 59 で 79, Chrome 65 で 132 というように圧倒的に Chrome が得意
+- このベンチマークは Macbook Pro () の Firefox 59 で 79, Chrome 65 で 132 というように圧倒的に Chrome が得意
 
 
 ## Style/Layout ベンチマーク
@@ -93,7 +96,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Raspberry Pi 3       | Chromium 60 |  ±0.10       | 画面解像度: 640x480  |
 | R-Car M3 Starter Kit | Firefox 60  | 6.24 ±0.080  | 画面解像度: 1024x768 |
 
-* 正確な測定には最低 800x650 の解像度が必要とされていることに注意 (低解像度のモノは要再測定)
+- 正確な測定には最低 800x650 の解像度が必要とされていることに注意 (低解像度のモノは要再測定)
 
 ## Graphics ベンチマーク
 ### [HTML5 Fish Bowl](https://testdrive-archive.azurewebsites.net/performance/fishbowl/)
@@ -224,27 +227,27 @@ Raspberry Pi 3 の Firefox 52 で実行したら結果のランキング表示�
 
 ## その他のベンチマーク (参考)
 
-* Basemark の Basemark Web 3.0: https://web.basemark.com/
-  * 老舗ベンチマーク企業の総合ベンチマークだが重すぎて組み込みテストには向かない
-* WebAudio Benchmark https://github.com/padenot/webaudio-benchmark
-  * Mozilla が自動テストで監視しているが WebAudio の処理速度は用途的に重要度が低いので計測不要
+- Basemark の Basemark Web 3.0: https://web.basemark.com/
+  - 老舗ベンチマーク企業の総合ベンチマークだが重すぎて組み込みテストには向かない
+- WebAudio Benchmark https://github.com/padenot/webaudio-benchmark
+  - Mozilla が自動テストで監視しているが WebAudio の処理速度は用途的に重要度が低いので計測不要
 
 ## HTML5test (参考)
-* [HTML5 test](http://html5test.com/)
-  * 各項目の結果まで保存するときは `Save Results` で表示される QR コードを読み取るなどして結果 URL を記録する
-  * 一般的な PC 版でのスコア例 (組み込みボードでは一部 API が動かなかったりするとスコアが低くなる):
-  * Firefox 60 = 497
-  * Firefox 52 = 474
-  * Firefox 45 = 456
-  * Firefox 40 = 429
-  * Chromium 60 = 523
-  * Chromium 50 = 489
-  * Chromium 40 = 456
-  * Edge 13 = 433
-  * Edge 12 = 377
-  * IE 11 = 312
-  * Safari 9.1 = 370
-  * Safari 9.0 = 360
+- [HTML5 test](http://html5test.com/)
+  - 各項目の結果まで保存するときは `Save Results` で表示される QR コードを読み取るなどして結果 URL を記録する
+  - 一般的な PC 版でのスコア例 (組み込みボードでは一部 API が動かなかったりするとスコアが低くなる):
+  - Firefox 60 = 497
+  - Firefox 52 = 474
+  - Firefox 45 = 456
+  - Firefox 40 = 429
+  - Chromium 60 = 523
+  - Chromium 50 = 489
+  - Chromium 40 = 456
+  - Edge 13 = 433
+  - Edge 12 = 377
+  - IE 11 = 312
+  - Safari 9.1 = 370
+  - Safari 9.0 = 360
 
 | Board                | Browser     | Result   | Note                 |
 | -------------------: | ----------: | -------: | -------------------: |
@@ -256,44 +259,48 @@ Raspberry Pi 3 の Firefox 52 で実行したら結果のランキング表示�
 
 測定環境についてのメモ
 
-* OS について
-  * Android などと明記されていないものはすべて Open Embedded の標準 BSP を利用
+- OS について
+  - Android などと明記されていないものはすべて Open Embedded の標準 BSP を利用
 
-* Dragon Board 410c
-  * 購入時初期の Android には Firefox 38 が同梱されている
-  * Chromium や Firefox のビルドをして動作可能
-* Raspberry Pi 3
-  * Raspbian 標準では Chromium が同梱されている
-  * `apt-get install firefox-esr` で Firefox ESR をインストールしたもの
-    * Firefox 52 時点では Compositing は Basic だし AzureCanvasAccelerated = 0, HW_COMPOSITING = blocked, OPENGL_COMPOSITING = unavailable となっているビルド (設定)
-* iWave RZ/G1M
-  * Firefox 52 201711 build, BSP2.0
-    * [Linux 4.4 の BSP 2.0 リリース](https://github.com/renesas-rz/meta-renesas/releases/tag/certified-linux-v2.0.0)向けの Firefox 52 をビルドしたモノ
-    * egl, openmax, webgl, canvas-gpu を有効化したビルド
-  * Firefox 52 201712 build, BSP2.0
-    * [Linux 4.4 の BSP 2.0 リリース](https://github.com/renesas-rz/meta-renesas/releases/tag/certified-linux-v2.0.0)向けの Firefox 52 をビルドしたモノ
-    * egl, openmax, webgl, canvas-gpu を有効化したビルド
-  * Firefox 60 (201810 build)
-    * [Firefox 60](https://github.com/webdino/meta-browser/tree/firefox-60esr) ([webdino/meta-browser:b4302ae403b7d6994a3ec1efab3728ffd462f9ef](https://github.com/webdino/meta-browser/commit/b4302ae403b7d6994a3ec1efab3728ffd462f9ef))をビルド
-    * egl, openmax, webgl, canvas-gpu を有効化
-* R-Car M3
-  * Firefox 60
-    * [Renesas-Yocto-v3.9.0](https://github.com/renesas-rcar/meta-renesas/releases/tag/Renesas-Yocto-v3.9.0)向けに[Firefox 60](https://github.com/webdino/meta-browser/tree/firefox-60esr) ([webdino/meta-browser:b4302ae403b7d6994a3ec1efab3728ffd462f9ef](https://github.com/webdino/meta-browser/commit/b4302ae403b7d6994a3ec1efab3728ffd462f9ef))をビルド
-    * egl, openmax, webgl, canvas-gpu を有効化
-    * Firefox 60時点では[IonMonkeyにaarch64対応が入っていない](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)ため、JavaScriptの実行は遅い
-* [R-Car E3 (Ebisu-4D)](https://elinux.org/R-Car/Boards/Ebisu)
-  * Firefox 60
-    * R-Car M3 のものに準じる。
-* RZ/G2E Reference board
-  * Firefox 60
-    * R-Car M3 のものに準じる。
+- Dragon Board 410c
+  - 購入時初期の Android には Firefox 38 が同梱されている
+  - Chromium や Firefox のビルドをして動作可能
+- Raspberry Pi 3
+  - Raspbian 標準では Chromium が同梱されている
+  - `apt-get install firefox-esr` で Firefox ESR をインストールしたもの
+    - Firefox 52 時点では Compositing は Basic だし AzureCanvasAccelerated = 0, HW_COMPOSITING = blocked, OPENGL_COMPOSITING = unavailable となっているビルド (設定)
+- [Rock Pi 4](https://wiki.radxa.com/Rockpi4)
+  - RK3399 搭載で低価格高性能な Raspberry Pi 互換ボード
+  - [Debian ARM64 4.4.154.c83 カスタムイメージ](https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases/tag/4.4.154.c83)
+  - Firefox ESR 60.7 - apt install で導入可能
+- iWave RZ/G1M
+  - Firefox 52 201711 build, BSP2.0
+    - [Linux 4.4 の BSP 2.0 リリース](https://github.com/renesas-rz/meta-renesas/releases/tag/certified-linux-v2.0.0)向けの Firefox 52 をビルドしたモノ
+    - egl, openmax, webgl, canvas-gpu を有効化したビルド
+  - Firefox 52 201712 build, BSP2.0
+    - [Linux 4.4 の BSP 2.0 リリース](https://github.com/renesas-rz/meta-renesas/releases/tag/certified-linux-v2.0.0)向けの Firefox 52 をビルドしたモノ
+    - egl, openmax, webgl, canvas-gpu を有効化したビルド
+  - Firefox 60 (201810 build)
+    - [Firefox 60](https://github.com/webdino/meta-browser/tree/firefox-60esr) ([webdino/meta-browser:b4302ae403b7d6994a3ec1efab3728ffd462f9ef](https://github.com/webdino/meta-browser/commit/b4302ae403b7d6994a3ec1efab3728ffd462f9ef))をビルド
+    - egl, openmax, webgl, canvas-gpu を有効化
+- R-Car M3
+  - Firefox 60
+    - [Renesas-Yocto-v3.9.0](https://github.com/renesas-rcar/meta-renesas/releases/tag/Renesas-Yocto-v3.9.0)向けに[Firefox 60](https://github.com/webdino/meta-browser/tree/firefox-60esr) ([webdino/meta-browser:b4302ae403b7d6994a3ec1efab3728ffd462f9ef](https://github.com/webdino/meta-browser/commit/b4302ae403b7d6994a3ec1efab3728ffd462f9ef))をビルド
+    - egl, openmax, webgl, canvas-gpu を有効化
+    - Firefox 60時点では[IonMonkeyにaarch64対応が入っていない](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)ため、JavaScriptの実行は遅い
+- [R-Car E3 (Ebisu-4D)](https://elinux.org/R-Car/Boards/Ebisu)
+  - Firefox 60
+    - R-Car M3 のものに準じる。
+- RZ/G2E Reference board
+  - Firefox 60
+    - R-Car M3 のものに準じる。
 
 ## 関連リンク
 
-* Mozilla が日々開発版ビルドで自動テストして結果を公開しているサイト (主に JS テスト用)
-  * https://arewefastyet.com/
-  * 自動テスト用のツール Raptor: https://wiki.mozilla.org/Performance_sheriffing/Raptor
-* Mozilla が自動テストしている Talos のテスト
-  * https://github.com/mozilla/gecko-dev/tree/master/testing/talos/talos/tests
-* WebKit のパフォーマンステスト
-  * https://svn.webkit.org/repository/webkit/trunk/PerformanceTests/ - Web でアクセス可能にコピー (2018/04 時点のコード): http://perftest.dynamis.jp/
+- Mozilla が日々開発版ビルドで自動テストして結果を公開しているサイト (主に JS テスト用)
+  - https://arewefastyet.com/
+  - 自動テスト用のツール Raptor: https://wiki.mozilla.org/Performance_sheriffing/Raptor
+- Mozilla が自動テストしている Talos のテスト
+  - https://github.com/mozilla/gecko-dev/tree/master/testing/talos/talos/tests
+- WebKit のパフォーマンステスト
+  - https://svn.webkit.org/repository/webkit/trunk/PerformanceTests/ - Web でアクセス可能にコピー (2018/04 時点のコード): http://perftest.dynamis.jp/
