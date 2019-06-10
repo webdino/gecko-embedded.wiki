@@ -63,7 +63,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] JavaScript Piano https://mrcoles.com/piano/
     - Audio タグで音出しするピアノ。pulseaudio 起動していないときは起動させてテストする: `systemctl --user start pulseaudio`
 - Video
-  - [ ] HTML5 tests - video https://www.quirksmode.org/html5/tests/video.html
+  - [ ] HTML5 vide test https://tekeye.uk/html/html5-video-test-page
     - H.264/MP4, WebM, Ogg/Theora の動画デコードの動作確認用ページ
   - [ ] HTML5 Video Destruction http://craftymind.com/factory/html5video/CanvasVideo.html
     - ビデオデコードして Canvas に描画させるデモ。動画をクリックしたらバラバラになりつつ再生されることを確認する
