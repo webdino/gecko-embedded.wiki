@@ -66,6 +66,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] HTML5 vide test https://tekeye.uk/html/html5-video-test-page
     - H.264/MP4, WebM, Ogg/Theora の各動画コーデックでの動作確認用ページ
     - もう一つ同じようなページ: http://demo.nimius.net/video_test/
+    - H.264 動画単体: https://gem-tanzanite.github.io/video/video_01.m4v
   - [ ] HTML5 Video Destruction http://craftymind.com/factory/html5video/CanvasVideo.html
     - ビデオデコードして Canvas に描画させるデモ。動画をクリックしたらバラバラになりつつ再生されることを確認する
 - Web Audio
