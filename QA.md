@@ -13,6 +13,15 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
 - [Reftest](https://web-platform-tests.org/writing-tests/reftests.html)
   - [TEST THE WEB FORWARD HOW TO WRITE A REFTEST](http://opensource.adobe.com/web-platform/presentations/testtwf-how-to-write-a-reftest/) - [japanese ver.](http://opensource.adobe.com/web-platform/presentations/testtwf-how-to-write-a-reftest-jp/)
 
+## Demos
+Gecko Embedded 向けに書かれている軽量な HTML コンテンツサンプル
+
+- [ ] GEM - Tanzanite https://gem-tanzanite.github.io/
+  - repo: https://github.com/gem-tanzanite
+- [ ] GEM - DOMBench https://webdino.github.io/GEM-DOMBench/
+  - repo: https://github.com/webdino/GEM-DOMBench
+  - 低性能・低解像度環境向け設定例 https://dombench-iwg22m.netlify.com/
+
 ## Test
 WPT を実行するのは時間が掛かるので、極めて簡易的・部分的なものではあるが、やらないよりはマシというレベルで。
 
