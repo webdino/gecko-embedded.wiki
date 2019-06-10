@@ -51,6 +51,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | -------------------: | ----------: | --------: | ---: |
 | Dragon Board 410c    | Firefox 45  | 13031.2ms |      |
 | Rock Pi 4B           | Firefox 60  | 48350.1ms | Debian (aarch64)       |
+| Rock Pi 4B           | Firefox 60  | 49275.8ms ±2.9% | Debian (aarch64), max cpu/gpu |
 | SABRE                | Firefox 45  | 16920.9ms |      |
 | SABRE                | Chromium 40 | 17495.6ms |      |
 | iWave RZ/G1M         | Firefox 52  | 7690.4ms  | 201711 build, BSP2.0 |
@@ -274,7 +275,7 @@ Raspberry Pi 3 の Firefox 52 で実行したら結果のランキング表示�
   - RK3399 搭載で低価格高性能な Raspberry Pi 互換ボード
   - [Debian aarch64 4.4.154.c83 カスタムイメージ](https://github.com/SX-GitHub/Debian-ARM64-RockPi4/releases/tag/4.4.154.c83)
   - Firefox ESR 60.7 - apt install で導入可能
-  - max cpu/gpu と書いているものは CPU/GPU governor を performance (動作周波数最大) に設定している状態での計測
+  - max cpu/gpu と書いているものは CPU/GPU governor を performance (動作周波数最大) に設定している状態での計測。GPU はすぐに最大周波数になる (特に 4core 側) が GPU 系のベンチは周波数が上がらないままのことがあり、governor 設定によってスコアが大きく変わる
 - iWave RZ/G1M
   - Firefox 52 201711 build, BSP2.0
     - [Linux 4.4 の BSP 2.0 リリース](https://github.com/renesas-rz/meta-renesas/releases/tag/certified-linux-v2.0.0)向けの Firefox 52 をビルドしたモノ
