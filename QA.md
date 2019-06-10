@@ -16,16 +16,16 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
 ## Demos
 Gecko Embedded 向けに書かれている比較的シンプル・軽量な HTML コンテンツサンプル
 
-- [ ] GEM - Tanzanite https://gem-tanzanite.github.io/
+- [ ] **[GEM - Tanzanite](https://gem-tanzanite.github.io/)**
   - repo: https://github.com/gem-tanzanite
-- [ ] GEM - DOMBench https://webdino.github.io/GEM-DOMBench/
+- [ ] [GEM - DOMBench](https://webdino.github.io/GEM-DOMBench/)
   - repo: https://github.com/webdino/GEM-DOMBench
-  - 低性能・低解像度環境向け設定例 https://dombench-iwg22m.netlify.com/
+  - 低性能・低解像度環境向けパラメータでのビルド例: https://dombench-iwg22m.netlify.com/
 
 ## Test
 WPT を実行するのは時間が掛かるので、極めて簡易的・部分的なものではあるが、やらないよりはマシというレベルで。
 
-- [ ] [HTML 5 TEST](https://html5test.com/)
+- [ ] **[HTML 5 TEST](https://html5test.com/)**
   - サポートしているべき項目がエラーになっていないか確認する
   - 正常ビルドと比べて点数が低くなっていないことで、簡易的な機能確認テストを行うのに使える
   - OS やブラウザバージョンによって点数も変わるし、このサイトのテスト内容自体も日々変わる
@@ -35,7 +35,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 一般的なウェブサイト、フレームワーク利用り例での表示確認以外に、GPU やハードウェアに依存する実装部分については個別のテストページでの挙動を目視で確認するためのサンプルページ集です。
 
 - CSS Transform/Animations
-  - [ ] Flux Slider http://www.joelambert.co.uk/flux/
+  - [ ] **Flux Slider http://www.joelambert.co.uk/flux/**
     - 2D Transitions, 3D Transitions の各ボタンを押して画像の切替が滑らかに行われるか確認する
 - Canvas
   - [ ] CanvasMark http://www.kevs3d.co.uk/dev/canvasmark/
@@ -93,7 +93,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - 動的Webコンテンツで伝統の水槽デモ WebGL 版。
   - [ ] WebGL Dynamic Cubemap http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html
     - 比較的ロードが短く WebGL を動かしている感じのするサンプル
-  - [ ] HelloRacer https://www.websocket.org/demos/racer/run/
+  - [ ] **HelloRacer https://www.websocket.org/demos/racer/run/**
     - レーシングカーをキーボード操作できるデモ。スマホからの操作機能は多分サーバダウンしていて使えない
   - [ ] BMW i8 https://playcanv.as/p/RqJJ9oU9/?overlay=false
     - HelloRacer より重たい。車を十字キーなどで走らせる様子を見せるデモ。車体のカラーリング変更も可能。
@@ -113,10 +113,10 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 
 - JS ベンチマーク
   - [ ] Octane 2.0 http://chromium.github.io/octane/
-  - [ ] Kraken http://krakenbenchmark.mozilla.org/
+  - [ ] **Kraken http://krakenbenchmark.mozilla.org/**
   - [ ] JetStream http://browserbench.org/JetStream/
 - Style/Layout ベンチマーク
-  - [ ] Style Bench http://perftest.dynamis.jp/StyleBench/
+  - [ ] **Style Bench http://perftest.dynamis.jp/StyleBench/**
 - Animation ベンチマーク
   - [ ] MotionMark 1.1 https://browserbench.org/MotionMark1.1/
     - [画面解像度に応じて 3 パターンのモードがある](https://browserbench.org/MotionMark/about.html)。画面が大きいと負荷が高すぎてまともに動かなくなることに注意。
