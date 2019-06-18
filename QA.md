@@ -56,7 +56,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - Vue
     - ...
   - Polymer
-    - [Polyme Shop Demo](https://shop.polymer-project.org/list/ladies_tshirts)
+    - [Polymer Shop Demo](https://shop.polymer-project.org/list/ladies_tshirts)
   - Oncen UI
     - [ ] 花王カタログ http://hkusu.github.io/gp-kao-catalog/
       - スマホ画面サイズぐらい向けの単純なカタログアプリサンプル
