@@ -69,10 +69,11 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] https://pankajladhar.github.io/GFontsSpace/
     - 複数のフォントで任意テキストを表示して比較確認できるサンプル React アプリ。`Write Something ...` と書かれているところに何か入力したら右の PROPETIES でフォントファミリー名を指定し、`+ Compare` ボタンで入力欄を追加してフォントの違いを確認する。
 - Audio
+  - pulseaudio を起動させてテストすること: `systemctl --user start pulseaudio`
   - [ ] HTML5 Audio Formats Test http://hpr.dogphilosophy.net/test/
     - Opus/WebM/Ogg/MP3/Wav など各形式の音声ファイルのテストページ
   - [ ] JavaScript Piano https://mrcoles.com/piano/
-    - Audio タグで音出しするピアノ。pulseaudio 起動していないときは起動させてテストする: `systemctl --user start pulseaudio`
+    - Audio タグで音出しするピアノ。
 - Video
   - [ ] HTML5 vide test https://tekeye.uk/html/html5-video-test-page
     - H.264/MP4, WebM, Ogg/Theora の各動画コーデックでの動作確認用ページ
