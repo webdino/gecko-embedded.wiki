@@ -70,8 +70,10 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - 複数のフォントで任意テキストを表示して比較確認できるサンプル React アプリ。`Write Something ...` と書かれているところに何か入力したら右の PROPETIES でフォントファミリー名を指定し、`+ Compare` ボタンで入力欄を追加してフォントの違いを確認する。
 - Audio
   - pulseaudio を起動させてテストすること: `systemctl --user start pulseaudio`
+    - デフォルトのデバイスを変更するにはpactlを使うなどする。詳細は [WPAテスト](https://github.com/webdino/meta-browser/wiki/Build-RZ-G2E#wpt-%E3%83%86%E3%82%B9%E3%83%88) のページを参照。
   - [ ] HTML5 Audio Formats Test http://hpr.dogphilosophy.net/test/
-    - Opus/WebM/Ogg/MP3/Wav など各形式の音声ファイルのテストページ
+    - Opus/WebM/Ogg/Wav など各形式の音声ファイルのテストページ
+      - MP3とCAF形式はサポートされていないため再生されない
   - [ ] JavaScript Piano https://mrcoles.com/piano/
     - Audio タグで音出しするピアノ。
 - Video
