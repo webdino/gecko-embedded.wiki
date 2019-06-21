@@ -66,6 +66,8 @@ Gecko 60 のみでの制限事項 (Gecko 68 で解消されるもの)
   - DRM 対応の CDM (Google WideVine など) が提供されていないので動作するかどうか未検証
 - [Gamepad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API)
   - 単にまだ実デバイスを RZ/G2 に接続して試してない。動作するはず。
+- [Geolocation API](https://developer.mozilla.org/ja/docs/Web/API/Geolocation/Using_geolocation)
+  - GPS や周囲の LTE 基地局や無線ネットワーク情報などから位置を取得する機能。必要な情報の得られるデバイスさえ接続すれば動作するはずだが未検証
 - [Orientation API](https://developer.mozilla.org/ja/docs/Web/API/Screen/orientation), event
   - 対応デバイスがないので未検証。
 - [Payment Request API](https://developer.mozilla.org/en-US/docs/Web/API/Payment_Request_API)
