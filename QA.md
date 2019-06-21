@@ -16,16 +16,16 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
 ## Demos
 Gecko Embedded 向けに書かれている比較的シンプル・軽量な HTML コンテンツサンプル
 
-- [ ] **[GEM - Tanzanite](https://gem-tanzanite.github.io/)**
+- [ ] ⭐️ [GEM - Tanzanite](https://gem-tanzanite.github.io/)
   - repo: https://github.com/gem-tanzanite
-- [ ] [GEM - DOMBench](https://webdino.github.io/GEM-DOMBench/)
+- [ ] ⭐️ [GEM - DOMBench](https://webdino.github.io/GEM-DOMBench/)
   - repo: https://github.com/webdino/GEM-DOMBench
   - 低性能・低解像度環境向けパラメータでのビルド例: https://dombench-iwg22m.netlify.com/
 
 ## Test
 WPT を実行するのは時間が掛かるので、極めて簡易的・部分的なものではあるが、やらないよりはマシというレベルで。
 
-- [ ] **[HTML 5 TEST](https://html5test.com/)**
+- [ ] ⭐️ [HTML 5 TEST](https://html5test.com/)
   - サポートしているべき項目がエラーになっていないか確認する
   - 正常ビルドと比べて点数が低くなっていないことで、簡易的な機能確認テストを行うのに使える
   - OS やブラウザバージョンによって点数も変わるし、このサイトのテスト内容自体も日々変わる
@@ -35,8 +35,10 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 一般的なウェブサイト、フレームワーク利用り例での表示確認以外に、GPU やハードウェアに依存する実装部分については個別のテストページでの挙動を目視で確認するためのサンプルページ集です。
 
 - CSS Transform/Animations
-  - [ ] **Flux Slider http://www.joelambert.co.uk/flux/**
+  - [ ] ⭐️ Flux Slider http://www.joelambert.co.uk/flux/
     - 2D Transitions, 3D Transitions の各ボタンを押して画像の切替が滑らかに行われるか確認する
+  - [ ] ⭐️ Red Queen's Race https://codepen.io/rachelnabors/full/PNGGaV
+    - Alice in Web Animation Land デモの一つ。クリックすると走る。連打して確認する。
 - Canvas
   - [ ] CanvasMark http://www.kevs3d.co.uk/dev/canvasmark/
     - 単なる Canvas 利用例として試す。30fps に落ちるまでオブジェクトを増やすテストなどがあるが最初から 30fps 未満なケースなどベンチとしては不適
