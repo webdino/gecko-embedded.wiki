@@ -95,6 +95,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] 双方向ビデオチャット https://appr.tc/r/rzg
     - 複数台または PC と同じ URL を開いてビデオチャットが出来るか (リアルタイムエンコード＆デコード＆通信のフル動作確認)
 - WebGL
+  - [ ] WebGL Report https://webglreport.com/?v=2
   - [ ] Basic 2D Animation Example https://codepen.io/dynamis/full/ydBjRV
   - [ ] WebGL Dynamic Cubemap http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html
     - 比較的ロードが短く WebGL を動かしている感じのするサンプル
