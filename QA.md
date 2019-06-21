@@ -63,8 +63,13 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - [ ] 花王カタログ http://hkusu.github.io/gp-kao-catalog/
       - スマホ画面サイズぐらい向けの単純なカタログアプリサンプル
 - Forms
-  - todo: フォーム動作確認用ページを追加
-    - フォームはネイティブウィジェット依存になる部分があるので実機環境のテストが必要
+  - HTML5 tests - inputs https://quirksmode.org/html5/inputs/
+    - https://quirksmode.org/html5/inputs/tests/inputs_text.html
+      - email, url にそれ以外の値を入れると検知されるか、submit をブロックされるか
+    - https://quirksmode.org/html5/inputs/tests/inputs_numbers.html
+      - 数字以外や範囲外の数値を入力して submit をブロックされるか
+    - https://quirksmode.org/html5/inputs/tests/inputs_attributes.html
+    - https://quirksmode.org/html5/inputs/tests/inputs_misc.html
 - Vertical Text
   - todo: 縦書きテストサンプルを追加
 - Web Fonts
@@ -73,13 +78,13 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 - Audio
   - pulseaudio を起動させてテストすること: `systemctl --user start pulseaudio`
     - デフォルトのデバイスを変更するにはpactlを使うなどする。詳細は [WPAテスト](https://github.com/webdino/meta-browser/wiki/Build-RZ-G2E#wpt-%E3%83%86%E3%82%B9%E3%83%88) のページを参照。
-  - [ ] HTML5 Audio Formats Test http://hpr.dogphilosophy.net/test/
+  - [ ] ⭐️ HTML5 Audio Formats Test http://hpr.dogphilosophy.net/test/
     - Opus/WebM/Ogg/Wav など各形式の音声ファイルのテストページ
       - MP3とCAF形式はサポートされていないため再生されない
   - [ ] JavaScript Piano https://mrcoles.com/piano/
     - Audio タグで音出しするピアノ。
 - Video
-  - [ ] HTML5 vide test https://tekeye.uk/html/html5-video-test-page
+  - [ ] ⭐️ HTML5 video test https://tekeye.uk/html/html5-video-test-page
     - H.264/MP4, WebM, Ogg/Theora の各動画コーデックでの動作確認用ページ
     - もう一つ同じようなページ: http://demo.nimius.net/video_test/
       - MPEG4 (test.avi) は Firefox や一般のブラウザでサポートされる形式ではないので無視
@@ -90,18 +95,18 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] Web Audio API samples https://webaudioapi.com/samples/
     - WebAudio API のシンプルなサンプル集。WebRTC のマイク入力との組み合わせなどもあり
 - WebRTC
-  - [ ] getUserMedia Test Page https://mozilla.github.io/webrtc-landing/gum_test.html
+  - [ ] ⭐️ getUserMedia Test Page https://mozilla.github.io/webrtc-landing/gum_test.html
     - USB カメラからの入力が得られるかどうか (だけの) 確認
   - [ ] getUserMedia + CSS filters https://webrtc.github.io/samples/src/content/getusermedia/filter/
     - USB カメラから得た入力を取得して加工する処理まで確認
   - [ ] 双方向ビデオチャット https://appr.tc/r/rzg
     - 複数台または PC と同じ URL を開いてビデオチャットが出来るか (リアルタイムエンコード＆デコード＆通信のフル動作確認)
 - WebGL
-  - [ ] WebGL Report https://webglreport.com/?v=2
+  - [ ] ⭐️ WebGL Report https://webglreport.com/
   - [ ] Basic 2D Animation Example https://codepen.io/dynamis/full/ydBjRV
   - [ ] WebGL Dynamic Cubemap http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html
     - 比較的ロードが短く WebGL を動かしている感じのするサンプル
-  - [ ] **HelloRacer https://www.websocket.org/demos/racer/run/**
+  - [ ] ⭐️ HelloRacer https://www.websocket.org/demos/racer/run/
     - レーシングカーをキーボード操作できるデモ。スマホからの操作機能は多分サーバダウンしていて使えない
   - [ ] BMW i8 https://playcanv.as/p/RqJJ9oU9/?overlay=false
     - HelloRacer より重たい。車を十字キーなどで走らせる様子を見せるデモ。車体のカラーリング変更も可能。
@@ -120,15 +125,15 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 折角実行したらスコアは [ベンチマークページ](https://github.com/webdino/gecko-embedded/wiki/Benchmark) に記録しておく。
 
 - JS ベンチマーク
-  - [ ] Octane 2.0 http://chromium.github.io/octane/
-  - [ ] **Kraken http://krakenbenchmark.mozilla.org/**
+  - [ ] ⭐️ Octane 2.0 http://chromium.github.io/octane/
+  - [ ] ⭐️ Kraken http://krakenbenchmark.mozilla.org/
   - [ ] JetStream http://browserbench.org/JetStream/
 - Style/Layout ベンチマーク
-  - [ ] **Style Bench http://perftest.dynamis.jp/StyleBench/**
+  - [ ] ⭐️ Style Bench http://perftest.dynamis.jp/StyleBench/
 - Animation ベンチマーク
   - [ ] MotionMark 1.1 https://browserbench.org/MotionMark1.1/
     - [画面解像度に応じて 3 パターンのモードがある](https://browserbench.org/MotionMark/about.html)。画面が大きいと負荷が高すぎてまともに動かなくなることに注意。
-- Graphics ベンチマーク (WebGL 必須)
-  - [ ] WebGL Aquarium http://webglsamples.org/aquarium/aquarium.html
+- WebGL ベンチマーク
+  - [ ] ⭐️ WebGL Aquarium http://webglsamples.org/aquarium/aquarium.html
     - 動的Webコンテンツで伝統の水槽デモ WebGL 版。
   - [ ] Fish Bowl https://testdrive-archive.azurewebsites.net/performance/fishbowl/
