@@ -1,9 +1,82 @@
 # 制限事項
-Gecko Embedded で移植・サポートしているビルドの主な制限事項についてメモするページです。
+Gecko Embedded で移植・サポートしているビルドの主な制限事項をまとめています。
 
 ## Renesas RZ/G2
-RZ/G2 での制限事項については issue でまとめている途中です:
-https://github.com/webdino/gecko-embedded/issues/77
+### Gecko 60/68 共通の制限事項
+Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
 
-## Renesas RZ/G1
-...todo...
+- H.264 ハードウェアデコード未対応
+  - https://github.com/webdino/gecko-embedded/issues/74
+  - 近日解決予定
+- マウスカーソルアイコンが適切に変化しない [issue #79](https://github.com/webdino/gecko-embedded/issues/79)
+- ウィンドウ動作が不安定 (フルスクリーン固定) [issue #72](https://github.com/webdino/gecko-embedded/issues/72)
+  - ウィンドウサイズの変更やマルチウィンドウで動作するコンテンツに対応できない
+- フル画面固定時にはピッカー系フォーム機能が使えない [issue #78](https://github.com/webdino/gecko-embedded/issues/78)
+  - 正常動作はするがピッカーで開いたウィンドウを閉じずにブラウザにフォーカスを移すとピッカーが操作不能になる
+  - 特にファイルピッカーはモーダル処理であるため一切の操作ができなくなる
+- Firefox ビルドではブラウザ UI 部分を操作すると不安定
+  - フルスクリーンでもロケーションバーなどの操作時にクラッシュしやすい
+  - Firefox ビルドのままでは使い物にならない
+- WebGL2 非対応 [issue #81](https://github.com/webdino/gecko-embedded/issues/81)
+  - GPU は OpenGL ES3 に対応しているが Gecko では WebGL 2 が有効化されない
+  - ドライバーの制約か単にブラックリスト入りしてるからか未確認
+- Notification API 非対応
+  - Gecko エンジンだけでなく通知を受けて表示するデスクトップ側の実装が必要
+- Push 通知非対応
+  - API サポートは設定でオンに出来てもバックエンドの実装が必要
+
+
+### Gecko 60 限定の制限事項
+Gecko 60 のみでの制限事項 (Gecko 68 で解消されるもの) 
+
+- ARM64 サポートが不完全 (性能面の制約)
+  - IonMonkey (最適化 JIT エンジン) を有効化できない
+    - 実アプリへの影響はそこまでではないが JS ベンチマークの数値は顕著に低くなる
+  - WebAssembly が利用できない
+- e10s (コンテンツのマルチプロセスウィンドウ) 非対応 (性能面の制約)
+  - APZ (Async Pan-Zoom) に非対応
+- WebRender 非対応 (性能面の制約)
+  - 設定変更しても WebRender を有効化できない
+  - Gecko 67 で正式サポートされる機能であり Gecko 60 での対応予定無し
+
+以下の機能については動作するが、デフォルトの BSP とデフォルト設定では使えない
+
+- 音声
+  - 音声を出すにはカーネルの設定変更が必要
+- WebRTC
+  - 現状デフォルトの BSP に UVC モジュールが入っていないが入れれば動作する [issue #76](https://github.com/webdino/gecko-embedded/issues/76)
+- Service Worker は ESR 60 で[デフォルトオフ](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/)
+  - まだ実装としようが安定しておらず ESR ではオフとされていた機能
+  - dom.serviceWorkers.enabled = true にするとある程度使える
+
+
+### Gecko 68 限定の制限事項 (WIP)
+- about:support ページがクラッシュして表示できない https://github.com/webdino/gecko-embedded/issues/70#issuecomment-498897534
+  - 近日解決する？ https://bugzilla.mozilla.org/show_bug.cgi?id=1548911
+
+
+
+
+## 未検証 API
+開発ボードがサポートするハードウェア、BSP でサポートするモジュールなどの制約などがあり、実機での動作が未検証 (動作しないと分かっているものではない) な API については次の通りです
+
+- [Ambient Light Events](https://developer.mozilla.org/en-US/docs/Web/API/Ambient_Light_Events)
+  - Gecko 62 からサポートする機能だが、光センサー搭載デバイス＆OS 側の API 実装がある環境がないため未検証
+- [Encrypted Media Extension API](https://developer.mozilla.org/en-US/docs/Web/API/Encrypted_Media_Extensions_API)
+  - DRM 対応の CDM (Google WideVine など) が提供されていないので動作するかどうか未検証
+- [Gamepad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API)
+  - 単にまだ実デバイスを RZ/G2 に接続して試してない。動作するはず。
+- [Orientation API](https://developer.mozilla.org/ja/docs/Web/API/Screen/orientation), event
+  - 対応デバイスがないので未検証。
+- [Payment Request API](https://developer.mozilla.org/en-US/docs/Web/API/Payment_Request_API)
+  - 課金や認証周りは想定用途外で未検証。
+- [Presentation API](https://developer.mozilla.org/en-US/docs/Web/API/Presentation_API)
+  - 別画面の操作は想定していないためテストしていない。動いても不思議ではない。
+- [Resource Timing API](https://developer.mozilla.org/en-US/docs/Web/API/Resource_Timing_API)
+  - 動作するハズだが時刻の精度については未検証 (精度を保証しない API なので API 対応自体はしていると言える)
+- [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API)
+  - バイブレーター搭載端末がないので未確認、サポート予定無し
+- [Web Authn](https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API)
+  - Gekco 60 から USB U2F Token のサポートが入ってるはずだが未検証
+- WebVR
+  - RZ/G の BSP でサポートしている VR デバイスがない (あれば動く可能性はある)
