@@ -29,7 +29,9 @@
 #### CSS Transitions & Animations
 組込機器で使われるアニメーション処理で一番大事になる技術。GPU アクセラレーション (特に Composition) の効果が特に大きく表れる。
 
-- **[Pure CSS Slides](http://ondras.zarovi.cz/demos/nojs/)**
+- [ ] ⭐️ Original Hover Effects https://tympanus.net/Tutorials/OriginalHoverEffects
+  - CSS Transitions/Animations で軽量なホバーアニメーション例
+- ⭐️ [Pure CSS Slides](http://ondras.zarovi.cz/demos/nojs/)
   - 回転や平行移動を見やすい形で使っているので比較用に便利
   - [:target 疑似クラス](https://developer.mozilla.org/ja/docs/Web/CSS/:target) を使ってクリックすると #anchor が切り替わり適用対象のスタイルが変化し各要素 (ページ) の Transition が発生するようにしている (ついでに :hover とかも)
 - [WWDC 2015 Logo](https://cssanimation.rocks/demo/wwdc15/)
@@ -39,7 +41,6 @@
   - ref: http://dbaron.org/log/20150916-compositor-animations
 - [Dozing Bird](http://codepen.io/pmk/full/ByXOOq)
 - [Swiper](http://idangero.us/swiper/demos/)
-- [Star Wars: The Force Awakens in CSS](http://codepen.io/donovanh/full/pJzwEw/)
 
 #### CSS 3D Transform
 - [Flux Slider](http://www.joelambert.co.uk/flux/)
