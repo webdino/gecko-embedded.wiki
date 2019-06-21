@@ -1,4 +1,5 @@
 ## HTML のサンプルコンテンツリンク集
+動作検証にも使う API 動作確認的なコンテンツは [QA ページ](QA) を参照
 
 ### サンプルコンテンツ
 - **[Tanzanite](https://gem-tanzanite.github.io/)**
