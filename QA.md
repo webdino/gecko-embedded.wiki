@@ -37,7 +37,9 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 - CSS Transform/Animations
   - [ ] ⭐️ Flux Slider http://www.joelambert.co.uk/flux/
     - 2D Transitions, 3D Transitions の各ボタンを押して画像の切替が滑らかに行われるか確認する
-  - [ ] ⭐️ Red Queen's Race https://codepen.io/rachelnabors/full/PNGGaV
+  - [ ] ⭐️ Original Hover Effects https://tympanus.net/Tutorials/OriginalHoverEffects
+    - CSS Transitions/Animations で軽量なホバーアニメーション例
+  - [ ] Red Queen's Race https://codepen.io/rachelnabors/full/PNGGaV
     - Alice in Web Animation Land デモの一つ。クリックすると走る。連打して確認する。
 - Canvas
   - [ ] CanvasMark http://www.kevs3d.co.uk/dev/canvasmark/
