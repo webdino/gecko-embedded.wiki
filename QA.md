@@ -37,12 +37,10 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 - CSS Transform/Animations
   - [ ] ⭐️ Flux Slider http://www.joelambert.co.uk/flux/
     - 2D Transitions, 3D Transitions の各ボタンを押して画像の切替が滑らかに行われるか確認する
-  - [ ] Cool Layout with Complex Chainable Animation https://codepen.io/suez/full/AXQaEg
-    - メニュー遷移のアニメーション例
   - [ ] ⭐️ Original Hover Effects https://tympanus.net/Tutorials/OriginalHoverEffects
     - CSS Transitions/Animations で軽量なホバーアニメーション例
-  - [ ] Red Queen's Race https://codepen.io/rachelnabors/full/PNGGaV
-    - Alice in Web Animation Land デモの一つ。クリックすると走る。連打して確認する。
+  - [ ] Cool Layout with Complex Chainable Animation https://codepen.io/suez/full/AXQaEg
+    - メニュー遷移のアニメーション例だが画面が大きいと少し重たい
 - Canvas
   - [ ] CanvasMark http://www.kevs3d.co.uk/dev/canvasmark/
     - 単なる Canvas 利用例として試す。30fps に落ちるまでオブジェクトを増やすテストなどがあるが最初から 30fps 未満なケースなどベンチとしては不適
