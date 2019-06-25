@@ -5,7 +5,7 @@ Gecko Embedded で移植・サポートしているビルドの主な制限事�
 ### Gecko 60/68 共通の制限事項
 Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
 
-- H.264 ハードウェアデコード未対応 [issue #74](https://github.com/webdino/gecko-embedded/issues/74)
+- H.264 ハードウェアデコード未対応 [issue #58](https://github.com/webdino/gecko-embedded/issues/58)
   - 近日解決予定
 - マウスカーソルアイコンが適切に変化しない [issue #79](https://github.com/webdino/gecko-embedded/issues/79)
 - ウィンドウ動作が不安定 (フルスクリーン固定) [issue #72](https://github.com/webdino/gecko-embedded/issues/72)
