@@ -41,7 +41,7 @@ Renesas RZ/G2 上の Gecko 60 に限った制限事項 (Gecko 68 で解消され
   - Gecko 68 対応優先で保留中
 - Service Worker は ESR 60 で[デフォルトオフ](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/)
   - dom.serviceWorkers.enabled = true にすると Firefox 60 相当の実装で動作します
-  - まだ実装と仕様が安定していない段階で ESR ビルドではオフとされた機能であるため利用を推奨は出来ない
+  - まだ仕様と実装が安定していない段階で ESR ビルドではオフとされた機能であるため利用するならその後の仕様・実装の変更を把握しながら利用してください
 
 
 ### Gecko 68 限定の制限事項
