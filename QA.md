@@ -94,7 +94,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] Shaka Player Demo (Angle One) https://shaka-player-demo.appspot.com/demo/#asset=https://storage.googleapis.com/shaka-demo-assets/angel-one/dash.mpd
     - DASH 動画ストリーミング (Shaka Player) のサンプル (WebM/MP4)
   - [ ] video.js example https://jsbin.com/gejugat/edit?output
-    - Video.js の [HLS 動画ストリーミング](https://github.com/videojs/http-streaming) サンプル (MP4)。
+    - Video.js の [HLS 動画ストリーミング](https://github.com/videojs/http-streaming) サンプル。他には [Akamai のテスト](https://players.akamai.com/hls/) もあるがいずれも MP4 のみ。
 - Web Audio
   - [ ] Web Audio API samples https://webaudioapi.com/samples/
     - WebAudio API のシンプルなサンプル集。WebRTC のマイク入力との組み合わせなどもあり
