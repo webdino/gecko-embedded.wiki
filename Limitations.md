@@ -35,7 +35,7 @@ Renesas RZ/G2 上の Gecko 60 に限った制限事項 (Gecko 68 で解消され
 - e10s (コンテンツのマルチプロセスウィンドウ) 非対応 (性能面の制約)
   - APZ (Async Pan-Zoom) に非対応
 - WebRender 非対応 (性能面の制約)
-  - 設定変更しても WebRender を有効化できない
+  - Gecko 60 ではデフォルトオフだが例え設定変更しても WebRender を有効化できない
   - Gecko 67 で正式サポートされる機能であり Gecko 60 での対応予定無し
 - 最新セキュリティアップデート対応にはパッチの修正が必要 [issue #69](https://github.com/webdino/gecko-embedded/issues/69)
   - Gecko 68 対応優先で保留中
