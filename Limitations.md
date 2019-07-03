@@ -26,7 +26,7 @@ Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
 
 
 ### Gecko 60 限定の制限事項
-Gecko 60 のみでの制限事項 (Gecko 68 で解消されるもの) 
+Renesas RZ/G2 上の Gecko 60 に限った制限事項 (Gecko 68 で解消されるもの) 
 
 - ARM64 サポートが不完全 (性能面の制約)
   - IonMonkey (最適化 JIT エンジン) を有効化できない
@@ -37,7 +37,17 @@ Gecko 60 のみでの制限事項 (Gecko 68 で解消されるもの)
 - WebRender 非対応 (性能面の制約)
   - 設定変更しても WebRender を有効化できない
   - Gecko 67 で正式サポートされる機能であり Gecko 60 での対応予定無し
+- 最新セキュリティアップデート対応にはパッチの修正が必要 [issue #69](https://github.com/webdino/gecko-embedded/issues/69)
+  - Gecko 68 対応優先で保留中
 
+### Gecko 68 限定の制限事項
+Renesas RZ/G2 上の Gecko 68 に限った制限事項
+
+- about:support ページがクラッシュして表示できない https://github.com/webdino/gecko-embedded/issues/70#issuecomment-498897534
+  - 近日解決する？ https://bugzilla.mozilla.org/show_bug.cgi?id=1548911
+
+
+### デフォルト BSP で動作しない機能
 以下の機能については動作するが、デフォルトの BSP とデフォルト設定では使えない
 
 - 音声
@@ -47,13 +57,6 @@ Gecko 60 のみでの制限事項 (Gecko 68 で解消されるもの)
 - Service Worker は ESR 60 で[デフォルトオフ](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/)
   - まだ実装としようが安定しておらず ESR ではオフとされていた機能
   - dom.serviceWorkers.enabled = true にするとある程度使える
-
-
-### Gecko 68 限定の制限事項 (WIP)
-- about:support ページがクラッシュして表示できない https://github.com/webdino/gecko-embedded/issues/70#issuecomment-498897534
-  - 近日解決する？ https://bugzilla.mozilla.org/show_bug.cgi?id=1548911
-
-
 
 
 ## 未検証 API
