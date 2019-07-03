@@ -91,6 +91,8 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - H.264 動画単体: https://gem-tanzanite.github.io/video/video_01.m4v
   - [ ] HTML5 Video Destruction http://craftymind.com/factory/html5video/CanvasVideo.html
     - ビデオデコードして Canvas に描画させるデモ。動画をクリックしたらバラバラになりつつ再生されることを確認する
+  - [ ] video.js example https://jsbin.com/gejugat/edit?output
+    - HLS を MSE を用いて再生する [video.js/http-streaming](https://github.com/videojs/http-streaming) のサンプル。
 - Web Audio
   - [ ] Web Audio API samples https://webaudioapi.com/samples/
     - WebAudio API のシンプルなサンプル集。WebRTC のマイク入力との組み合わせなどもあり
