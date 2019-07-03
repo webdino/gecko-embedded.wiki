@@ -93,8 +93,12 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - ビデオデコードして Canvas に描画させるデモ。動画をクリックしたらバラバラになりつつ再生されることを確認する
   - [ ] Shaka Player Demo (Angle One) https://shaka-player-demo.appspot.com/demo/#asset=https://storage.googleapis.com/shaka-demo-assets/angel-one/dash.mpd
     - DASH 動画ストリーミング (Shaka Player) のサンプル (WebM/MP4)
-  - [ ] video.js example https://jsbin.com/gejugat/edit?output
-    - Video.js の [HLS 動画ストリーミング](https://github.com/videojs/http-streaming) サンプル。他には [Akamai のテスト](https://players.akamai.com/hls/) もあるがいずれも MP4 のみ。
+  - [ ] MPEG-DASH Media Source demo http://dash-mse-test.appspot.com/dash-player.html
+    - YouTube が初期に作ったデモ。 feelings vp9 であれば H.264 再生非対応でもテスト可能。
+  - [ ] Dash.js Test with WebM video https://codepen.io/dynamis/full/EBLBWG
+    - Dash.js で YouTube の [sample media](http://dash-mse-test.appspot.com/media.html) にある VP9 動画を再生する
+  - Akamai の hls.js テスト https://players.akamai.com/hls/
+    - H.264 対応が必要なので注意
 - Web Audio
   - [ ] Web Audio API samples https://webaudioapi.com/samples/
     - WebAudio API のシンプルなサンプル集。WebRTC のマイク入力との組み合わせなどもあり
