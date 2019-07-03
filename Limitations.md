@@ -7,6 +7,8 @@ Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
 
 - H.264 ハードウェアデコード未対応 [issue #58](https://github.com/webdino/gecko-embedded/issues/58)
   - 近日解決予定
+- MSE による動画ストリーミング再生に未対応 [issue #87](https://github.com/webdino/gecko-embedded/issues/87)
+  - 調査、対応を検討中
 - マウスカーソルアイコンが適切に変化しない [issue #79](https://github.com/webdino/gecko-embedded/issues/79)
 - ウィンドウ動作が不安定 (フルスクリーン固定) [issue #72](https://github.com/webdino/gecko-embedded/issues/72)
   - ウィンドウサイズの変更やマルチウィンドウで動作するコンテンツに対応できない
