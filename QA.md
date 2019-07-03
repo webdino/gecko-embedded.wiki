@@ -91,8 +91,10 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - H.264 動画単体: https://gem-tanzanite.github.io/video/video_01.m4v
   - [ ] HTML5 Video Destruction http://craftymind.com/factory/html5video/CanvasVideo.html
     - ビデオデコードして Canvas に描画させるデモ。動画をクリックしたらバラバラになりつつ再生されることを確認する
+  - [ ] Shaka Player Demo (Angle One) https://shaka-player-demo.appspot.com/demo/#asset=https://storage.googleapis.com/shaka-demo-assets/angel-one/dash.mpd
+    - DASH 動画ストリーミング (Shaka Player) のサンプル (WebM/MP4)
   - [ ] video.js example https://jsbin.com/gejugat/edit?output
-    - HLS を MSE を用いて再生する [video.js/http-streaming](https://github.com/videojs/http-streaming) のサンプル。
+    - Video.js の [HLS 動画ストリーミング](https://github.com/videojs/http-streaming) サンプル (MP4)。
 - Web Audio
   - [ ] Web Audio API samples https://webaudioapi.com/samples/
     - WebAudio API のシンプルなサンプル集。WebRTC のマイク入力との組み合わせなどもあり
