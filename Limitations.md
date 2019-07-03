@@ -39,6 +39,10 @@ Renesas RZ/G2 上の Gecko 60 に限った制限事項 (Gecko 68 で解消され
   - Gecko 67 で正式サポートされる機能であり Gecko 60 での対応予定無し
 - 最新セキュリティアップデート対応にはパッチの修正が必要 [issue #69](https://github.com/webdino/gecko-embedded/issues/69)
   - Gecko 68 対応優先で保留中
+- Service Worker は ESR 60 で[デフォルトオフ](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/)
+  - dom.serviceWorkers.enabled = true にすると Firefox 60 相当の実装で動作します
+  - まだ実装と仕様が安定していない段階で ESR ビルドではオフとされた機能であるため利用を推奨は出来ない
+
 
 ### Gecko 68 限定の制限事項
 Renesas RZ/G2 上の Gecko 68 に限った制限事項
@@ -54,9 +58,6 @@ Renesas RZ/G2 上の Gecko 68 に限った制限事項
   - 音声を出すにはカーネルの設定変更が必要
 - WebRTC
   - 現状デフォルトの BSP に UVC モジュールが入っていないが入れれば動作する [issue #76](https://github.com/webdino/gecko-embedded/issues/76)
-- Service Worker は ESR 60 で[デフォルトオフ](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/)
-  - まだ実装としようが安定しておらず ESR ではオフとされていた機能
-  - dom.serviceWorkers.enabled = true にするとある程度使える
 
 
 ## 未検証 API
