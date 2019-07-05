@@ -13,6 +13,8 @@ WPT には主に TestHarness.js test と RefTest のテストがあり (他に�
 - [Reftest](https://web-platform-tests.org/writing-tests/reftests.html)
   - [TEST THE WEB FORWARD HOW TO WRITE A REFTEST](http://opensource.adobe.com/web-platform/presentations/testtwf-how-to-write-a-reftest/) - [japanese ver.](http://opensource.adobe.com/web-platform/presentations/testtwf-how-to-write-a-reftest-jp/)
 
+手動で単発実行するのであれば http://w3c-test.org/ 配下のファイルを開けばよい
+
 ## Demos
 Gecko Embedded 向けに書かれている比較的シンプル・軽量な HTML コンテンツサンプル
 
