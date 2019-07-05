@@ -118,6 +118,31 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - [ESR では無効化されており](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/) about:config で `dom.serviceWorkers.enabled` をオンにすると (ある程度) 使える
     - インストール済み Service Worker の確認・管理は about:debugging にて
 
+## ハードウェア連携テスト
+
+- タッチパネル
+  - [ ] WPT - touch events http://w3c-test.org/touch-events/
+- Web Audio
+  - [ ] Web Audio API samples https://webaudioapi.com/samples/
+    - WebAudio API のシンプルなサンプル集。WebRTC のマイク入力との組み合わせなどもあり
+- WebRTC
+  - [ ] ⭐️ getUserMedia Test Page https://mozilla.github.io/webrtc-landing/gum_test.html
+    - USB カメラからの入力が得られるかどうか (だけの) 確認
+  - [ ] ⭐️ Media Devices test https://media-example.kou029w.now.sh/
+    - カメラデバイスを JS から指定して USB カメラを使用する確認
+  - [ ] getUserMedia + CSS filters https://webrtc.github.io/samples/src/content/getusermedia/filter/
+    - USB カメラから得た入力を取得して加工する処理まで確認
+  - [ ] 双方向ビデオチャット https://appr.tc/r/rzg
+    - 複数台または PC と同じ URL を開いてビデオチャットが出来るか (リアルタイムエンコード＆デコード＆通信のフル動作確認)
+- GamePad
+  - ...
+- Geolocation API
+  - 位置情報の推定に使えるハードウェアが必要
+- Orientation API
+  - 画面または端末の向きを検知出来るデバイスが必要
+- WebAuthn
+  - Ubikey などが使えるのであればテスト可能か
+
 ## 負荷試験 (安定性と性能確認用)
 重たいページで警告を出して JS 実行を中断させてしまう `dom.max_script_run_time` pref を変更してから実行すること。
 折角実行したらスコアは [ベンチマークページ](https://github.com/webdino/gecko-embedded/wiki/Benchmark) に記録しておく。
@@ -135,22 +160,3 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] ⭐️ WebGL Aquarium http://webglsamples.org/aquarium/aquarium.html
     - 動的Webコンテンツで伝統の水槽デモ WebGL 版。
   - [ ] Fish Bowl https://testdrive-archive.azurewebsites.net/performance/fishbowl/
-
-## ハードウェア連携テスト
-
-- タッチパネル
-  - [ ] WPT - touch events http://w3c-test.org/touch-events/
-- Web Audio
-  - [ ] Web Audio API samples https://webaudioapi.com/samples/
-    - WebAudio API のシンプルなサンプル集。WebRTC のマイク入力との組み合わせなどもあり
-- WebRTC
-  - [ ] ⭐️ getUserMedia Test Page https://mozilla.github.io/webrtc-landing/gum_test.html
-    - USB カメラからの入力が得られるかどうか (だけの) 確認
-  - [ ] ⭐️ Media Devices test https://media-example.kou029w.now.sh/
-    - カメラデバイスを JS から指定して USB カメラを使用する確認
-  - [ ] getUserMedia + CSS filters https://webrtc.github.io/samples/src/content/getusermedia/filter/
-    - USB カメラから得た入力を取得して加工する処理まで確認
-  - [ ] 双方向ビデオチャット https://appr.tc/r/rzg
-    - 複数台または PC と同じ URL を開いてビデオチャットが出来るか (リアルタイムエンコード＆デコード＆通信のフル動作確認)
-- ゲームパッド
-  - ...
