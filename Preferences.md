@@ -50,6 +50,7 @@ Servo から移植したスタイルエンジン Stylo の有効・無効の設�
 * dom.w3c_touch_events.enabled
   * 標準のタッチイベントに対して無効 (0)、有効 (1)、自動検出 (2) を指定でき、既定値は自動検出 (2)
   * Gecko on RZ/G では[強制有効化のための設定位置 (3) も追加定義しています](https://github.com/webdino/meta-browser/blob/firefox-60esr/recipes-browser/firefox/firefox/fixes/0001-Add-a-preference-to-force-enable-touch-events-withou.patch)
+  * ref: [Touch support in APZ on desktop platforms](https://bugzilla.mozilla.org/show_bug.cgi?id=1180706)
 
 ## SpiderMonkey の動作設定
 
