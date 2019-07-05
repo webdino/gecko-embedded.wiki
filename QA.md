@@ -119,6 +119,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - インストール済み Service Worker の確認・管理は about:debugging にて
 
 ## ハードウェア連携テスト
+テスト・検証にハードウェアが必要な機能や API です。
 
 - タッチパネル
   - [ ] WPT - touch events http://w3c-test.org/touch-events/
