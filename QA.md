@@ -99,18 +99,6 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - DASH 動画ストリーミング (Shaka Player) のサンプル (WebM/MP4)
   - [ ] Akamai の hls.js テスト https://players.akamai.com/hls/
     - 用意されているプレイリストは VP9 ではないことに注意。VP9 のプレイリストは Stream (URL) 入力欄に `https://yt-dash-mse-test.commondatastorage.googleapis.com/media/feelings_vp9-20130806-manifest.mpd` などを指定して Load すればテスト可能
-- Web Audio
-  - [ ] Web Audio API samples https://webaudioapi.com/samples/
-    - WebAudio API のシンプルなサンプル集。WebRTC のマイク入力との組み合わせなどもあり
-- WebRTC
-  - [ ] ⭐️ getUserMedia Test Page https://mozilla.github.io/webrtc-landing/gum_test.html
-    - USB カメラからの入力が得られるかどうか (だけの) 確認
-  - [ ] ⭐️ Media Devices test https://media-example.kou029w.now.sh/
-    - カメラデバイスを JS から指定して USB カメラを使用する確認
-  - [ ] getUserMedia + CSS filters https://webrtc.github.io/samples/src/content/getusermedia/filter/
-    - USB カメラから得た入力を取得して加工する処理まで確認
-  - [ ] 双方向ビデオチャット https://appr.tc/r/rzg
-    - 複数台または PC と同じ URL を開いてビデオチャットが出来るか (リアルタイムエンコード＆デコード＆通信のフル動作確認)
 - WebGL
   - [ ] ⭐️ WebGL Report https://webglreport.com/
   - [ ] Basic 2D Animation Example https://codepen.io/dynamis/full/ydBjRV
@@ -147,3 +135,22 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] ⭐️ WebGL Aquarium http://webglsamples.org/aquarium/aquarium.html
     - 動的Webコンテンツで伝統の水槽デモ WebGL 版。
   - [ ] Fish Bowl https://testdrive-archive.azurewebsites.net/performance/fishbowl/
+
+## ハードウェア連携テスト
+
+- タッチパネル
+  - [ ] WPT - touch events http://w3c-test.org/touch-events/
+- Web Audio
+  - [ ] Web Audio API samples https://webaudioapi.com/samples/
+    - WebAudio API のシンプルなサンプル集。WebRTC のマイク入力との組み合わせなどもあり
+- WebRTC
+  - [ ] ⭐️ getUserMedia Test Page https://mozilla.github.io/webrtc-landing/gum_test.html
+    - USB カメラからの入力が得られるかどうか (だけの) 確認
+  - [ ] ⭐️ Media Devices test https://media-example.kou029w.now.sh/
+    - カメラデバイスを JS から指定して USB カメラを使用する確認
+  - [ ] getUserMedia + CSS filters https://webrtc.github.io/samples/src/content/getusermedia/filter/
+    - USB カメラから得た入力を取得して加工する処理まで確認
+  - [ ] 双方向ビデオチャット https://appr.tc/r/rzg
+    - 複数台または PC と同じ URL を開いてビデオチャットが出来るか (リアルタイムエンコード＆デコード＆通信のフル動作確認)
+- ゲームパッド
+  - ...
