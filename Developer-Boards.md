@@ -196,8 +196,8 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
 - [RZ/G2M](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rz/rzg/rzg2m.html)
   - CPU: Cortex-A57 1.5GHz dual + Cortex-A53 1.2GHz quad
   - GPU: [PowerVR](Power-VR) GX6250 600MHz
-  - **開発キット: シリコンリナックス RZ/G2M Reference board** (公式サイトに情報無し？)
-    - Renesas Marketplace: [シリコンリナックス RZ/G2M Reference board](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000012.html)
+  - **開発キット: ホープラン RZ/G2M Reference board** (公式サイトに情報無し？)
+    - Renesas Marketplace: [ホープラン RZ/G2M Reference board](https://mp.renesas.com/ja-jp/rzg/marketplace/board/RZGB000012.html)
     - 4GB DDR4
 
 ### [Renesas Electronics - R-Car](https://www.renesas.com/jp/ja/solutions/automotive/soc.html)
