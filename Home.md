@@ -1,12 +1,13 @@
 # Project Gecko Embedded
 Gecko Embedded プロジェクトは、実際の商用組込製品で使い易いよう Gecko (Firefox ブラウザのエンジン) を組み込みプラットフォームへと移植するプロジェクトです。 具体的には、組み込み製品で使われる標準的な SoC や開発ボードへの移植、安定化、高速化を行い、誰でもそれを簡単に利用できるよう組み込み Linux のデファクトである Yocto (OpenEmbedded) 向けのレシピ (レイヤー) 作成していきます。
 
-* [プロジェクト発表時に使用したスライド](http://www.slideshare.net/dynamis/project-gecko-embedded)
+- [Renesas RZ/G サポートについての紹介](https://speakerdeck.com/dynamis/html5-x-renesas-linux)
+- [プロジェクト発表時に使用したスライド](http://www.slideshare.net/dynamis/project-gecko-embedded)
 
 Project Gecko Embedded is an effort to port Gecko (Firefox’s browser engine) to an embedded platform so it can be used in commercial embedded products. This project will port the Gecko engine to standard SoCs and development boards commonly used in embedded, as well as stabilization and optimization. To make this easily accessible and usable for all, the project will also write recipes (layers) for Yocto (OpenEmbedded), the De Facto of embedded Linux.
 
-* [Project pitch slide (in Japanese)](http://www.slideshare.net/dynamis/project-gecko-embedded)
-
+- [Renesas RZ/G support introduction slide](https://speakerdeck.com/dynamis/html5-on-renesas-linux-platform)
+- [Project introduction slide (in Japanese)](http://www.slideshare.net/dynamis/project-gecko-embedded)
 
 ## プロジェクトの目的と背景 / Goals and Background
 Gecko Embedded プロジェクトでは、誰もが簡単に組み込み製品の中で Web ブラウザエンジンを利用可能にすることを目指しています。特定の製品カテゴリ、特定のハードウェアに特化してしまったり、商用製品では使われない SoC などを用いたプロトタイピング向けのボードではなく、幅広い業界の実製品で利用しやすい形でブラウザエンジンを提供します。そうすることでオープンソース本来の、作者の許諾を得たり、ビジネス的な制限を受けることなく、自由に製品化に利用できることが活かされ、このプロジェクトに直接参加する企業による製品化はもちろん、参加していない企業による製品化も促進され、Web プラットフォームの適用範囲が広がることを期待しています。
