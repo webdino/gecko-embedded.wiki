@@ -114,9 +114,8 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - ...tbd...
 - Service Worker
   - [ ] Service worker demo https://mdn.github.io/sw-test/
-    - 非常にシンプルなオフライン対応デモ。
+    - 非常にシンプルなオフライン対応デモ。SW が有効であれば about:serviceworkers で登録済みリストが表示されるし開発者ツールのネットワークパネルで転送量の欄に ServiceWorker と表示される。
     - [ESR では無効化されており](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/) about:config で `dom.serviceWorkers.enabled` をオンにすると (ある程度) 使える
-    - インストール済み Service Worker の確認・管理は about:debugging にて
 
 ## ハードウェア連携テスト
 テスト・検証にハードウェアが必要な機能や API です。
