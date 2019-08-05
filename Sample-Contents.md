@@ -101,7 +101,7 @@
 - [Bookcase](http://bookcase.chromeexperiments.com/)
 - [Mother Earth](http://oos.moxiecode.com/js_webgl/world/)
 - [ROME](http://www.ro.me/) - 完全に PC 向けで圧巻のデモ
-- [HelloRacer](https://www.websocket.org/demos/racer/index.html)
+- [WebSocket JavaScript Racer Demo](https://www.websocket.org/demos/racer/index.html) - WebGLのデモでよく使用されるhelloracer.comがドメインごと消滅したが、少し形を変えてwebsocket.orgで復活してた
 
 ### PlayCanvas
 
