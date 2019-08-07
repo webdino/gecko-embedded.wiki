@@ -49,10 +49,6 @@ Renesas RZ/G2 上の Gecko 60 に限った制限事項 (Gecko 68 で解消され
 ### Gecko 68 限定の制限事項
 Renesas RZ/G2 上の Gecko 68 に限った制限事項
 
-- about:support ページがクラッシュして表示できない https://github.com/webdino/gecko-embedded/issues/70#issuecomment-498897534
-  - 近日解決する？ https://bugzilla.mozilla.org/show_bug.cgi?id=1548911
-
-
 ### デフォルト BSP で動作しない機能
 以下の機能については動作するが、デフォルトの BSP とデフォルト設定では使えない
 
