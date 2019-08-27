@@ -8,7 +8,7 @@ Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
 - MSE による動画ストリーミング再生に未対応 [issue #87](https://github.com/webdino/gecko-embedded/issues/87)
   - 調査、対応を検討中
 - マウスカーソルアイコンが適切に変化しない [issue #79](https://github.com/webdino/gecko-embedded/issues/79)
-- ウィンドウ動作が不安定なためフルスクリーン固定ビルドにする必要がある [issue #72](https://github.com/webdino/gecko-embedded/issues/72)
+- フルスクリーン固定ビルドにする必要がある (ウィンドウ動作が不安定) [issue #72](https://github.com/webdino/gecko-embedded/issues/72)
   - ウィンドウサイズの変更やマルチウィンドウで動作するコンテンツに対応できない
   - ピッカー系フォーム機能が使えない [issue #78](https://github.com/webdino/gecko-embedded/issues/78)
     - 正常動作はするがピッカーで開いたウィンドウを閉じずにブラウザにフォーカスを移すと、ピッカーウィンドウがフルスクリーン固定のブラウザ背後に表示され操作不能になる
