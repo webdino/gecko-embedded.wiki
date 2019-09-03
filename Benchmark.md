@@ -279,6 +279,8 @@ Raspberry Pi 3 の Firefox 52 で実行したら結果のランキング表示�
 | iWave RZ/G1M         | Firefox 52  |          | 201711 build, BSP2.0 |
 | iWave RZ/G1M         | Firefox 60  | 477      | 201810 build         |
 | R-Car M3 Starter Kit | Firefox 60  | 477      |                      |
+| RZ/G2E               | Firefox 60  | 489/555  |                      |
+| RZ/G2E               | Firefox 68  |          |                      |
 
 ## 計測環境
 
