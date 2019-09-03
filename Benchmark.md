@@ -39,7 +39,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Raspberry Pi 3       | Chromium 60 | 2510   |                      |
 | Raspberry Pi 3       | Firefox 52  | 2700   |                      |
 | R-Car M3 Starter Kit | Firefox 60  | 820    | aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129) |
-| RZ/G2E               | Firefox 60  |        | aarch64, IonMonkey未対応 |
+| RZ/G2E               | Firefox 60  | 312    | aarch64, IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  |        | aarch64, 初期ビルド |
 
 ### [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
