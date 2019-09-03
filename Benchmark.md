@@ -190,8 +190,8 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 
 | Board  | Browser    | Result | Note |
 | -----: | ---------: | -----: | ---: |
-| RZ/G2E | Firefox 60 | 703564 | rendering: 243810, search: 78707, export: 196446, annotation: 113083, init: 71518 |
-| RZ/G2E | Firefox 68 |        |      |
+| RZ/G2E | Firefox 60 | 703564 | aarch64, IonMonkey未対応, rendering: 243810, search: 78707, export: 196446, annotation: 113083, init: 71518 |
+| RZ/G2E | Firefox 68 |        | aarch64, 初期ビルド, rendering:, search:, export:, annotation:, init: |
 
 ## [GUIMark3](http://www.craftymind.com/guimark3/) (Canvas 系ベンチマーク)
 ゲーム的なコンテンツを作る場合じゃない限り重要性は高くないが、Canvas の描画安定性確認にも便利。
