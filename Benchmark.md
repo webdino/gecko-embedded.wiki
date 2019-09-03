@@ -24,6 +24,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | iWave RZ/G1M         | Firefox 60  | 1110.1ms |                      |
 | Raspberry Pi 3       | Firefox 52  | 1733.7ms |                      |
 | R-Car M3 Starter Kit | Firefox 60  | 1737.3ms | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
+| RZ/G2E               | Firefox 60  | 4357.1ms | aarch64, IonMonkey未対応 |
+| RZ/G2E               | Firefox 68  | ms | aarch64, 初期ビルド |
 
 ### [Octan 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
 
@@ -37,6 +39,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Raspberry Pi 3       | Chromium 60 | 2510   |                      |
 | Raspberry Pi 3       | Firefox 52  | 2700   |                      |
 | R-Car M3 Starter Kit | Firefox 60  | 820    | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
+| RZ/G2E               | Firefox 60  |        | aarch64, IonMonkey未対応 |
+| RZ/G2E               | Firefox 68  |        | aarch64, 初期ビルド |
 
 ### [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
 
@@ -60,6 +64,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Raspberry Pi 3       | Chromium 60 | 13840.4ms |      |
 | Raspberry Pi 3       | Firefox 52  | 13302.4ms |      |
 | R-Car M3 Starter Kit | Firefox 60  | 58018.3ms | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
+| RZ/G2E               | Firefox 60  |  ms | aarch64, IonMonkey未対応 |
+| RZ/G2E               | Firefox 68  |  ms | aarch64, 初期ビルド |
 
 ### [JetStream (Higher is better)](http://browserbench.org/JetStream/)
 
