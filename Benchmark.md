@@ -38,7 +38,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | iWave RZ/G1M         | Firefox 60  | 4680   |                      |
 | Raspberry Pi 3       | Chromium 60 | 2510   |                      |
 | Raspberry Pi 3       | Firefox 52  | 2700   |                      |
-| R-Car M3 Starter Kit | Firefox 60  | 820    | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
+| R-Car M3 Starter Kit | Firefox 60  | 820    | aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129) |
 | RZ/G2E               | Firefox 60  |        | aarch64, IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  |        | aarch64, 初期ビルド |
 
@@ -54,8 +54,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Board                | Browser     | Result    | Note |
 | -------------------: | ----------: | --------: | ---: |
 | Dragon Board 410c    | Firefox 45  | 13031.2ms |      |
-| Rock Pi 4B           | Firefox 60  | 48350.1ms | Debian (aarch64)       |
-| Rock Pi 4B           | Firefox 60  | 49275.8ms ±2.9% | Debian (aarch64), max cpu/gpu |
+| Rock Pi 4B           | Firefox 60  | 48350.1ms | Debian, aarch64       |
+| Rock Pi 4B           | Firefox 60  | 49275.8ms ±2.9% | Debian, aarch64, max cpu/gpu |
 | SABRE                | Firefox 45  | 16920.9ms |      |
 | SABRE                | Chromium 40 | 17495.6ms |      |
 | iWave RZ/G1M         | Firefox 52  | 7690.4ms  | 201711 build, BSP2.0 |
@@ -63,7 +63,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | iWave RZ/G1M         | Firefox 60  | 7367.6ms  |      |
 | Raspberry Pi 3       | Chromium 60 | 13840.4ms |      |
 | Raspberry Pi 3       | Firefox 52  | 13302.4ms |      |
-| R-Car M3 Starter Kit | Firefox 60  | 58018.3ms | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
+| R-Car M3 Starter Kit | Firefox 60  | 58018.3ms | aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129) |
 | RZ/G2E               | Firefox 60  |  ms | aarch64, IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  |  ms | aarch64, 初期ビルド |
 
@@ -76,7 +76,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | iWave RZ/G1M         | Firefox 60           | 27.656 |      |
 | Raspberry Pi 3       | Chromium 60          | 15.240 |      |
 | Raspberry Pi 3       | Firefox 52           | 17.226 |      |
-| R-Car M3 Starter Kit | Firefox 60           | 7.0776 | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
+| R-Car M3 Starter Kit | Firefox 60           | 7.0776 | aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129) |
 | RZ/G2E               | Firefox 60  |  ms | aarch64, IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  |  ms | aarch64, 初期ビルド |
 
@@ -99,6 +99,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Raspberry Pi 3       | Chromium 60 | 15.26 ±0.10  | 画面解像度: 640x480 |
 | Raspberry Pi 3       | Firefox XX  |              | 要計測 |
 | R-Car M3 Starter Kit | Firefox 60  | 9.18 ±0.11   | 画面解像度: 1024x768 |
+| RZ/G2E               | Firefox 60  |   ±  | aarch64, IonMonkey未対応 |
+| RZ/G2E               | Firefox 68  |   ±  | aarch64, 初期ビルド |
 
 - このベンチマークは Macbook Pro () の Firefox 59 で 79, Chrome 65 で 132 というように圧倒的に Chrome が得意
 
