@@ -150,7 +150,9 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 - JS ベンチマーク
   - [ ] ⭐️ Octane 2.0 http://chromium.github.io/octane/
   - [ ] ⭐️ Kraken http://krakenbenchmark.mozilla.org/
-  - [ ] JetStream http://browserbench.org/JetStream/
+  - [ ] JetStream 1.1 https://browserbench.org/JetStream1.1/
+- WebAssembly ベンチマーク
+  - [ ] ⭐️ PDPDFKit https://pspdfkit.com/webassembly-benchmark/
 - Style/Layout ベンチマーク
   - [ ] ⭐️ Style Bench http://perftest.dynamis.jp/StyleBench/
 - Animation ベンチマーク
