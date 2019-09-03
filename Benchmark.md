@@ -65,7 +65,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Raspberry Pi 3       | Firefox 52  | 13302.4ms |      |
 | R-Car M3 Starter Kit | Firefox 60  | 58018.3ms | aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129) |
 | RZ/G2E               | Firefox 60  |  ms | aarch64, IonMonkey未対応 |
-| RZ/G2E               | Firefox 68  |  ms | aarch64, 初期ビルド |
+| RZ/G2E               | Firefox 68  | 34038.2ms ±3.6% | aarch64, 初期ビルド |
 
 ### [JetStream 1.1 (Higher is better)](https://browserbench.org/JetStream1.1/)
 
