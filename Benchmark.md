@@ -243,7 +243,7 @@ SunSpider などのような JavaScript ベンチからレイアウトテスト�
 | iWave RZ/G1M         | Firefox 60           | todo... |  |
 | RZ/G2E               | Firefox 60 (no Ion)  | 3276 | 初期ビルド。 JS 246, Layout 217, SVG 182, Periodic 176, Tree 988, Birds 476, Invaders 553, Collision 438 |
 
-Raspberry Pi 3 の Firefox 52 で実行したら結果のランキング表示でエラーがでるがコンソールのログから個別スコアが分かる。
+一部の環境では実行後の結果ランキング表示時にエラーがでて停止するコンソールのログから個別スコアが分かる。スコアが 0 になっているものが含まれる場合は該当テストが実施できておらずスコア比較にならないので注意。
 
 ## その他のベンチマーク (参考)
 
