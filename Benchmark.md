@@ -251,6 +251,11 @@ Raspberry Pi 3 の Firefox 52 で実行したら結果のランキング表示�
   - 老舗ベンチマーク企業の総合ベンチマークだが重すぎて組み込みテストには向かない
 - WebAudio Benchmark https://github.com/padenot/webaudio-benchmark
   - Mozilla が自動テストで監視しているが WebAudio の処理速度は用途的に重要度が低いので計測不要
+- GEM DOMBench https://webdino.github.io/GEM-DOMBench/
+  - 単なる React のコンテンツ例なのだが実行時間確認も可能 https://github.com/webdino/GEM-DOMBench
+  - Gecko 60 on RZ/G2E では Total 1294.74sec (chat: 182.40, photo: 659.41, bems: 245.17, graph: 207.76)
+  - Gecko 68 on RZ/G2E では Total sec (chat: , photo: , bems: , graph: )
+  - 低性能・低解像度環境向けパラメータでのビルド例: https://dombench-iwg22m.netlify.com/
 
 ## HTML5test (参考)
 - [HTML5 test](http://html5test.com/)
