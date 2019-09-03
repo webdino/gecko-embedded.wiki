@@ -182,12 +182,16 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR ではデフォルト無効化されているので注意)。
 
-### [PSPDFKit WASM Benchmark](https://pspdfkit.com/webassembly-benchmark/)
+### [PSPDFKit WASM Benchmark (smaller is better)](https://pspdfkit.com/webassembly-benchmark/)
 
 まだあまりない＆これが定番というのが確定していない、Wasm の実アプリケーションベースベンチマーク。
 
 解説ページ: https://pspdfkit.com/blog/2018/a-real-world-webassembly-benchmark/
 
+| Board  | Browser    | Result | Note |
+| -----: | ---------: | -----: | ---: |
+| RZ/G2E | Firefox 60 | 703564 | rendering: 243810, search: 78707, export: 196446, annotation: 113083, init: 71518 |
+| RZ/G2E | Firefox 68 |        |      |
 
 ## [GUIMark3](http://www.craftymind.com/guimark3/) (Canvas 系ベンチマーク)
 ゲーム的なコンテンツを作る場合じゃない限り重要性は高くないが、Canvas の描画安定性確認にも便利。
