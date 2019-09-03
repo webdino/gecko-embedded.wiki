@@ -84,7 +84,6 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 | Board                | Browser              | Result | Note |
 | -------------------: | -------------------: | -----: | ---: |
-| Dragon Board 410c    | Firefox 45 (aarch32) | 18.464 |      |
 | RZ/G2E               | Firefox 60           |        | aarch64, IonMonkey未対応 |
 | RZ/G2E               | Firefox 68           |  4.810 | aarch64, 初期ビルド |
 
