@@ -321,10 +321,12 @@ SunSpider などのような JavaScript ベンチからレイアウトテスト�
     - Firefox 60時点では[IonMonkeyにaarch64対応が入っていない](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)ため、JavaScriptの実行は遅い
 - [R-Car E3 (Ebisu-4D)](https://elinux.org/R-Car/Boards/Ebisu)
   - Firefox 60
-    - R-Car M3 のものに準じる。
+    - Stylo 有効。R-Car M3 のもの同様 IonMonkey 有効化できていない
 - RZ/G2E Reference board
   - Firefox 60
-    - R-Car M3 のものに準じる。
+    - Stylo 有効。R-Car M3 のもの同様 IonMonkey 有効化できていない
+  - Firefox 68
+    - IonMonkey 有効。WebRender 有効。
 
 ## 関連リンク
 
