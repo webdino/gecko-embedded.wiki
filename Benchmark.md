@@ -169,6 +169,12 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 [2018/10 に新しいバージョンをリリース](https://webkit.org/blog/8434/motionmark-1-1/)
 
+### [Chalkboard HTML5 Benchmark](https://testdrive-archive.azurewebsites.net/performance/chalkboard/)
+
+| Board        | Browser    | Result      | Note                |
+| -----------: | ---------: | ----------: | ------------------: |
+| RZ/G2E       | Firefox 68 |   45.20 sec | aarch64, 初期ビルド, gfx.webrender.all = true |
+
 ## asm.js / WebAssembly ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
 
