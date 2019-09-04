@@ -265,7 +265,7 @@ SunSpider などのような JavaScript ベンチからレイアウトテスト�
   - 単なる React のコンテンツ例なのだが実行時間確認も可能 https://github.com/webdino/GEM-DOMBench
   - Gecko 60 on RZ/G2E では Total 1294.74sec (chat: 182.40, photo: 659.41, bems: 245.17, graph: 207.76)
   - Gecko 68 on RZ/G2E (初期ビルド) では Total 1345.30sec (chat: 159.64, photo: 796.75, bems: 223.66, graph: 165.24) - 全体的に高速書いている中で photo だけが明らかに遅くなっている
-  - Gecko 68 on RZ/G2E (初期ビルド, WebRender 有効) では Total sec (chat:, photo:, bems:, graph:)
+  - Gecko 68 on RZ/G2E (初期ビルド, WebRender 有効) では Total 1344.76sec (chat: 158.96, photo: 782.05, bems: 233.23, graph: 170.52) - DOM 操作メインなので WebRender が関係するような処理ではない。
   - 低性能・低解像度環境向けパラメータでのビルド例: https://dombench-iwg22m.netlify.com/
 
 ## HTML5test (参考)
