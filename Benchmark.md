@@ -173,7 +173,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 | Board        | Browser    | Result      | Note                |
 | -----------: | ---------: | ----------: | ------------------: |
-| RZ/G2E       | Firefox 68 |   45.20 sec | aarch64, 初期ビルド, gfx.webrender.all = true |
+| RZ/G2E       | Firefox 68 |  357.55 sec | aarch64, 初期ビルド, 1920×1080, gfx.webrender.all = false (default) |
+| RZ/G2E       | Firefox 68 |   45.20 sec | aarch64, 初期ビルド, 1920×1080, gfx.webrender.all = true |
 
 ## asm.js / WebAssembly ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
