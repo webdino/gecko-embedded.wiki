@@ -99,7 +99,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | Raspberry Pi 3       | Firefox XX  |              | 要計測 |
 | R-Car M3 Starter Kit | Firefox 60  | 9.18 ±0.11   | 画面解像度: 1024x768 |
 | RZ/G2E               | Firefox 60  |   ±  | aarch64, IonMonkey未対応 |
-| RZ/G2E               | Firefox 68  |   ±  | aarch64, 初期ビルド |
+| RZ/G2E               | Firefox 68  | 4.16 ±0.051  | aarch64, 初期ビルド |
 
 - このベンチマークは Macbook Pro () の Firefox 59 で 79, Chrome 65 で 132 というように圧倒的に Chrome が得意
 
