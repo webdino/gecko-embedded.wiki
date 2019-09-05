@@ -41,6 +41,7 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | R-Car M3 Starter Kit | Firefox 60  | 820    | aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129) |
 | RZ/G2E               | Firefox 60  | 312    | aarch64, IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  | 1073   | aarch64, 初期ビルド |
+| RZ/G2E               | Firefox 68  | 281    | aarch64, 初期ビルド, javascript.options.ion = false |
 
 ### [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
 
