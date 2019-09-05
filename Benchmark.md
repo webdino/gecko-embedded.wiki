@@ -255,6 +255,7 @@ SunSpider などのような JavaScript ベンチからレイアウトテスト�
 | iWave RZ/G1M         | Firefox 60           | todo... |  |
 | RZ/G2E               | Firefox 60 (no Ion)  | 3276 | 初期ビルド。 JS 246, Layout 217, SVG 182, Periodic 176, Tree 988, Birds 476, Invaders 553, Collision 438 |
 | RZ/G2E               | Firefox 68           | 8132 | 初期ビルド, 1920×1080, gfx.webrender.all = true, JS 1162, Layout 512, SVG 4764, Periodic 235, Tree 0, Birds 403, Invaders 549, Collision 507 |
+| RZ/G2E               | Firefox 68           | 4939 | 初期ビルド, 1920×1080, gfx.webrender.all = false (default), JS 980, Layout 303, SVG 350, Periodic 250, Tree 1455, Birds 439, Invaders 596, Collision 566 |
 
 一部の環境では実行後の結果ランキング表示時にエラーがでて停止するコンソールのログから個別スコアが分かる。スコアが 0 になっているものが含まれる場合は該当テストが実施できておらずスコア比較にならないので注意。
 
