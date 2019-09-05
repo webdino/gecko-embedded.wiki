@@ -293,7 +293,7 @@ SunSpider などのような JavaScript ベンチからレイアウトテスト�
 | iWave RZ/G1M         | Firefox 60  | 477      | 201810 build         |
 | R-Car M3 Starter Kit | Firefox 60  | 477      |                      |
 | RZ/G2E               | Firefox 60  | 489/555  |                      |
-| RZ/G2E               | Firefox 68  |          |                      |
+| RZ/G2E               | Firefox 68  | 481/555  | 初期ビルド |
 
 ## 計測環境
 
