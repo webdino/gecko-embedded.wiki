@@ -30,14 +30,27 @@ e10s の有効・無効や有効時のプロセス数の設定。設定変更結
 
 RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つしか作れない都合、egl による GPU アクセラレーションと canvas-gpu アクセラレーションや (未検証だが) WebGL などと共存できないため e10s はオフにすることになりそう。
 
-### Stylo/WebRender
+### Stylo
 
-Servo から移植したスタイルエンジン Stylo の有効・無効の設定。設定変更結果は about:support の「Stylo: content = true (デフォルトで有効), chrome = true (デフォルトで有効)」で確認できる。see: https://wiki.mozilla.org/Quantum/Stylo
+Servo から移植した Rust 実装スタイルエンジン Stylo の有効・無効の設定。設定変更結果は about:support の「Stylo: content = true (デフォルトで有効), chrome = true (デフォルトで有効)」で確認できる。
+
+Stylo について: https://wiki.mozilla.org/Quantum/Stylo
 
 * layout.css.servo.enabled
-  * true にすると Styloo を利用する
+  * true にすると Stylo を利用する
+
+### WebRender
+
+Servo から移植した Rust 実装レンダリングエンジン WebRender の有効・無効の設定。設定変更結果は about:support の「グラフィック - 機能 - 描画処理 = WebRender」で確認できる。決定ログの `WEBRENDER`, `WEBRENDER_QUALIFIED` も参照。
+
+WebRender について: https://wiki.mozilla.org/Platform/GFX/Quantum_Render
+
 * gfx.webrender.enabled
-  * true にすると WebRender を利用する
+  * true にすると WebRender を利用する (デフォルト無効である古いバージョン用)
+* gfx.webrender.all, gfx.webrender.enabled
+  * true にすると WebRender を利用する (自動判断で無効だが正常動作可能な環境用)
+* gfx.webrender.force-disabled
+  * true にすると WebRender を利用しない (自動判断で有効だが無効化したい場合用)
 
 ### Video Codecs
 * media.mediasource.enabled
