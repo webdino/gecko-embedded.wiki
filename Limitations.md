@@ -7,7 +7,6 @@ Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
 
 - MSE による動画ストリーミング再生に未対応 [issue #87](https://github.com/webdino/gecko-embedded/issues/87)
   - 調査、対応を検討中
-- マウスカーソルアイコンが適切に変化しない [issue #79](https://github.com/webdino/gecko-embedded/issues/79)
 - フルスクリーン固定ビルドにする必要がある (ウィンドウ動作が不安定) [issue #72](https://github.com/webdino/gecko-embedded/issues/72)
   - ウィンドウサイズの変更やマルチウィンドウで動作するコンテンツに対応できない
   - ピッカー系フォーム機能が使えない [issue #78](https://github.com/webdino/gecko-embedded/issues/78)
@@ -20,14 +19,15 @@ Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
 - Firefox ビルドではブラウザ UI 部分を操作すると不安定
   - フルスクリーンでもロケーションバーなどの操作時にクラッシュしやすい
   - Firefox ビルドそのままではブラウザアプリとしては使い物にならない
-- WebGL2 非対応 [issue #81](https://github.com/webdino/gecko-embedded/issues/81)
-  - GPU は OpenGL ES3 に対応しているが Gecko では WebGL 2 が有効化されない
-  - ドライバーの制約か単にブラックリスト入りしてるからか未確認
 - Notification API 非対応
   - Gecko エンジンだけでなく通知を受けて表示するデスクトップ側の実装が必要
 - Push 通知非対応
   - API サポートは設定でオンに出来てもバックエンドの実装が必要
 
+現時点では Renesas RZ/G2 上の Gecko で共通の制限事項だが解消見込みがあるもの
+- WebGL2 非対応 [issue #81](https://github.com/webdino/gecko-embedded/issues/81)
+  - GPU は OpenGL ES3 に対応しているが Gecko では WebGL 2 が有効化されない
+- マウスカーソルアイコンが適切に変化しない [issue #79](https://github.com/webdino/gecko-embedded/issues/79)
 
 ### Gecko 60 限定の制限事項
 Renesas RZ/G2 上の Gecko 60 に限った制限事項 (Gecko 68 で解消されるもの) 
