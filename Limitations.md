@@ -6,7 +6,7 @@ Gecko Embedded で移植・サポートしているビルドの主な制限事�
 Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
 
 - MSE による動画ストリーミング再生に未対応 [issue #87](https://github.com/webdino/gecko-embedded/issues/87)
-  - 調査、対応を検討中
+  - 問題があることは判明しているが調査、対応は保留中
 - フルスクリーン固定ビルドにする必要がある (ウィンドウ動作が不安定) [issue #72](https://github.com/webdino/gecko-embedded/issues/72)
   - ウィンドウサイズの変更やマルチウィンドウで動作するコンテンツに対応できない
   - ピッカー系フォーム機能が使えない [issue #78](https://github.com/webdino/gecko-embedded/issues/78)
