@@ -60,6 +60,7 @@ Renesas RZ/G2 上の Gecko 68 に限った制限事項
   - 音声を出すにはカーネルの設定変更が必要
 - WebRTC
   - 現状デフォルトの BSP に UVC モジュールが入っていないが入れれば動作する [issue #76](https://github.com/webdino/gecko-embedded/issues/76)
+  - WebRTC における H.264 ハードウェアデコードなどには未対応であり、VP9 等のコーデックで動作するビルトであることに注意
 
 
 ## 未検証 API
