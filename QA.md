@@ -164,3 +164,14 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
   - [ ] ⭐️ WebGL Aquarium http://webglsamples.org/aquarium/aquarium.html
     - 動的Webコンテンツで伝統の水槽デモ WebGL 版。
   - [ ] Fish Bowl https://testdrive-archive.azurewebsites.net/performance/fishbowl/
+
+## Tips
+
+簡単に CPU 利用率・メモリ使用量ログを取る場合は top コマンドをバッチ実行する
+
+```sh
+top -b -d 1 -n 100 | grep -E "^Mem|\sfirefox|\swebviewer" > top.log &
+firefox example.jp
+```
+
+note: 正規表現指定しているのは起動前からログを取るためプロセス番号指定せずコマンド名で指定するが、top コマンド業を含めたくない＆メモリ行が欲しいから
