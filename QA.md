@@ -170,8 +170,8 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 簡単に CPU 利用率・メモリ使用量ログを取る場合は top コマンドをバッチ実行する
 
 ```sh
-top -b -d 1 -n 100 | grep -E "^Mem|\sfirefox|\swebviewer" > top.log &
-firefox example.jp
+top -b -d 1 -n 80 | grep -E "^Mem|\sfirefox|\swebviewer" > top.log &
+timeout -t 60 firefox example.jp
 ```
 
 note: 正規表現指定しているのは起動前からログを取るためプロセス番号指定せずコマンド名で指定するが、top コマンド業を含めたくない＆メモリ行が欲しいから
