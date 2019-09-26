@@ -392,21 +392,35 @@ Toshiba は ApP Lite シリーズというアプリケーションプロセッ�
 
 --------------------------------------------------------------------------------
 ## Raspberry Pi (比較参考用)
-組込製品向けのボードではないが比較参照用に。
+OpenEmbedded のビルドは [meta-rasbperrypi](https://layers.openembedded.org/layerindex/branch/master/layer/meta-raspberrypi/) で可能
 
+- [Raspberry Pi 4 Model B (BCM2711)](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
+  - [Dimension: 85x56mm](https://www.raspberrypi.org/documentation/hardware/raspberrypi/mechanical/README.md)
+  - CPU: Cortex-A72 1.5GHz quad
+  - GPU: VideocoreVI 500MHz dual - OpenGL ES 3.0 サポート
+  - RAM: 1GB, 2GB or 4GB
+  - 電源に 5V/2.5A 以上が必要となることに注意 (それ以下は起動しても速度低下などがある)
 - [Raspberry Pi 3 Model B (BCM2837)](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
   - [Dimension: 85x56mm](https://www.raspberrypi.org/documentation/hardware/raspberrypi/mechanical/README.md)
   - CPU: Cortex-A53 1.2GHz quad
-  - GPU: VideocoreIV 400MHz
+  - GPU: VideocoreIV 400MHz - OpenGL ES 2.0 サポート
   - RAM: 1GB
   - 電源に 5V/2.5A 以上が必要となることに注意 (それ以下は起動しても速度低下などがある)
-  - OpenEmbedded のビルドは [meta-rasbperrypi](https://layers.openembedded.org/layerindex/branch/master/layer/meta-raspberrypi/) で可能
 - [Raspberry Pi 2 Model B (BCM2836)](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
   - Dimension: 85x56mm
   - CPU: Cortex-A7 900MHz quad
   - GPU: VideoCore IV 250MHz
   - RAM: 1GB
 
+--------------------------------------------------------------------------------
+## NVIDIA (本プロジェクト未対応)
+OpenEmbedded のビルドは [meta-tegra](https://github.com/madisongh/meta-tegra) で可能。
+
+- [Jetson Nano](https://www.nvidia.com/ja-jp/autonomous-machines/embedded-systems/jetson-nano/)
+  - CPU: Cortex-A57 1.43GHz quad
+  - GPU: 128-core Maxwell
+  - RAM: 4GB
+  - 普通に Ubuntu で Firefox や Chromium のビルドが動作する。OpenEmbedded でのビルドは未確認
 
 --------------------------------------------------------------------------------
 ## ASUS Tinker Board (参考)
