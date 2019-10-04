@@ -7,7 +7,8 @@ short url: http://urls.jp/gembench
 JavaScript 単体の速度はそんなに重要じゃないと思うが一応。レシピが公開されている Chromium 40 の結果との比較も参考までに。[応答のないスクリプトの警告](https://support.mozilla.org/ja/kb/warning-unresponsive-script) ダイアログが出てしまう場合は `dom.max_script_run_time` の設定を変更しておく (デフォルトは 10 秒だが十分に長い時間を設定する)。
 
 ### [SunSpider (Smaller is Faster)](https://www2.webkit.org/perf/sunspider/sunspider.html)
-結果内訳まで保存したい場合は実行後の URL を記録する。
+
+Apple がメンテしていた古典的な JavaScript ベンチマーク。単に古くて今時の JavaScript の使い方と異なるだけでなく、IE を代表として一部ブラウザのベンチマーク最適化の対象となった経緯があるため知名度は高いが結果は参考程度。結果の内訳まで保存したい場合は実行後の URL を記録する。
 
 
 | Board                | Browser     | Result   | Note                 |
@@ -30,6 +31,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | RZ/G2E               | Firefox 68  | 5157.9ms ±1.6% | aarch64, 初期ビルド, javascript.options.ion = false |
 
 ### [Octan 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
+
+Chrome の JavaScript エンジン開発の指標として Google が開発・利用してきたベンチマークであり、Chrome ブラウザ間比較には不適であることに注意。他のブラウザにスコアが追いつかれてからはベンチマーク指標では開発しないと宣言し Google は開発を終了している。
 
 | Board                | Browser     | Result | Note                 |
 | -------------------: | ----------: | -----: | -------------------: |
