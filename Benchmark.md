@@ -23,7 +23,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | iWave RZ/G1M         | Firefox 52  | 1119.5ms | 201711 build, BSP2.0 |
 | iWave RZ/G1M         | Firefox 60  | 1110.1ms |                      |
 | Raspberry Pi 3       | Firefox 52  | 1733.7ms |                      |
-| R-Car M3 Starter Kit | Firefox 60  | 1737.3ms | (aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129)) |
+| R-Car M3 Starter Kit | Firefox 60  | 1737.3ms | aarch64: IonMonkey未対応 |
+| R-Car M3 Starter Kit | Firefox 60  | 1088.3ms | aarch64, 初期ビルド |
 | RZ/G2E               | Firefox 60  | 4357.1ms | aarch64, IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  | 3054.6ms ±2.7% | aarch64, 初期ビルド |
 | RZ/G2E               | Firefox 68  | 5157.9ms ±1.6% | aarch64, 初期ビルド, javascript.options.ion = false |
@@ -39,7 +40,8 @@ JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 | iWave RZ/G1M         | Firefox 60  | 4680   |                      |
 | Raspberry Pi 3       | Chromium 60 | 2510   |                      |
 | Raspberry Pi 3       | Firefox 52  | 2700   |                      |
-| R-Car M3 Starter Kit | Firefox 60  | 820    | aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129) |
+| R-Car M3 Starter Kit | Firefox 60  | 820    | aarch64: IonMonkey未対応 |
+| R-Car M3 Starter Kit | Firefox 68  | 3131   | aarch64, 初期ビルド |
 | RZ/G2E               | Firefox 60  | 312    | aarch64, IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  | 1073   | aarch64, 初期ビルド |
 | RZ/G2E               | Firefox 68  | 281    | aarch64, 初期ビルド, javascript.options.ion = false |
