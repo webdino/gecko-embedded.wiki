@@ -161,7 +161,7 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 
 
 ## Animation ベンチマーク
-### [MotionMark](http://browserbench.org/MotionMark/) - [リリース時の説明](https://webkit.org/blog/6943/motionmark-a-new-graphics-benchmark/)
+### [MotionMark (obsolete)](http://browserbench.org/MotionMark/) - [リリース時の説明](https://webkit.org/blog/6943/motionmark-a-new-graphics-benchmark/)
 
 | Board                | Browser    | Result        | Note                |
 | -------------------: | ---------: | ------------: | ------------------: |
