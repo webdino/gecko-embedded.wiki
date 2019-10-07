@@ -97,6 +97,9 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 ## DOM ベンチマーク
 ### [Speedometer (Higher is Better)](http://browserbench.org/Speedometer/) 
 
+解像度が一定以上ないと正確な値が出ないことに注意 (解像度が低いと起動画面にその旨表示される)。
+このベンチは Chrome の方が得意だが理由は未調査。
+
 | Board                | Browser     | Result       | Note                |
 | -------------------: | ----------: | -----------: | ------------------: |
 | iWave RZ/G1M         | Firefox 52  | 4.082 ±0.029 | 画面解像度: 800x480, GPU Composition OFF |
@@ -107,8 +110,6 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 | R-Car M3 Starter Kit | Firefox 60  | 9.18 ±0.11   | 画面解像度: 1024x768 |
 | RZ/G2E               | Firefox 60  |   ±  | aarch64, IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  | 4.16 ±0.051  | aarch64, 初期ビルド |
-
-- このベンチマークは Macbook Pro () の Firefox 59 で 79, Chrome 65 で 132 というように圧倒的に Chrome が得意
 
 
 ## Style/Layout ベンチマーク
@@ -162,6 +163,8 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 
 ## Animation ベンチマーク
 ### [MotionMark (obsolete)](http://browserbench.org/MotionMark/) - [リリース時の説明](https://webkit.org/blog/6943/motionmark-a-new-graphics-benchmark/)
+
+このベンチは一定以上の性能のある環境でしか意味が無い。スコアが小さいとき (結果のスコア内訳に 1.00 が並ぶ場合など) は正しく実行・計測出来ていないので要注意。
 
 | Board                | Browser    | Result        | Note                |
 | -------------------: | ---------: | ------------: | ------------------: |
