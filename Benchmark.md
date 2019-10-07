@@ -4,9 +4,11 @@ short url: http://urls.jp/gembench
 パソコンやスマホ向けに作られていて組込機器の動作環境として適切ではないものが多いが、高速化の検証用に使えるベンチマークと実行結果のメモです。スコアとして比較したい場合、何を比較しているのか、影響する設定・解像度などの影響によく注意してください。
 
 - [Gecko の内部設定](https://github.com/webdino/gecko-embedded/wiki/Preferences)
+  - 重たいコードを実行すると [応答のないスクリプトの警告](https://support.mozilla.org/ja/kb/warning-unresponsive-script) が出るので `dom.max_script_run_time` (デフォルト 10 秒) を十分長くまたは 0 に設定
+  - IonMonkey, Stylo, WebRender などの有効無効設定に注意
 
 ## JavaScript ベンチマーク
-JavaScript 単体の速度はそんなに重要じゃないと思うが一応。レシピが公開されている Chromium 40 の結果との比較も参考までに。[応答のないスクリプトの警告](https://support.mozilla.org/ja/kb/warning-unresponsive-script) ダイアログが出てしまう場合は `dom.max_script_run_time` の設定を変更しておく (デフォルトは 10 秒だが十分に長い時間を設定する)。
+JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
 ### [SunSpider (Smaller is Faster)](https://www2.webkit.org/perf/sunspider/sunspider.html)
 
