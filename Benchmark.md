@@ -137,9 +137,9 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 | RZ/G2E | Firefox 68 | IMBA: 2825, React: 72.42, Vue: 23.70 (ops/s) | 初期ビルド, 1280x720, gfx.webrender.all = true |
 
 
-### [ToDoMVC Benchmark (smaller is better)](https://todomvc-bench.netlify.com/)
+### [ToDoMVC Benchmark (smaller is better, preact fork 1.0.0)](https://developit.github.io/preact-perf/)
 
-各フレームワークによる ToDoMVC を使ったベンチ (preact-perf をフォークし古くて重いフレームワークをテスト対象から除外したもの)。このテストは最小値を取るもので残念ながら実行毎のバラツキが大きいので注意 (3 回以上実行して最小値を取る)。
+各フレームワークによる ToDoMVC 簡易ベンチ (Preact チーム版)。わざわざ古く重いものなどは無視して Angular, React, Elm, Vue, Mithril, Preact, Vanilla だけテストする。このテストは最小値を取るもので残念ながら実行毎のバラツキが大きいので注意 (3 回以上実行して最小値を取る)。
 
 | Board  | Browser    | Result | Note |
 | -----: | ---------: | -----: | ---: |
