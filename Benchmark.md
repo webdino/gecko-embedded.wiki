@@ -129,11 +129,11 @@ note: [2.0 リリースの説明](https://webkit.org/blog/8063/speedometer-2-0-a
 
 ### [dom-reconciler-bench](https://somebee.github.io/dom-reconciler-bench/)
 
-IMBA (高速軽量が売りの Memoized DOM フレームワーク) 開発元の用意した TODO アプリを使った IMBA/React/Vue の DOM 操作ベンチマーク。
+IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプリを使った IMBA/React/Vue の DOM 操作ベンチマーク。[js-framework-benchmark](https://github.com/krausest/js-framework-benchmark) を簡単にオンライン自動実行できるならそれを使うのだが...
 
 | Board  | Browser    | Result | Note |
 | -----: | ---------: | -----: | ---: |
-| RZ/G2E | Firefox 60 | IMBA: , React: , Vue:  (ops/s) | 1280x720, IonMonkey未対応 |
+| RZ/G2E | Firefox 60 | IMBA: 1144, React: 45.61, Vue: 33.56 (ops/s) | 1280x720, IonMonkey未対応 |
 | RZ/G2E | Firefox 68 | IMBA: 2825, React: 72.42, Vue: 23.70 (ops/s) | 初期ビルド, 1280x720, gfx.webrender.all = true |
 
 
