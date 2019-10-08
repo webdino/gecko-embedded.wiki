@@ -107,8 +107,8 @@ note: [2.0 リリースの説明](https://webkit.org/blog/8063/speedometer-2-0-a
 
 | Board  | Browser    | Result | Note |
 | -----: | ---------: | -----: | ---: |
-| RZ/G2E | Firefox 60 |  ±  | IonMonkey未対応 |
-| RZ/G2E | Firefox 68 |  ±  | 初期ビルド, gfx.webrender.all = true |
+| RZ/G2E | Firefox 60 | 2.46 ±0.064 | IonMonkey未対応 |
+| RZ/G2E | Firefox 68 | 3.09 ±0.064 | 初期ビルド, gfx.webrender.all = true |
 
 
 ### [Speedometer (Higher is Better, obsolete)](http://browserbench.org/Speedometer/) 
@@ -123,7 +123,7 @@ note: [2.0 リリースの説明](https://webkit.org/blog/8063/speedometer-2-0-a
 | Raspberry Pi 3       | Chromium 60 | 15.26 ±0.10  | 画面解像度: 640x480 |
 | Raspberry Pi 3       | Firefox XX  |              | 要計測 |
 | R-Car M3 Starter Kit | Firefox 60  | 9.18 ±0.11   | 画面解像度: 1024x768 |
-| RZ/G2E               | Firefox 60  |   ±  | IonMonkey未対応 |
+| RZ/G2E               | Firefox 60  | 2.89 ±0.031  | IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  | 4.462 ±0.039  | 初期ビルド |
 
 
@@ -139,12 +139,12 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 
 ### [ToDoMVC Benchmark (smaller is better, preact fork 1.0.0)](https://developit.github.io/preact-perf/)
 
-各フレームワークによる ToDoMVC を使ったベンチを Preact チームがフォークして用意したもの。わざわざ古く重いフレームワークはテストしなくて良いので、Angular, React, Elm, Vue, Mithril, Preact, Vanilla だけテストする。残念ながらこのテストは実行毎のバラツキがかなりあるので注意。
+各フレームワークによる ToDoMVC を使ったベンチを Preact チームがフォークして用意したもの。わざわざ古く重いフレームワークはテストしなくて良いので、Angular, React, Elm, Vue, Mithril, Preact, Vanilla だけテストする。このテストは最小値を取るもので残念ながら実行毎のバラツキが大きいので注意 (3 回以上実行して最小値を取る)。
 
 | Board  | Browser    | Result | Note |
 | -----: | ---------: | -----: | ---: |
-| RZ/G2E | Firefox 60 | Mithril： , Preact: , Vue: , Elm: , Vanilla: , React: , Angular:  | 1280x720, IonMonkey未対応 |
-| RZ/G2E | Firefox 68 | Mithril： , Preact: , Vue: , Elm: , Vanilla: , React: , Angular:  | 初期ビルド, 1280x720, gfx.webrender.all = true |
+| RZ/G2E | Firefox 60 | Mithril： 1352, Preact: 1614, Vue: 2412, Vanilla: 3639, Elm: 9521, React: 10204, Angular: 17840 | 1280x720, IonMonkey未対応 |
+| RZ/G2E | Firefox 68 | Mithril： 1169, Preact: 1797, Vue: 2378, Vanilla: 4509, Elm: 3680, React: 7729, Angular: 12042 | 初期ビルド, 1280x720, gfx.webrender.all = true |
 
 
 ## Style/Layout ベンチマーク
@@ -220,14 +220,16 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 
 | Board                | Browser    | Result        | Note                |
 | -------------------: | ---------: | ------------: | ------------------: |
+| RZ/G2E               | Firefox 60 |   2.29 ±6.39% | 1280x720px, 数値低すぎ無意味 |
 | RZ/G2E               | Firefox 68 |   1.13 ±4.41% | 1280x720px, 数値低すぎ無意味 |
 
 ### [Chalkboard HTML5 Benchmark](https://testdrive-archive.azurewebsites.net/performance/chalkboard/)
 
 | Board        | Browser    | Result      | Note                |
 | -----------: | ---------: | ----------: | ------------------: |
-| RZ/G2E       | Firefox 68 |  357.55 sec | 初期ビルド, 1920×1080, gfx.webrender.all = false (default) |
-| RZ/G2E       | Firefox 68 |   45.20 sec | 初期ビルド, 1920×1080, gfx.webrender.all = true |
+| RZ/G2E       | Firefox 60 | 263.58 sec | 1280x720px,  IonMonkey未対応 |
+| RZ/G2E       | Firefox 68 | 357.55 sec | 初期ビルド, 1920×1080, gfx.webrender.all = false (default) |
+| RZ/G2E       | Firefox 68 |  45.20 sec | 初期ビルド, 1920×1080, gfx.webrender.all = true |
 
 ## asm.js / WebAssembly ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
