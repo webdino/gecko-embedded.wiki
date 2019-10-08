@@ -339,7 +339,7 @@ SunSpider などのような JavaScript ベンチ (Octane のサブセット) �
 | iWave RZ/G1M         | Firefox 60  | 477      | 201810 build         |
 | R-Car M3 Starter Kit | Firefox 60  | 477      |                      |
 | RZ/G2E               | Firefox 60  | 489/555  |                      |
-| RZ/G2E               | Firefox 68  | 484/555  | 初期ビルド |
+| RZ/G2E               | Firefox 68  | [484/555](http://html5test.com/s/7117f247c20de319.html) | 初期ビルド |
 
 ## 計測環境
 
