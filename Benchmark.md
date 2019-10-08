@@ -101,7 +101,7 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 ## DOM ベンチマーク
 ### [Speedometer 2.0 (Higher is Better)](https://browserbench.org/Speedometer2.0/) 
 
-Apple がしっかりメンテしているアプリレベルの DOM ベンチ。但し結果の内訳が表示されないので Preact や Inferno など組込で使いたいハイパフォーマンスフレームワークの処理時間だけを確認するような使い方ができない (Preact や Inferno でちゃんと動くベンチ求む)。
+Apple がしっかりメンテしているアプリレベルの DOM ベンチ。但し結果の内訳が表示されないので Preact, Inferno, Svelte など組込で使いたいハイパフォーマンスフレームワークの処理時間だけを確認するような使い方ができない (Preact, Inferno, Svelte でちゃんと動くベンチ求む)。
 
 note: [2.0 リリースの説明](https://webkit.org/blog/8063/speedometer-2-0-a-benchmark-for-modern-web-app-responsiveness/)
 
