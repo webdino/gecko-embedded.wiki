@@ -101,6 +101,8 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 ## DOM ベンチマーク
 ### [Speedometer 2.0 (Higher is Better)](https://browserbench.org/Speedometer2.0/) 
 
+Apple がしっかりメンテしているアプリレベルの DOM ベンチ。但し結果の内訳が表示されないので Preact や Inferno など組込で使いたいハイパフォーマンスフレームワークの処理時間だけを確認するような使い方ができない (Preact や Inferno でちゃんと動くベンチ求む)。
+
 note: [2.0 リリースの説明](https://webkit.org/blog/8063/speedometer-2-0-a-benchmark-for-modern-web-app-responsiveness/)
 
 | Board  | Browser    | Result | Note |
@@ -122,7 +124,7 @@ note: [2.0 リリースの説明](https://webkit.org/blog/8063/speedometer-2-0-a
 | Raspberry Pi 3       | Firefox XX  |              | 要計測 |
 | R-Car M3 Starter Kit | Firefox 60  | 9.18 ±0.11   | 画面解像度: 1024x768 |
 | RZ/G2E               | Firefox 60  |   ±  | IonMonkey未対応 |
-| RZ/G2E               | Firefox 68  | 4.16 ±0.051  | 初期ビルド |
+| RZ/G2E               | Firefox 68  | 4.462 ±0.039  | 初期ビルド |
 
 
 ### [dom-reconciler-bench](https://somebee.github.io/dom-reconciler-bench/)
@@ -132,7 +134,7 @@ IMBA (高速軽量が売りの Memoized DOM フレームワーク) 開発元の�
 | Board  | Browser    | Result | Note |
 | -----: | ---------: | -----: | ---: |
 | RZ/G2E | Firefox 60 | IMBA: , React: , Vue:  (ops/s) | 1280x720, IonMonkey未対応 |
-| RZ/G2E | Firefox 68 | IMBA: , React: , Vue:  (ops/s) | 初期ビルド, 1280x720, gfx.webrender.all = true |
+| RZ/G2E | Firefox 68 | IMBA: 2825, React: 72.42, Vue: 23.70 (ops/s) | 初期ビルド, 1280x720, gfx.webrender.all = true |
 
 
 ## Style/Layout ベンチマーク
@@ -175,13 +177,13 @@ IMBA (高速軽量が売りの Memoized DOM フレームワーク) 開発元の�
 
 ### [HTML5 Speed Reading (Shorter is Better)](https://testdrive-archive.azurewebsites.net/Performance/SpeedReading/Default.html)
 
-
 | Board        | Browser    | Result      | Note                |
 | -----------: | ---------: | ----------: | ------------------: |
 | iWave RZ/G1M | Firefox 52 | 1348 sec (12fps, average draw 80ms) | 画面解像度: 800x480, GPU Composition OFF |
 | iWave RZ/G1M | Firefox 52 | 873 sec (40fps, average draw 25ms) | 画面解像度: 800x480 |
 | iWave RZ/G1M | Firefox 60 | 727 sec (55fps, average draw 18ms) | 画面解像度: 800x480 |
 | R-Car M3 Starter Kit | Firefox 60  | 61 sec (52fps, average draw 19ms) | 画面解像度: 800x600 |
+| RZ/G2E               | Firefox 68  | 3604 sec | 1280x720px, WebRender 有効 |
 
 
 ## Animation ベンチマーク
@@ -191,10 +193,11 @@ IMBA (高速軽量が売りの Memoized DOM フレームワーク) 開発元の�
 
 | Board                | Browser    | Result        | Note                |
 | -------------------: | ---------: | ------------: | ------------------: |
-| Raspberry Pi 3B      | Firefox 52 | 5.20 ±6.98%   | 画面解像度: 1280x720 |
-| iWave RZ/G1M         | Firefox 52 | 1.04 ±8.95%   | 画面解像度: 800x480 |
-| iWave RZ/G1M         | Firefox 60 | 16.45 ±10.26% | 画面解像度: 800x480 |
-| R-Car M3 Starter Kit | Firefox 60 | 16.65 ±16.43% | 画面解像度: 800x600 |
+| Raspberry Pi 3B      | Firefox 52 | 5.20 ±6.98%   | 1280x720px, 数値低すぎ無意味 |
+| iWave RZ/G1M         | Firefox 52 | 1.04 ±8.95%   | 800x480px, 数値低すぎ無意味 |
+| iWave RZ/G1M         | Firefox 60 | 16.45 ±10.26% | 800x480px |
+| R-Car M3 Starter Kit | Firefox 60 | 16.65 ±16.43% | 800x480px |
+| R-Car M3 Starter Kit | Firefox 60 | 16.65 ±16.43% | 800x480px |
 
 画面サイズ依存に注意。また、[リリース記事](https://webkit.org/blog/6943/motionmark-a-new-graphics-benchmark/) や [about ページ](https://browserbench.org/MotionMark/about.html) に書かれているとおりターゲット解像度によって動作モードが変わるため、実行時のモードも記録しておきたい
 - Small: 568 x 320, targeting mobile phones
@@ -204,6 +207,10 @@ IMBA (高速軽量が売りの Memoized DOM フレームワーク) 開発元の�
 ### [MortionMark 1.1](https://browserbench.org/MotionMark1.1/)
 
 [2018/10 に新しいバージョンをリリース](https://webkit.org/blog/8434/motionmark-1-1/)
+
+| Board                | Browser    | Result        | Note                |
+| -------------------: | ---------: | ------------: | ------------------: |
+| RZ/G2E               | Firefox 68 |   1.13 ±4.41% | 1280x720px, 数値低すぎ無意味 |
 
 ### [Chalkboard HTML5 Benchmark](https://testdrive-archive.azurewebsites.net/performance/chalkboard/)
 
@@ -332,7 +339,7 @@ SunSpider などのような JavaScript ベンチ (Octane のサブセット) �
 | iWave RZ/G1M         | Firefox 60  | 477      | 201810 build         |
 | R-Car M3 Starter Kit | Firefox 60  | 477      |                      |
 | RZ/G2E               | Firefox 60  | 489/555  |                      |
-| RZ/G2E               | Firefox 68  | 481/555  | 初期ビルド |
+| RZ/G2E               | Firefox 68  | 484/555  | 初期ビルド |
 
 ## 計測環境
 
