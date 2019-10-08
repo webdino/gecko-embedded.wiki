@@ -5,7 +5,7 @@
 - **[Tanzanite](https://gem-tanzanite.github.io/)**
   - 組込MHI向けサンプルを作る [Project Tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io) で用意したもの。タッチ操作限定でスワイプ、2D/3D トランジション、動画再生などを確認するのに使える
 
-- **[RealWorld](https://github.com/sveltejs/realworld)
+- **[RealWorld](https://github.com/sveltejs/realworld)**
   - 各フレームワークで実アプリを想定した Spec を満たした実装をしているサンプル集
 - **[Flux Slider](http://www.joelambert.co.uk/flux/)**
   - 2D/3D Transform でスライドをめくる処理のサンプル
