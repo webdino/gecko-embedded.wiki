@@ -28,11 +28,11 @@ Apple がメンテしていた古典的な JavaScript ベンチマーク。単�
 | iWave RZ/G1M         | Firefox 52  | 1119.5ms | 201711 build, BSP2.0 |
 | iWave RZ/G1M         | Firefox 60  | 1110.1ms |                      |
 | Raspberry Pi 3       | Firefox 52  | 1733.7ms |                      |
-| R-Car M3 Starter Kit | Firefox 60  | 1737.3ms | aarch64: IonMonkey未対応 |
-| R-Car M3 Starter Kit | Firefox 60  | 1088.3ms | aarch64, 初期ビルド |
-| RZ/G2E               | Firefox 60  | 4357.1ms | aarch64, IonMonkey未対応 |
-| RZ/G2E               | Firefox 68  | 3054.6ms ±2.7% | aarch64, 初期ビルド |
-| RZ/G2E               | Firefox 68  | 5157.9ms ±1.6% | aarch64, 初期ビルド, javascript.options.ion = false |
+| R-Car M3 Starter Kit | Firefox 60  | 1737.3ms | IonMonkey未対応 |
+| R-Car M3 Starter Kit | Firefox 60  | 1088.3ms | 初期ビルド |
+| RZ/G2E               | Firefox 60  | 4357.1ms | IonMonkey未対応 |
+| RZ/G2E               | Firefox 68  | 3054.6ms ±2.7% | 初期ビルド |
+| RZ/G2E               | Firefox 68  | 5157.9ms ±1.6% | 初期ビルド, javascript.options.ion = false |
 
 ### [Octan 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
 
@@ -40,18 +40,18 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 
 | Board                | Browser     | Result | Note                 |
 | -------------------: | ----------: | -----: | -------------------: |
-| Dragon Board 410c    | Firefox 45  | 2830   | (aarch32)            |
-| Dragon Board 410c    | Chromium 56 | 2672   | Android (aarch64)    |
-| Rock Pi 4B           | Firefox 60  | 936    | Debian (aarch64)     |
+| Dragon Board 410c    | Firefox 45  | 2830   | aarch32              |
+| Dragon Board 410c    | Chromium 56 | 2672   | Android, aarch64     |
+| Rock Pi 4B           | Firefox 60  | 936    | Debian, aarch64      |
 | iWave RZ/G1M         | Firefox 52  | 3715   | 201711 build, BSP2.0 |
 | iWave RZ/G1M         | Firefox 60  | 4680   |                      |
 | Raspberry Pi 3       | Chromium 60 | 2510   |                      |
 | Raspberry Pi 3       | Firefox 52  | 2700   |                      |
-| R-Car M3 Starter Kit | Firefox 60  | 820    | aarch64: IonMonkey未対応 |
-| R-Car M3 Starter Kit | Firefox 68  | 3131   | aarch64, 初期ビルド |
-| RZ/G2E               | Firefox 60  | 312    | aarch64, IonMonkey未対応 |
-| RZ/G2E               | Firefox 68  | 1073   | aarch64, 初期ビルド |
-| RZ/G2E               | Firefox 68  | 281    | aarch64, 初期ビルド, javascript.options.ion = false |
+| R-Car M3 Starter Kit | Firefox 60  | 820    | IonMonkey未対応 |
+| R-Car M3 Starter Kit | Firefox 68  | 3131   | 初期ビルド |
+| RZ/G2E               | Firefox 60  | 312    | IonMonkey未対応 |
+| RZ/G2E               | Firefox 68  | 1073   | 初期ビルド |
+| RZ/G2E               | Firefox 68  | 281    | 初期ビルド, javascript.options.ion = false |
 
 ### [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
 
@@ -74,9 +74,9 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 | iWave RZ/G1M         | Firefox 60  | 7367.6ms  |      |
 | Raspberry Pi 3       | Chromium 60 | 13840.4ms |      |
 | Raspberry Pi 3       | Firefox 52  | 13302.4ms |      |
-| R-Car M3 Starter Kit | Firefox 60  | 58018.3ms | aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129) |
-| RZ/G2E               | Firefox 60  | 180670.2ms ±0.6% | aarch64, IonMonkey未対応 |
-| RZ/G2E               | Firefox 68  |  34038.2ms ±3.6% | aarch64, 初期ビルド |
+| R-Car M3 Starter Kit | Firefox 60  | 58018.3ms | IonMonkey未対応 |
+| RZ/G2E               | Firefox 60  | 180670.2ms ±0.6% | IonMonkey未対応 |
+| RZ/G2E               | Firefox 68  |  34038.2ms ±3.6% | 初期ビルド |
 
 ### [JetStream 1.1 (Higher is better)](https://browserbench.org/JetStream1.1/)
 
@@ -87,22 +87,31 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 | iWave RZ/G1M         | Firefox 60           | 27.656 |      |
 | Raspberry Pi 3       | Chromium 60          | 15.240 |      |
 | Raspberry Pi 3       | Firefox 52           | 17.226 |      |
-| R-Car M3 Starter Kit | Firefox 60           | 7.0776 | aarch64: [IonMonkey未対応](https://bugzilla.mozilla.org/show_bug.cgi?id=1380129) |
-| RZ/G2E               | Firefox 60  |  ms | aarch64, IonMonkey未対応 |
-| RZ/G2E               | Firefox 68  | 8.5993 ± 0.52380 | aarch64, 初期ビルド |
+| R-Car M3 Starter Kit | Firefox 60           | 7.0776 | IonMonkey未対応 |
+| RZ/G2E               | Firefox 60  |  ms | IonMonkey未対応 |
+| RZ/G2E               | Firefox 68  | 8.5993 ± 0.52380 | 初期ビルド |
 
 ### [JetStream 2 (Higher is better)](https://browserbench.org/JetStream/)
 
 | Board                | Browser              | Result | Note |
 | -------------------: | -------------------: | -----: | ---: |
-| RZ/G2E               | Firefox 60           |        | aarch64, IonMonkey未対応 |
-| RZ/G2E               | Firefox 68           |  4.810 | aarch64, 初期ビルド |
+| RZ/G2E               | Firefox 60           |        | IonMonkey未対応 |
+| RZ/G2E               | Firefox 68           |  4.810 | 初期ビルド |
 
 ## DOM ベンチマーク
-### [Speedometer (Higher is Better)](http://browserbench.org/Speedometer/) 
+### [Speedometer 2.0 (Higher is Better)](https://browserbench.org/Speedometer2.0/) 
 
-解像度が一定以上ないと正確な値が出ないことに注意 (解像度が低いと起動画面にその旨表示される)。
-このベンチは Chrome の方が得意だが理由は未調査。
+note: [2.0 リリースの説明](https://webkit.org/blog/8063/speedometer-2-0-a-benchmark-for-modern-web-app-responsiveness/)
+
+| Board  | Browser    | Result | Note |
+| -----: | ---------: | -----: | ---: |
+| RZ/G2E | Firefox 60 |  ±  | IonMonkey未対応 |
+| RZ/G2E | Firefox 68 |  ±  | 初期ビルド, gfx.webrender.all = true |
+
+
+### [Speedometer (Higher is Better, obsolete)](http://browserbench.org/Speedometer/) 
+
+解像度が 850x650px 以上ないと正確な値が出ないことに注意 (解像度が低いと起動画面にその旨表示される)。このベンチは明らかに Chrome の方が得意だが理由は未調査。
 
 | Board                | Browser     | Result       | Note                |
 | -------------------: | ----------: | -----------: | ------------------: |
@@ -112,8 +121,18 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 | Raspberry Pi 3       | Chromium 60 | 15.26 ±0.10  | 画面解像度: 640x480 |
 | Raspberry Pi 3       | Firefox XX  |              | 要計測 |
 | R-Car M3 Starter Kit | Firefox 60  | 9.18 ±0.11   | 画面解像度: 1024x768 |
-| RZ/G2E               | Firefox 60  |   ±  | aarch64, IonMonkey未対応 |
-| RZ/G2E               | Firefox 68  | 4.16 ±0.051  | aarch64, 初期ビルド |
+| RZ/G2E               | Firefox 60  |   ±  | IonMonkey未対応 |
+| RZ/G2E               | Firefox 68  | 4.16 ±0.051  | 初期ビルド |
+
+
+### [dom-reconciler-bench](https://somebee.github.io/dom-reconciler-bench/)
+
+IMBA (高速軽量が売りの Memoized DOM フレームワーク) 開発元の用意した TODO アプリを使った IMBA/React/Vue の DOM 操作ベンチマーク。
+
+| Board  | Browser    | Result | Note |
+| -----: | ---------: | -----: | ---: |
+| RZ/G2E | Firefox 60 | IMBA: , React: , Vue:  (ops/s) | 1280x720, IonMonkey未対応 |
+| RZ/G2E | Firefox 68 | IMBA: , React: , Vue:  (ops/s) | 初期ビルド, 1280x720, gfx.webrender.all = true |
 
 
 ## Style/Layout ベンチマーク
@@ -126,9 +145,9 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 | iWave RZ/G1M         | Firefox 52  | 3.77 ±0.061  | 画面解像度: 800x480, 201711 build, BSP2.0 |
 | iWave RZ/G1M         | Firefox 60  | 6.283 ±0.051 | 画面解像度: 800x480  |
 | R-Car M3 Starter Kit | Firefox 60  | 6.24 ±0.080  | 画面解像度: 1024x768 |
-| RZ/G2E               | Firefox 60  | 2.93 ±0.066  | 画面解像度: FullHD, aarch64, IonMonkey 無効 |
-| RZ/G2E               | Firefox 68  | 2.75 ±0.046  | 画面解像度: FullHD, aarch64, WebRender 無効 |
-| RZ/G2E               | Firefox 68  | 2.90 ±0.069  | 画面解像度: FullHD, aarch64, WebRender 有効 |
+| RZ/G2E               | Firefox 60  | 2.93 ±0.066  | 画面解像度: FullHD, IonMonkey 無効 |
+| RZ/G2E               | Firefox 68  | 2.75 ±0.046  | 画面解像度: FullHD, WebRender 無効 |
+| RZ/G2E               | Firefox 68  | 2.90 ±0.069  | 画面解像度: FullHD, WebRender 有効 |
 
 - 正確な測定には最低 800x650 の解像度が必要とされていることに注意 (低解像度のモノは要再測定)
 
@@ -190,8 +209,8 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 
 | Board        | Browser    | Result      | Note                |
 | -----------: | ---------: | ----------: | ------------------: |
-| RZ/G2E       | Firefox 68 |  357.55 sec | aarch64, 初期ビルド, 1920×1080, gfx.webrender.all = false (default) |
-| RZ/G2E       | Firefox 68 |   45.20 sec | aarch64, 初期ビルド, 1920×1080, gfx.webrender.all = true |
+| RZ/G2E       | Firefox 68 |  357.55 sec | 初期ビルド, 1920×1080, gfx.webrender.all = false (default) |
+| RZ/G2E       | Firefox 68 |   45.20 sec | 初期ビルド, 1920×1080, gfx.webrender.all = true |
 
 ## asm.js / WebAssembly ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
@@ -213,9 +232,9 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 
 | Board  | Browser    | Result | Note |
 | -----: | ---------: | -----: | ---: |
-| RZ/G2E | Firefox 60 | 703564 | aarch64, IonMonkey未対応, rendering: 243810, search: 78707, export: 196446, annotation: 113083, init: 71518 |
-| RZ/G2E | Firefox 68 |  55584 | aarch64, 初期ビルド,       rendering:  13482, search:  7910, export:  10043, annotation:   8857, init: 15292 |
-| RZ/G2E | Firefox 68 | 172903 | aarch64, 初期ビルド, javascript.options.ion = false, rendering: 46768, search: 30551, export: 46831, annotation: 32106, init: 16647 |
+| RZ/G2E | Firefox 60 | 703564 | IonMonkey未対応, rendering: 243810, search: 78707, export: 196446, annotation: 113083, init: 71518 |
+| RZ/G2E | Firefox 68 |  55584 | 初期ビルド,       rendering:  13482, search:  7910, export:  10043, annotation:   8857, init: 15292 |
+| RZ/G2E | Firefox 68 | 172903 | 初期ビルド, javascript.options.ion = false, rendering: 46768, search: 30551, export: 46831, annotation: 32106, init: 16647 |
 
 ## [GUIMark3](http://www.craftymind.com/guimark3/) (Canvas 系ベンチマーク)
 ゲーム的なコンテンツを作る場合じゃない限り重要性は高くないが、Canvas の描画安定性確認にも便利。
@@ -277,11 +296,13 @@ SunSpider などのような JavaScript ベンチ (Octane のサブセット) �
 
 ## その他のベンチマーク (参考)
 
-- Basemark の Basemark Web 3.0: https://web.basemark.com/
+- [UI Benchmark](https://localvoid.github.io/uibench/)
+  - 各種 UI フレームワークを使って (アプリレベルでなくプリミティブな) DOM 操作を行うベンチマーク。フレームワークの確認によく使われているようで Preact, Inferno あたりのテストに使いたいがどうもメンテ不足で動かなかったり Firefox では計測値が 1000 単位だったりで使えなさそう
+- [Basemark Web 3.0](https://web.basemark.com/)
   - 老舗ベンチマーク企業の総合ベンチマークだが重すぎて組み込みテストには向かない
-- WebAudio Benchmark https://github.com/padenot/webaudio-benchmark
+- [WebAudio Benchmark](https://github.com/padenot/webaudio-benchmark)
   - Mozilla が自動テストで監視しているが WebAudio の処理速度は用途的に重要度が低いので計測不要
-- GEM DOMBench https://webdino.github.io/GEM-DOMBench/
+- [GEM DOMBench](https://webdino.github.io/GEM-DOMBench/)
   - 単なる React のコンテンツ例なのだが実行時間確認も可能 https://github.com/webdino/GEM-DOMBench
   - Gecko 60 on RZ/G2E では Total 1294.74sec (chat: 182.40, photo: 659.41, bems: 245.17, graph: 207.76)
   - Gecko 68 on RZ/G2E (初期ビルド) では Total 1345.30sec (chat: 159.64, photo: 796.75, bems: 223.66, graph: 165.24) - 全体的に高速書いている中で photo だけが明らかに遅くなっている
@@ -319,6 +340,9 @@ SunSpider などのような JavaScript ベンチ (Octane のサブセット) �
 
 - OS について
   - Android などと明記されていないものはすべて Open Embedded の標準 BSP を利用
+- CPU Arch について
+  - aarch32 と aarch64 両方ある環境についてはいずれか明記する
+  - RZ/G1 シリーズは aarch32、RZ/G2 シリーズは aarch64 など片方しかないものは割愛
 
 - Dragon Board 410c
   - 購入時初期の Android には Firefox 38 が同梱されている
