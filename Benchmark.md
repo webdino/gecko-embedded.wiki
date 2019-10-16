@@ -199,6 +199,12 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 | R-Car M3 Starter Kit | Firefox 60  | 61 sec (52fps, average draw 19ms) | 画面解像度: 800x600 |
 | RZ/G2E               | Firefox 68  | 3604 sec | 1280x720px, WebRender 有効 |
 
+### [WebGL Dynamic Cubemap](http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html)
+
+| Board        | Browser    | Result | Note |
+| -----------: | ---------: | -----: | ---: |
+| RZ/G2M       | Firefox 68 | 25 fps | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD |
+
 
 ## Animation ベンチマーク
 ### [MotionMark (obsolete)](http://browserbench.org/MotionMark/) - [リリース時の説明](https://webkit.org/blog/6943/motionmark-a-new-graphics-benchmark/)
