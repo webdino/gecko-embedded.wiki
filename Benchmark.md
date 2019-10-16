@@ -52,6 +52,7 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 | RZ/G2E               | Firefox 60  | 312    | IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  | 1073   | 初期ビルド |
 | RZ/G2E               | Firefox 68  | 281    | 初期ビルド, javascript.options.ion = false |
+| RZ/G2M               | Firefox 68  | 3638   | 2019-10-16 WIPビルド gfx.webrender.all = true, FullHD |
 
 ### [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
 
@@ -99,7 +100,7 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 | RZ/G2E               | Firefox 68           |  4.810 | 初期ビルド |
 
 ## DOM ベンチマーク
-### [Speedometer 2.0 (Higher is Better)](https://browserbench.org/Speedometer2.0/) 
+### [Speedometer 2.0 (Higher is Better)](https://browserbench.org/Speedometer2.0/)
 
 Apple がしっかりメンテしているアプリレベルの DOM ベンチ。但し結果の内訳が表示されないので Preact, Inferno, Svelte など組込で使いたいハイパフォーマンスフレームワークの処理時間だけを確認するような使い方ができない (Preact, Inferno, Svelte でちゃんと動くベンチ求む)。
 
@@ -109,9 +110,10 @@ note: [2.0 リリースの説明](https://webkit.org/blog/8063/speedometer-2-0-a
 | -----: | ---------: | -----: | ---: |
 | RZ/G2E | Firefox 60 | 2.46 ±0.064 | IonMonkey未対応 |
 | RZ/G2E | Firefox 68 | 3.09 ±0.064 | 初期ビルド, gfx.webrender.all = true |
+| RZ/G2M | Firefox 68 | 8.56 ±0.095 | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD |
 
 
-### [Speedometer (Higher is Better, obsolete)](http://browserbench.org/Speedometer/) 
+### [Speedometer (Higher is Better, obsolete)](http://browserbench.org/Speedometer/)
 
 解像度が 850x650px 以上ないと正確な値が出ないことに注意 (解像度が低いと起動画面にその旨表示される)。このベンチは明らかに Chrome の方が得意だが理由は未調査。
 
@@ -135,6 +137,7 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 | -----: | ---------: | -----: | ---: |
 | RZ/G2E | Firefox 60 | IMBA: 1144, React: 45.61, Vue: 33.56 (ops/s) | 1280x720, IonMonkey未対応 |
 | RZ/G2E | Firefox 68 | IMBA: 2825, React: 72.42, Vue: 23.70 (ops/s) | 初期ビルド, 1280x720, gfx.webrender.all = true |
+| RZ/G2M | Firefox 68 | IMBA: 22912, React: 283 Vue: 166 (ops/s) | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD |
 
 
 ### [ToDoMVC Benchmark (smaller is better, preact fork 1.0.0)](https://developit.github.io/preact-perf/)
@@ -145,6 +148,7 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 | -----: | ---------: | -----: | ---: |
 | RZ/G2E | Firefox 60 | Mithril： 1352, Preact: 1614, Vue: 2412, Vanilla: 3639, Elm: 9521, React: 10204, Angular: 17840 | 1280x720, IonMonkey未対応 |
 | RZ/G2E | Firefox 68 | Mithril： 1169, Preact: 1797, Vue: 2378, Vanilla: 4509, Elm: 3680, React: 7729, Angular: 12042 | 初期ビルド, 1280x720, gfx.webrender.all = true |
+| RZ/G2M | Firefox 68 | Mithril: 510, Preact: 563, Vue: 792, Vanilla: 1880, Elm: 1919, React: 3165, Angular: 4340, Mercury: 710, Knockout: 1983, Om: 1974, Backbone: 2741, Reactive: 6832, Ember: 8032, choo: 52774 | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD |
 
 
 ## Style/Layout ベンチマーク
@@ -230,6 +234,7 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 | RZ/G2E       | Firefox 60 | 263.58 sec | 1280x720px,  IonMonkey未対応 |
 | RZ/G2E       | Firefox 68 | 357.55 sec | 初期ビルド, 1920×1080, gfx.webrender.all = false (default) |
 | RZ/G2E       | Firefox 68 |  45.20 sec | 初期ビルド, 1920×1080, gfx.webrender.all = true |
+| RZ/G2M       | Firefox 68 |  14.47 sec | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD |
 
 ## asm.js / WebAssembly ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
@@ -254,13 +259,14 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | RZ/G2E | Firefox 60 | 703564 | IonMonkey未対応, rendering: 243810, search: 78707, export: 196446, annotation: 113083, init: 71518 |
 | RZ/G2E | Firefox 68 |  55584 | 初期ビルド,       rendering:  13482, search:  7910, export:  10043, annotation:   8857, init: 15292 |
 | RZ/G2E | Firefox 68 | 172903 | 初期ビルド, javascript.options.ion = false, rendering: 46768, search: 30551, export: 46831, annotation: 32106, init: 16647 |
+| RZ/G2M | Firefox 68 |  12431 | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD, 3370 ms, 1913 ms, 2312 ms, 2099 ms, 2737 ms |
 
 ## [GUIMark3](http://www.craftymind.com/guimark3/) (Canvas 系ベンチマーク)
 ゲーム的なコンテンツを作る場合じゃない限り重要性は高くないが、Canvas の描画安定性確認にも便利。
 画面解像度がある程度大きくないと描画対象が一部だけになること、60fps で頭打ちになるので低性能ボード間の比較にしか使えないことに注意。
 
 ### [GUIMark3 HTML5 Bitmap](http://www.craftymind.com/factory/guimark3/bitmap/GM3_JS_Bitmap.html)
-  
+
 | Board                | Browser              | Result   | Note                |
 | -------------------: | -------------------: | -------: | ------------------: |
 | Dragon Board 410c    | Firefox 45 (aarch32) | 19.03fps |                     |
@@ -303,13 +309,14 @@ SunSpider などのような JavaScript ベンチ (Octane のサブセット) �
 
 | Board                | Browser              | Result   | Note                |
 | -------------------: | -------------------: | -------: | ------------------: |
-| Raspberry Pi 3       | Firefox 52           | 7501 | JS 2369, Layout 167, SVG 115, Periodic 282, Tree 2130, Birds 542, Invaders 1122, Collision 774, 画面解像度 1280x720 | 
-| Raspberry Pi 3       | Firefox 52           | 7251 | JS 2453, Layout 155, SVG 109, Periodic 274, Tree 1986, Birds 515, Invaders 1083, Collision 676, 画面解像度 FullHD | 
-| Raspberry Pi 3       | Firefox 52 (no Ion)  | 4466 | JS 203, Layout 155, SVG 107, Periodic 265, Tree 1930, Birds 394, Invaders 918, Collision 494, 画面解像度 FullHD, IonMonkey 無効化したときのスコア。 | 
+| Raspberry Pi 3       | Firefox 52           | 7501 | JS 2369, Layout 167, SVG 115, Periodic 282, Tree 2130, Birds 542, Invaders 1122, Collision 774, 画面解像度 1280x720 |
+| Raspberry Pi 3       | Firefox 52           | 7251 | JS 2453, Layout 155, SVG 109, Periodic 274, Tree 1986, Birds 515, Invaders 1083, Collision 676, 画面解像度 FullHD |
+| Raspberry Pi 3       | Firefox 52 (no Ion)  | 4466 | JS 203, Layout 155, SVG 107, Periodic 265, Tree 1930, Birds 394, Invaders 918, Collision 494, 画面解像度 FullHD, IonMonkey 無効化したときのスコア。 |
 | iWave RZ/G1M         | Firefox 60           | todo... |  |
 | RZ/G2E               | Firefox 60 (no Ion)  | 3276 | 初期ビルド。 JS 246, Layout 217, SVG 182, Periodic 176, Tree 988, Birds 476, Invaders 553, Collision 438 |
 | RZ/G2E               | Firefox 68           | 8132 | 初期ビルド, 1920×1080, gfx.webrender.all = true, JS 1162, Layout 512, SVG 4764, Periodic 235, Tree 0, Birds 403, Invaders 549, Collision 507 |
 | RZ/G2E               | Firefox 68           | 4939 | 初期ビルド, 1920×1080, gfx.webrender.all = false (default), JS 980, Layout 303, SVG 350, Periodic 250, Tree 1455, Birds 439, Invaders 596, Collision 566 |
+| RZ/G2M               | Firefox 68           | 17274 | 2019-10-16 WIPビルド gfx.webrender.all = true, FullHD, 3190,913,6872,607,2169,956,1511,1056 |
 
 一部の環境では実行後の結果ランキング表示時にエラーがでて停止するコンソールのログから個別スコアが分かる。スコアが 0 になっているものが含まれる場合は該当テストが実施できておらずスコア比較にならないので注意。
 
