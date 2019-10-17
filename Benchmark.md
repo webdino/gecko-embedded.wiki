@@ -199,11 +199,22 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 | R-Car M3 Starter Kit | Firefox 60  | 61 sec (52fps, average draw 19ms) | 画面解像度: 800x600 |
 | RZ/G2E               | Firefox 68  | 3604 sec | 1280x720px, WebRender 有効 |
 
-### [WebGL Dynamic Cubemap](http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html)
+### [WebGL Samples](https://webglsamples.org/) - [WebGL Aquarium](https://webglsamples.org/aquarium/aquarium.html)
+
+ベンチマークという感じではないが WebGL 初期からあるサンプルコンテンツとして用意された伝統の水槽デモ。
 
 | Board        | Browser    | Result | Note |
 | -----------: | ---------: | -----: | ---: |
-| RZ/G2M       | Firefox 68 | 25 fps | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD |
+| RZ/G2M       | Firefox 68 | 21fps@500fish, 17fps@1000fish, 8fps@5000fish, 5fps@10000fish | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD |
+
+
+### [WebGL Samples](https://webglsamples.org/) - [WebGL Dynamic Cubemap](http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html)
+
+ベンチマークという感じではないが WebGL 初期からあるサンプルコンテンツ。比較的軽量な WebGL サンプル
+
+| Board        | Browser    | Result | Note |
+| -----------: | ---------: | -----: | ---: |
+| RZ/G2M       | Firefox 68 | (25 fps) | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD, 何らかの原因でWebGLが25fps頭打ちとなっており性能評価になっていない |
 
 
 ## Animation ベンチマーク
