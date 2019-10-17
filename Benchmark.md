@@ -253,6 +253,30 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 | RZ/G2E       | Firefox 68 |  45.20 sec | 初期ビルド, 1920×1080, gfx.webrender.all = true |
 | RZ/G2M       | Firefox 68 |  14.47 sec | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD |
 
+### [OrangeMark](http://orange-opensource.github.com/orangemark/)
+
+CSS3 によるアニメーションなどを要素を増やしつつ行い 30fps 以上を維持できるかテストするベンチマーク。描画領域以上なら解像度は (メモリ使用量以外) 影響なし。一定時間アニメーションさせて確認するタイプで性能に依らず実行時間が長いことに注意。
+
+| Board        | Browser    | Result      | Note                |
+| -----------: | ---------: | ----------: | ------------------: |
+| RZ/G2E       | Firefox 60 |  | IonMonkey未対応 |
+| RZ/G2E       | Firefox 68 |  | 初期ビルド, gfx.webrender.all = false (default) |
+| RZ/G2E       | Firefox 68 |  | 初期ビルド, gfx.webrender.all = true |
+| RZ/G2M       | Firefox 68 |  | 2019-10-16 WIPビルド, gfx.webrender.all = false (default) |
+| RZ/G2M       | Firefox 68 |  | 2019-10-16 WIPビルド, gfx.webrender.all = true |
+
+### [WebVizBench](http://webvizbench.com/Default.htm?skipdetect)
+
+IE9 の GPU アクセラレーション対応をデモするために作られたベンチマーク。
+
+| Board        | Browser    | Result      | Note                |
+| -----------: | ---------: | ----------: | ------------------: |
+| RZ/G2E       | Firefox 60 |  | IonMonkey未対応 |
+| RZ/G2E       | Firefox 68 |  | 初期ビルド, gfx.webrender.all = false (default) |
+| RZ/G2E       | Firefox 68 |  | 初期ビルド, gfx.webrender.all = true |
+| RZ/G2M       | Firefox 68 |  | 2019-10-16 WIPビルド, gfx.webrender.all = false (default) |
+| RZ/G2M       | Firefox 68 |  | 2019-10-16 WIPビルド, gfx.webrender.all = true | 
+
 ## asm.js / WebAssembly ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
 
