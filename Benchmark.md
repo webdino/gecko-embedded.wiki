@@ -263,7 +263,7 @@ CSS3 によるアニメーションなどを要素を増やしつつ行い 30fps
 | RZ/G2E       | Firefox 68 |  | 初期ビルド, gfx.webrender.all = false (default) |
 | RZ/G2E       | Firefox 68 |  | 初期ビルド, gfx.webrender.all = true |
 | RZ/G2M       | Firefox 68 |  | 2019-10-16 WIPビルド, gfx.webrender.all = false (default) |
-| RZ/G2M       | Firefox 68 |  | 2019-10-16 WIPビルド, gfx.webrender.all = true |
+| RZ/G2M       | Firefox 68 | 2D 8.61, 3D 6.40, Canvas 6.50 | 2019-10-16 WIPビルド, gfx.webrender.all = true |
 
 ### [WebVizBench](http://webvizbench.com/Default.htm?skipdetect)
 
