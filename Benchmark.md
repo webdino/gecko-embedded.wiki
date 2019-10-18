@@ -210,11 +210,11 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 
 ### [WebGL Samples](https://webglsamples.org/) - [WebGL Dynamic Cubemap](http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html)
 
-ベンチマークという感じではないが WebGL 初期からあるサンプルコンテンツ。比較的軽量な WebGL サンプル
+ベンチマークという感じではないが WebGL 初期からあるサンプルコンテンツ。比較的軽量な WebGL サンプル。
 
 | Board        | Browser    | Result | Note |
 | -----------: | ---------: | -----: | ---: |
-| RZ/G2M       | Firefox 68 | (25 fps) | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD, 何らかの原因でWebGLが25fps頭打ちとなっており性能評価になっていない |
+| RZ/G2M       | Firefox 68 | (25-27 fps) | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD, 画面解像度依存の頭打ち |
 
 
 ## Animation ベンチマーク
