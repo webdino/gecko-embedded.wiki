@@ -259,10 +259,10 @@ CSS3 によるアニメーションなどを要素を増やしつつ行い 30fps
 
 | Board        | Browser    | Result      | Note                |
 | -----------: | ---------: | ----------: | ------------------: |
-| RZ/G2E       | Firefox 60 |  | IonMonkey未対応 |
-| RZ/G2E       | Firefox 68 |  | 初期ビルド, gfx.webrender.all = false (default) |
-| RZ/G2E       | Firefox 68 |  | 初期ビルド, gfx.webrender.all = true |
-| RZ/G2M       | Firefox 68 |  | 2019-10-16 WIPビルド, gfx.webrender.all = false (default) |
+| RZ/G2E       | Firefox 60 | 2D , 3D , Canvas  | IonMonkey未対応 |
+| RZ/G2E       | Firefox 68 | 2D , 3D , Canvas  | 初期ビルド, gfx.webrender.all = false (default) |
+| RZ/G2E       | Firefox 68 | 2D , 3D , Canvas  | 初期ビルド, gfx.webrender.all = true |
+| RZ/G2M       | Firefox 68 | 2D 8.30, 3D 4.50, Canvas 5.75 | 2019-10-16 WIPビルド, gfx.webrender.all = false (default) |
 | RZ/G2M       | Firefox 68 | 2D 8.61, 3D 6.40, Canvas 6.50 | 2019-10-16 WIPビルド, gfx.webrender.all = true |
 
 ### [WebVizBench (Higher is better)](http://webvizbench.com/Default.htm?skipdetect)
