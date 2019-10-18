@@ -274,7 +274,7 @@ IE9 の GPU アクセラレーション対応をデモするために作られ�
 | RZ/G2E       | Firefox 60 |  | IonMonkey未対応 |
 | RZ/G2E       | Firefox 68 |  | 初期ビルド, gfx.webrender.all = false (default) |
 | RZ/G2E       | Firefox 68 |  | 初期ビルド, gfx.webrender.all = true |
-| RZ/G2M       | Firefox 68 |  | 2019-10-16 WIPビルド, gfx.webrender.all = false (default) |
+| RZ/G2M       | Firefox 68 | 2880 / 3.48fps @ 1920x1080 | 2019-10-16 WIPビルド, gfx.webrender.all = false (default) |
 | RZ/G2M       | Firefox 68 | 2930 / 3.44fps @ 1920x1080 | 2019-10-16 WIPビルド, gfx.webrender.all = true | 
 
 ## asm.js / WebAssembly ベンチマーク
