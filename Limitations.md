@@ -24,7 +24,7 @@ Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
 - Push 通知非対応
   - API サポートは設定でオンに出来てもバックエンドの実装が必要
 
-現時点では Renesas RZ/G2 上の Gecko で共通の制限事項だが解消見込みがあるもの
+現時点では Renesas RZ/G2 上の Gecko で共通の制限事項だが解消方法が分かっているか解消の見込みがあるもの
 - WebGL2 非対応 [issue #81](https://github.com/webdino/gecko-embedded/issues/81)
   - GPU は OpenGL ES3 に対応しているが Gecko では WebGL 2 が有効化されない
 - マウスカーソルアイコンが適切に変化しない [issue #79](https://github.com/webdino/gecko-embedded/issues/79)
@@ -59,8 +59,10 @@ Renesas RZ/G2 上の Gecko 68 に限った制限事項
 - 音声
   - 音声を出すにはカーネルの設定変更が必要
 - WebRTC
-  - 現状デフォルトの BSP に UVC モジュールが入っていないが入れれば動作する [issue #76](https://github.com/webdino/gecko-embedded/issues/76)
-  - WebRTC のコーデックとして H.264 はサポートしておらず、VP8,9 等を利用する必要があります
+  - 現状デフォルトの BSP に UVC モジュールが入っていないため使えない (モジュールを入れれば動作する) [issue #76](https://github.com/webdino/gecko-embedded/issues/76)
+  - WebRTC のコーデックとして H.264 はサポートしておらず、VP8,9 等を利用する必要がある
+- WebGL
+  - WebGL 2.0 が
 
 ## 未検証 API
 開発ボードがサポートするハードウェア、BSP でサポートするモジュールなどの制約などがあり、実機での動作が未検証な (動作しないという意味ではない)  API については次の通りです (WPT テストなどは通っているものも含む):
