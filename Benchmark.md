@@ -34,7 +34,7 @@ Apple がメンテしていた古典的な JavaScript ベンチマーク。単�
 | RZ/G2E               | Firefox 68  | 3054.6ms ±2.7% | 初期ビルド |
 | RZ/G2E               | Firefox 68  | 5157.9ms ±1.6% | 初期ビルド, javascript.options.ion = false |
 
-### [Octan 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
+### [Octane 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
 
 Chrome の JavaScript エンジン開発の指標として Google が開発・利用してきたベンチマークであり、Chrome ブラウザ間比較には不適であることに注意。他のブラウザにスコアが追いつかれてからはベンチマーク指標では開発しないと宣言し Google は開発を終了している。
 
