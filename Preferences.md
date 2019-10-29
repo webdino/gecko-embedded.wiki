@@ -52,6 +52,10 @@ WebRender について: https://wiki.mozilla.org/Platform/GFX/Quantum_Render
 * gfx.webrender.force-disabled
   * true にすると WebRender を利用しない (自動判断で有効だが無効化したい場合用)
 
+### WebGL
+* webgl.msaa-force
+  * true にすると WebGL anti-aliasing を利用する (自動判断でサポート外扱いされているが使えるハズ)
+
 ### Video Codecs
 * media.mediasource.enabled
   * MSE の有効化
