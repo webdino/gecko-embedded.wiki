@@ -129,7 +129,7 @@ note: [2.0 リリースの説明](https://webkit.org/blog/8063/speedometer-2-0-a
 | RZ/G2E               | Firefox 68  | 4.462 ±0.039  | 初期ビルド |
 
 
-### [dom-reconciler-bench](https://somebee.github.io/dom-reconciler-bench/)
+### [dom-reconciler-bench (Higher is better)](https://somebee.github.io/dom-reconciler-bench/)
 
 IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプリを使った IMBA/React/Vue の DOM 操作ベンチマーク。[js-framework-benchmark](https://github.com/krausest/js-framework-benchmark) を簡単にオンライン自動実行できるならそれを使うのだが...
 
@@ -221,7 +221,7 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 
 
 ## Animation ベンチマーク
-### [MotionMark (obsolete)](http://browserbench.org/MotionMark/) - [リリース時の説明](https://webkit.org/blog/6943/motionmark-a-new-graphics-benchmark/)
+### [MotionMark (Higher is better, obsolete)](http://browserbench.org/MotionMark/) - [リリース時の説明](https://webkit.org/blog/6943/motionmark-a-new-graphics-benchmark/)
 
 このベンチは一定以上の性能のある環境でしか意味が無い。スコアが小さいとき (結果のスコア内訳に 1.00 が並ぶ場合など) は正しく実行・計測出来ていないので要注意。
 
@@ -238,7 +238,7 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 - Medium: 900 x 600, targeting tablets and laptops
 - Large: 1600 x 800, targeting desktops
 
-### [MortionMark 1.1](https://browserbench.org/MotionMark1.1/)
+### [MortionMark 1.1 (Higher is better)](https://browserbench.org/MotionMark1.1/)
 
 [2018/10 に新しいバージョンをリリース](https://webkit.org/blog/8434/motionmark-1-1/)
 
@@ -247,7 +247,7 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 | RZ/G2E               | Firefox 60 |   2.29 ±6.39% | 1280x720px, 数値低すぎ無意味 |
 | RZ/G2E               | Firefox 68 |   1.13 ±4.41% | 1280x720px, 数値低すぎ無意味 |
 
-### [Chalkboard HTML5 Benchmark](https://testdrive-archive.azurewebsites.net/performance/chalkboard/)
+### [Chalkboard HTML5 Benchmark (Smaller is better)](https://testdrive-archive.azurewebsites.net/performance/chalkboard/)
 
 | Board        | Browser    | Result      | Note                |
 | -----------: | ---------: | ----------: | ------------------: |
@@ -347,7 +347,7 @@ Firefox で WebAssemlby のサポートが入ったのは Firefox 52 から (ESR
 | R-Car M3 Starter Kit | Firefox 60           | 16.28fps | 画面解像度: 800x600  |
 
 ## 総合ベンチマーク
-### [AnTuTu HTML5 Benchmark](https://dynamis.github.io/AnTuTu-HTML5-Test/AnTuTu_HTML5_Test/)
+### [AnTuTu HTML5 Benchmark (Higher is better)](https://dynamis.github.io/AnTuTu-HTML5-Test/AnTuTu_HTML5_Test/)
 SunSpider などのような JavaScript ベンチ (Octane のサブセット) からレイアウトテスト、SVG テストから GUIMark のような Canvas 系のベンチなどの組み合わせ。
 元々スマホ向けで過度に重たくなく個別テスト毎のスコアも出してくれ知名度もある。但しトータルスコアが激減して何かと思ったら一部のテストの計測に失敗してスコアが 0 となっていたり、実行できてもバラツキのあるテストがあったりする点に注意。また、グラフィックス系テストも一部 JS エンジン速度依存が大きい点にも注意。最近はランキング表示のエラーで結果表示失敗するので [公式の URL](https://www.antutu.com/html5/) ではなく GitHub のコードをデプロイしたものを使う方が良さそう。
 
