@@ -156,14 +156,15 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 
 | Board                | Browser     | Result       | Note                |
 | -------------------: | ----------: | -----------: | ------------------: |
-| Rock Pi 4B           | Firefox 60  | 9.47 ±0.33   | 画面解像度: FullHD+, Debian, aarch6) |
-| Rock Pi 4B           | Firefox 60  | 13.6 ±0.19   | 画面解像度: FullHD+, Debian, aarch64, max cpu/gpu |
-| iWave RZ/G1M         | Firefox 52  | 3.77 ±0.061  | 画面解像度: 800x480, 201711 build, BSP2.0 |
-| iWave RZ/G1M         | Firefox 60  | 6.283 ±0.051 | 画面解像度: 800x480  |
-| R-Car M3 Starter Kit | Firefox 60  | 6.24 ±0.080  | 画面解像度: 1024x768 |
-| RZ/G2E               | Firefox 60  | 2.93 ±0.066  | 画面解像度: FullHD, IonMonkey 無効 |
-| RZ/G2E               | Firefox 68  | 2.75 ±0.046  | 画面解像度: FullHD, WebRender 無効 |
-| RZ/G2E               | Firefox 68  | 2.90 ±0.069  | 画面解像度: FullHD, WebRender 有効 |
+| Rock Pi 4B           | Firefox 60  | 9.47 ±0.33   | FullHD+, Debian, aarch6) |
+| Rock Pi 4B           | Firefox 60  | 13.6 ±0.19   | FullHD+, Debian, aarch64, max cpu/gpu |
+| iWave RZ/G1M         | Firefox 52  | 3.77 ±0.061  | 800x480, 201711 build, BSP2.0 |
+| iWave RZ/G1M         | Firefox 60  | 6.283 ±0.051 | 800x480  |
+| R-Car M3 Starter Kit | Firefox 60  | 6.24 ±0.080  | 1024x768 |
+| RZ/G2E               | Firefox 60  | 2.93 ±0.066  | FullHD, IonMonkey 無効 |
+| RZ/G2E               | Firefox 68  | 2.75 ±0.046  | FullHD, WebRender 無効 |
+| RZ/G2E               | Firefox 68  | 2.90 ±0.069  | FullHD, WebRender 有効 |
+| RZ/G2M               | Firefox 68  | 11.8 ±0.069 | 2019-10-16 WIPビルド, FullHD, WebRender 有効 |
 
 - 正確な測定には最低 800x650 の解像度が必要とされていることに注意 (低解像度のモノは要再測定)
 
