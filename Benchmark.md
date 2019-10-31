@@ -78,6 +78,7 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 | R-Car M3 Starter Kit | Firefox 60  | 58018.3ms | IonMonkey未対応 |
 | RZ/G2E               | Firefox 60  | 180670.2ms ±0.6% | IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  |  34038.2ms ±3.6% | 初期ビルド |
+| RZ/G2M               | Firefox 68  |   6877.0ms ±0.9% | 2019-10-16 WIPビルド |
 
 ### [JetStream 1.1 (Higher is better)](https://browserbench.org/JetStream1.1/)
 
