@@ -181,6 +181,7 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 | iWave RZ/G1M | Firefox 60 | 60fps@~25fish, 44-54fps@50fish, 32-35fps@100fish, 14-15fps@250fish, 8fps@500fish, 3-4fps@1000fish | 画面解像度: 800x480 |
 | R-Car M3 Starter Kit | Firefox 60  | 60fps@~50fish, 55 - 60fps@100fish, 26fps@250fish, 13-14fps@500fish, 7fps@1000fish | 画面解像度: 800x600 |
 
+
 ### [Fish IE Tank](https://testdrive-archive.azurewebsites.net/Performance/FishIETank/)
 
 | Board        | Browser    | Result      | Note                |
@@ -199,6 +200,7 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 | iWave RZ/G1M | Firefox 60 | 727 sec (55fps, average draw 18ms) | 画面解像度: 800x480 |
 | R-Car M3 Starter Kit | Firefox 60  | 61 sec (52fps, average draw 19ms) | 画面解像度: 800x600 |
 | RZ/G2E               | Firefox 68  | 3604 sec | 1280x720px, WebRender 有効 |
+| RZ/G2M               | Firefox 68  | 2751 sec | FullHD, WebRender 有効 |
 
 ### [WebGL Samples](https://webglsamples.org/) - [WebGL Aquarium](https://webglsamples.org/aquarium/aquarium.html)
 
