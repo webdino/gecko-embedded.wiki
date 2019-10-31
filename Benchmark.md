@@ -152,7 +152,7 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 
 
 ## Style/Layout ベンチマーク
-### [StyleBench](http://perftest.dynamis.jp/StyleBench/)
+### [StyleBench (Higher is better)](http://perftest.dynamis.jp/StyleBench/)
 
 | Board                | Browser     | Result       | Note                |
 | -------------------: | ----------: | -----------: | ------------------: |
