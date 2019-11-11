@@ -1,6 +1,9 @@
 # 制限事項
 Gecko Embedded で移植・サポートしているビルドの主な制限事項をまとめています。
 
+- [Renesas RZ/G2](#renesas-rzg2)
+- [Renesas RZ/G1](#renesas-rzg1)
+
 ## Renesas RZ/G2
 ### Gecko 60/68 共通の制限事項
 Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
