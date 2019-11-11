@@ -28,9 +28,8 @@ Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
   - 高負荷ベンチマーク (OrangeMark などでの GPU 高負荷時？) で不正終了することがある
 
 現時点では Renesas RZ/G2 上の Gecko で共通の制限事項だが解消方法が分かっているか解消の見込みがあるもの
-- WebGL2 非対応 [issue #81](https://github.com/webdino/gecko-embedded/issues/81)
-  - GPU は OpenGL ES3 に対応しているが Gecko では WebGL 2 が有効化されない
 - マウスカーソルアイコンが適切に変化しない [issue #79](https://github.com/webdino/gecko-embedded/issues/79)
+
 
 ### Gecko 60 限定の制限事項
 Renesas RZ/G2 上の Gecko 60 に限った制限事項 (Gecko 68 で解消されるもの) 
@@ -54,10 +53,12 @@ Renesas RZ/G2 上の Gecko 60 に限った制限事項 (Gecko 68 で解消され
 ### Gecko 68 限定の制限事項
 Renesas RZ/G2 上の Gecko 68 に限った制限事項
 
-- 特記事項無し
+- WebGL 利用時に FPS が頭打ちになるなど性能が十分でないことがある [issue #91](https://github.com/webdino/gecko-embedded/issues/91)
+  - [WebGL2 対応 (issue #81)](https://github.com/webdino/gecko-embedded/issues/81) とも関係がある可能性あり・調査中
 
-### デフォルト BSP で動作しない機能
-以下の機能については動作するが、デフォルトの BSP とデフォルト設定では使えない
+
+### デフォルト BSP では動作しない機能
+以下の機能については動作するが、デフォルトの BSP とデフォルト設定では使えない (BSP 側のビルド設定変更などで解決する)
 
 - 音声
   - 音声を出すにはカーネルの設定変更が必要
@@ -65,7 +66,8 @@ Renesas RZ/G2 上の Gecko 68 に限った制限事項
   - 現状デフォルトの BSP に UVC モジュールが入っていないため使えない (モジュールを入れれば動作する) [issue #76](https://github.com/webdino/gecko-embedded/issues/76)
   - WebRTC のコーデックとして H.264 はサポートしておらず、VP8,9 等を利用する必要がある
 
-## 未検証 API
+
+## 未検証・サポート外 API
 開発ボードがサポートするハードウェア、BSP でサポートするモジュールなどの制約などがあり、実機での動作が未検証な (動作しないという意味ではない)  API については次の通りです (WPT テストなどは通っているものも含む):
 
 - [Ambient Light Events](https://developer.mozilla.org/en-US/docs/Web/API/Ambient_Light_Events)
