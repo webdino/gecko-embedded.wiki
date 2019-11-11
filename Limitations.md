@@ -49,6 +49,8 @@ Renesas RZ/G2 上の Gecko 60 に限った制限事項 (Gecko 68 で解消され
   - dom.serviceWorkers.enabled = true にすると Firefox 60 相当の実装で動作します
   - まだ仕様と実装が安定していない段階で ESR ビルドではオフとされた機能であるため利用するならその後の仕様・実装の変更を把握しながら利用してください
 
+機能的な制限事項ではないがメンテナンス上の課題:
+- Gecko 60.5.0 以降にアップグレードできていない [issue #69](https://github.com/webdino/gecko-embedded/issues/69)
 
 ### Gecko 68 限定の制限事項
 Renesas RZ/G2 上の Gecko 68 に限った制限事項
@@ -66,6 +68,12 @@ Renesas RZ/G2 上の Gecko 68 に限った制限事項
   - 現状デフォルトの BSP に UVC モジュールが入っていないため使えない (モジュールを入れれば動作する) [issue #76](https://github.com/webdino/gecko-embedded/issues/76)
   - WebRTC のコーデックとして H.264 はサポートしておらず、VP8,9 等を利用する必要がある
 
+
+## Renesas RZ/G1
+### Gecko 60 の制限事項
+Renesas RZ/G2 上の Gecko 60 における制限事項
+
+- RZ/G1E on VLP 2.1.0 or later にて WebGL が動作しない [issue #90](https://github.com/webdino/gecko-embedded/issues/90)
 
 ## 未検証・サポート外 API
 開発ボードがサポートするハードウェア、BSP でサポートするモジュールなどの制約などがあり、実機での動作が未検証な (動作しないという意味ではない)  API については次の通りです (WPT テストなどは通っているものも含む):
