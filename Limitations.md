@@ -26,7 +26,7 @@ Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
 - 高負荷処理での安定性
   - 高負荷ベンチマーク (OrangeMark などでの GPU 高負荷時？) で不正終了することがある
 - Service Worker は [ESR 60](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/) や [ESR 68 ではデフォルトオフ](https://www.fxsitecompat.dev/ja/docs/2019/service-workers-and-push-notifications-are-disabled-on-firefox-68-esr/)
-  - `dom.serviceWorkers.enabled` と `dom.push.enabled` を `true` にすると有効化されますが、Mozilla としては安定した機能・実装としてサポートしていないことには注意が必要です
+  - `dom.serviceWorkers.enabled` と `dom.push.enabled` を `true` にすると有効化され基本的な動作に支障はありませんが、Mozilla としては安定した機能・実装としてサポートしない扱いとしていることには注意が必要です
 
 現時点では Renesas RZ/G2 上の Gecko で共通の制限事項だが解消方法が分かっているか解消の見込みがあるもの
 - マウスカーソルアイコンが適切に変化しない [issue #79](https://github.com/webdino/gecko-embedded/issues/79)
