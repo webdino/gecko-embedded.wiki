@@ -111,9 +111,11 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 - Web Assembly
   - ...tbd...
 - Service Worker
+  - [ESR では無効化されており](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/) about:config で `dom.serviceWorkers.enabled` や `dom.push.enabled` をオンにすると使えるようになる。インストール済みサービスワーカーの情報は about:serviceworkers にて確認できる。
   - [ ] Service worker demo https://mdn.github.io/sw-test/
     - 非常にシンプルなオフライン対応デモ。SW が有効であれば about:serviceworkers で登録済みリストが表示されるし開発者ツールのネットワークパネルで転送量の欄に ServiceWorker と表示される。
-    - [ESR では無効化されており](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/) about:config で `dom.serviceWorkers.enabled` をオンにすると (ある程度) 使える
+  - [ ] Push Simple Demo https://serviceworke.rs/push-simple_demo.html
+    - プッシュ通知を受けて Web Notification API でダイアログを表示する。
 
 ## ハードウェア連携テスト
 テスト・検証にハードウェアが必要な機能や API です。
