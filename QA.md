@@ -93,12 +93,10 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - H.264 動画単体: https://gem-tanzanite.github.io/video/video_01.m4v
   - [ ] HTML5 Video Destruction http://craftymind.com/factory/html5video/CanvasVideo.html
     - ビデオデコードして Canvas に描画させるデモ。動画をクリックしたらバラバラになりつつ再生されることを確認する
-  - [ ] MPEG-DASH Media Source demo http://dash-mse-test.appspot.com/dash-player.html
-    - YouTube が初期に作ったデモ。 feelings vp9 であれば H.264 再生非対応でもテスト可能。
+  - [ ] ⭐️ Bitmovin Player Demo - HLS fragmented MP4 https://bitmovin.com/demos/hls-fmp4
+    - MP4 動画の HLS 再生テスト。プレイリスト指定するテストもある: https://bitmovin.com/demos/stream-test
   - [ ] Shaka Player Demo (Angle One) https://shaka-player-demo.appspot.com/demo/#asset=https://storage.googleapis.com/shaka-demo-assets/angel-one/dash.mpd
     - DASH 動画ストリーミング (Shaka Player) のサンプル (WebM/MP4)
-  - [ ] Akamai の hls.js テスト https://players.akamai.com/hls/
-    - 用意されているプレイリストは VP9 ではないことに注意。VP9 のプレイリストは Stream (URL) 入力欄に `https://yt-dash-mse-test.commondatastorage.googleapis.com/media/feelings_vp9-20130806-manifest.mpd` などを指定して Load すればテスト可能
 - WebGL
   - [ ] ⭐️ WebGL Report https://webglreport.com/
   - [ ] Basic 2D Animation Example https://codepen.io/dynamis/full/ydBjRV
