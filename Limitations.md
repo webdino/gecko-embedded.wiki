@@ -78,27 +78,34 @@ Renesas RZ/G2 上の Gecko 60 における制限事項
 
 - RZ/G1E on VLP 2.1.0 or later にて WebGL が動作しない [issue #90](https://github.com/webdino/gecko-embedded/issues/90)
 
-## 未検証・サポート外 API
-開発ボードがサポートするハードウェア、BSP でサポートするモジュールなどの制約などがあり、実機での動作が未検証な (動作しないという意味ではない)  API については次の通りです (WPT テストなどは通っているものも含む):
+## サポート対象外 API
+開発ボードがサポートするハードウェアや BSP でサポートするモジュールの制約などにより実機での動作が未検証なものや、動作の確認はしているが組み込みの実際の用途で有用ではないといった理由から、サポート対象としない API は次の通りです (必ずしも動作しないわけではない。WPT テストなどは通っているものも含む):
 
 - [Ambient Light Events](https://developer.mozilla.org/en-US/docs/Web/API/Ambient_Light_Events)
-  - Gecko 62 からサポートする機能だが、光センサー搭載デバイス＆OS 側の API 実装がある環境がないため未検証
+  - Gecko 62 からサポートしている機能だが、光センサー搭載デバイス＆OS 側の API 実装がある環境がないため未検証
+  - 組み込み環境では不要な機能と想定しサポート対象外としている (センサー類の値はネイティブ実装からなど別の方法で得るのが一般的)
 - [Encrypted Media Extension API](https://developer.mozilla.org/en-US/docs/Web/API/Encrypted_Media_Extensions_API)
-  - DRM 対応の CDM (Google WideVine など) が提供されていないので動作するかどうか未検証
+  - DRM 対応コンテンツを CDM (Google WideVine など) と組み合わせてデコード・再生するための機能だが、RZ/G プラットフォーム向けの CDM を DRM 開発企業から提供されていないため使えない (CDM さえあれば動作するのかも未検証)
 - [Gamepad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API)
-  - 単にまだ実デバイスを RZ/G2 に接続して試してない。動作するはず。
+  - USB ゲームパッド (SNES Controller など) を接続しても lsusb には追加されるがドライバがないのかブラウザからは認識されない。ゲームパッド用のドライバを用意するなどすれば動作するはず
+  - 組み込み環境では不要な機能と想定しサポート対象外としているが、需要がある場合は検証・対応を検討する
 - [Geolocation API](https://developer.mozilla.org/ja/docs/Web/API/Geolocation/Using_geolocation)
   - GPS や周囲の LTE 基地局や無線ネットワーク情報などから位置を取得する機能。必要な情報の得られるデバイスさえ接続すれば動作するはずだが未検証
+- [Notification API](https://developer.mozilla.org/ja/docs/Web/API/notification)
+  - 動作はするが OS 側で通知機能を用意しているわけではないため、通知ウィンドウが固定位置ではなくランダムな位置に表示される。通知ウィンドウの設定メニュー表示位置もずれる問題もあり実用的ではない。
+  - 組み込みでは実際には OS 標準 UI に通知する機能を使うのではなく自ら通知メッセージの表示方法まで制御するのが通常であり、サポート対象外として扱う
 - [Orientation API](https://developer.mozilla.org/ja/docs/Web/API/Screen/orientation), event
-  - 対応デバイスがないので未検証。
+  - 傾き・加速度センサー搭載端末がないため未確認
+  - 組み込み環境では不要な機能と想定しサポート対象外としている
 - [Payment Request API](https://developer.mozilla.org/en-US/docs/Web/API/Payment_Request_API)
-  - 課金や認証周りは想定用途外で未検証。
+  - 課金や認証周りは想定用途外で未検証。単にテストしてないだけ。
 - [Presentation API](https://developer.mozilla.org/en-US/docs/Web/API/Presentation_API)
-  - 別画面の操作は想定していないためテストしていない。動いても不思議ではない。
+  - 別画面の操作は想定していないためテストしていない。単にテストしてないだけ。
 - [Resource Timing API](https://developer.mozilla.org/en-US/docs/Web/API/Resource_Timing_API)
   - 動作するハズだが時刻の精度については未検証 (精度を保証しない API なので API 対応自体はしていると言える)
 - [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API)
-  - バイブレーター搭載端末がないので未確認、サポート予定無し
+  - バイブレーター搭載端末がないため未確認
+  - 組み込み環境では不要な機能と想定しサポート対象外としている (振動モーターなど使うにしても Web API そのままで良いケースは少ない)
 - [Web Authn](https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API)
   - Gekco 60 から USB U2F Token のサポートが入ってるはずだが未検証
 - WebVR
