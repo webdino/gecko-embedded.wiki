@@ -25,6 +25,8 @@ Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
   - マウス利用時に範囲選択・ドラッグ操作を行うとクラッシュすることがある
 - 高負荷処理での安定性
   - 高負荷ベンチマーク (OrangeMark などでの GPU 高負荷時？) で不正終了することがある
+- Service Worker は [ESR 60](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/) や [ESR 68 ではデフォルトオフ](https://www.fxsitecompat.dev/ja/docs/2019/service-workers-and-push-notifications-are-disabled-on-firefox-68-esr/)
+  - `dom.serviceWorkers.enabled` と `dom.push.enabled` を `true` にすると有効化されますが、Mozilla としては安定した機能・実装としてサポートしていないことには注意が必要です
 
 現時点では Renesas RZ/G2 上の Gecko で共通の制限事項だが解消方法が分かっているか解消の見込みがあるもの
 - マウスカーソルアイコンが適切に変化しない [issue #79](https://github.com/webdino/gecko-embedded/issues/79)
@@ -44,9 +46,6 @@ Renesas RZ/G2 上の Gecko 60 に限った制限事項 (Gecko 68 で解消され
   - Gecko 67 で正式サポートされる機能であり Gecko 60 での対応予定無し
 - 最新セキュリティアップデート対応にはパッチの修正が必要 [issue #69](https://github.com/webdino/gecko-embedded/issues/69)
   - Gecko 68 対応優先で保留中
-- Service Worker は ESR 60 で[デフォルトオフ](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/)
-  - dom.serviceWorkers.enabled = true にすると Firefox 60 相当の実装で動作します
-  - まだ仕様と実装が安定していない段階で ESR ビルドではオフとされた機能であるため利用するならその後の仕様・実装の変更を把握しながら利用してください
 
 機能的な制限事項ではないがメンテナンス上の課題:
 - Gecko 60.5.0 以降にアップグレードできていない [issue #69](https://github.com/webdino/gecko-embedded/issues/69)
