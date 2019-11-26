@@ -35,6 +35,8 @@ Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
 ### Gecko 60 限定の制限事項
 Renesas RZ/G2 上の Gecko 60 に限った制限事項 (Gecko 68 で解消されるもの) 
 
+- MSE による動画ストリーミング再生に未対応 [issue #87](https://github.com/webdino/gecko-embedded/issues/87)
+  - Gecko 60 でのみ問題が発生しているが詳細な原因と解決策については未調査
 - ARM64 サポートが不完全 (性能面の制約)
   - IonMonkey (最適化 JIT エンジン) を有効化できない
     - 実アプリへの影響はそこまでではないが JS ベンチマークの数値は顕著に低くなる
