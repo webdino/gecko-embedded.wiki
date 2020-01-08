@@ -35,10 +35,8 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 一般的なウェブサイト、フレームワーク利用り例での表示確認以外に、GPU やハードウェアに依存する実装部分については個別のテストページでの挙動を目視で確認するためのサンプルページ集です。
 
 - CSS Transform/Animations
-  - [ ] ⭐️ Flux Slider http://www.joelambert.co.uk/flux/
-    - 2D Transitions, 3D Transitions の各ボタンを押して画像の切替が滑らかに行われるか確認する
   - [ ] ⭐️ Original Hover Effects https://tympanus.net/Tutorials/OriginalHoverEffects
-    - CSS Transitions/Animations で軽量なホバーアニメーション例
+    - CSS Transitions/Animations でのホバーアニメーションが滑らかに描画されるか確認する
   - [ ] Cool Layout with Complex Chainable Animation https://codepen.io/suez/full/AXQaEg
     - メニュー遷移のアニメーション例だが画面が大きいと少し重たい
 - Canvas
@@ -100,6 +98,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 - WebGL
   - [ ] ⭐️ WebGL Report https://webglreport.com/
   - [ ] Basic 2D Animation Example https://codepen.io/dynamis/full/ydBjRV
+  - [ ] WebGL 2.0 Samples http://webglsamples.org/WebGL2Samples/
   - [ ] WebGL Dynamic Cubemap http://webglsamples.org/dynamic-cubemap/dynamic-cubemap.html
     - 比較的ロードが短く WebGL を動かしている感じのするサンプル
   - [ ] ⭐️ HelloRacer https://www.websocket.org/demos/racer/run/
