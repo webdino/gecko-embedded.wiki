@@ -35,6 +35,8 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 一般的なウェブサイト、フレームワーク利用り例での表示確認以外に、GPU やハードウェアに依存する実装部分については個別のテストページでの挙動を目視で確認するためのサンプルページ集です。
 
 - CSS Transform/Animations
+  - [ ] Flux Slider https://dynamis.github.io/flux-slider/demo.html
+    - CSS Transitions のデモページ。必要に応じて [Transition Gallery](https://dynamis.github.io/flux-slider/demo_transition_gallery.html) も 
   - [ ] ⭐️ Original Hover Effects https://tympanus.net/Tutorials/OriginalHoverEffects
     - CSS Transitions/Animations でのホバーアニメーションが滑らかに描画されるか確認する
   - [ ] Cool Layout with Complex Chainable Animation https://codepen.io/suez/full/AXQaEg
