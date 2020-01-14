@@ -32,7 +32,7 @@ build/conf/bblayers.conf に先ほど clone した meta-nodejs を追加する:
 BBLAYERS += " ${TOPDIR}/../meta-nodejs "
 ```
 
-build/conf/local.conf に nodejs を追加しその設定も指定する:
+build/conf/local.conf に nodejs を追加しその設定も指定する (バージョンは必要なものを指定すること):
 ```
 # Install Node.js
 IMAGE_INSTALL_append = " nodejs nodejs-npm "
