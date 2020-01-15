@@ -1,8 +1,7 @@
-- [Developer Boards](Developer-Boards)
-- [Limitations](Limitations)
 - [Preferences](Preferences)
 - [QA](QA)
 - [Benchmark](Benchmark)
-- [Sample Contents]( )
+- [Sample Contents](Sample-Contents)
 - [Tips Pages](Tips-Pages)
-
+- [Developer Boards](Developer-Boards)
+- [Limitations](Limitations)
