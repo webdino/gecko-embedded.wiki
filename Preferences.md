@@ -32,18 +32,14 @@ RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つ
 
 ### Stylo
 
-Servo から移植した Rust 実装スタイルエンジン Stylo の有効・無効の設定。設定変更結果は about:support の「Stylo: content = true (デフォルトで有効), chrome = true (デフォルトで有効)」で確認できる。
-
-Stylo について: https://wiki.mozilla.org/Quantum/Stylo
+[Servo から移植した Rust 実装スタイルエンジン Stylo](https://wiki.mozilla.org/Quantum/Stylo) の有効・無効の設定。設定変更結果は about:support の「Stylo: content = true (デフォルトで有効), chrome = true (デフォルトで有効)」で確認できる。
 
 * layout.css.servo.enabled
   * true にすると Stylo を利用する
 
 ### WebRender
 
-Servo から移植した Rust 実装レンダリングエンジン WebRender の有効・無効の設定。設定変更結果は about:support の「グラフィック - 機能 - 描画処理 = WebRender」で確認できる。決定ログの `WEBRENDER`, `WEBRENDER_QUALIFIED` も参照。
-
-WebRender について: https://wiki.mozilla.org/Platform/GFX/Quantum_Render
+[Servo から移植した Rust 実装レンダリングエンジン WebRender](https://wiki.mozilla.org/Platform/GFX/Quantum_Render) の有効・無効の設定。設定変更結果は about:support の「グラフィック - 機能 - 描画処理 = WebRender」で確認できる。決定ログの `WEBRENDER`, `WEBRENDER_QUALIFIED` も参照。
 
 * gfx.webrender.enabled
   * true にすると WebRender を利用する (デフォルト無効である古いバージョン用)
