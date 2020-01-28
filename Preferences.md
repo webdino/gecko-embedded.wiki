@@ -1,6 +1,6 @@
 # Gecko の設定について
 
-Gecko Embedded で使って言う上で設定変更したくなることがよくある設定 (about:config ページや prefs ファイルで指定する項目) に関するメモです。
+Gecko Embedded で設定変更したくなることがよくある設定 (about:preferences/config や prefs ファイルで指定する項目) に関するメモです。
 
 ## Gecko エンジンの動作設定
 
