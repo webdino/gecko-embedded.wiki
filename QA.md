@@ -168,6 +168,17 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 
 ## Tips
 
+### 試験用の設定
+必要に応じて応答のないスクリプト警告表示までの時間や履歴やキャッシュの自動削除あるいは無効化などを行って試験します。
+
+- `dom.max_script_run_time` を `0` に設定
+- `browser.cache.disk.enable` や `browser.cache.memory.enable` を `false` に設定
+- about:preferences で履歴やキャッシュの自動削除を設定
+
+設定について詳しくは [Preferences](Preferences) ページを参照してください。
+
+### CPU/Memory ログ
+
 簡単に CPU 利用率・メモリ使用量ログを取る場合は top コマンドをバッチ実行する
 
 ```sh
