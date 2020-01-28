@@ -101,11 +101,37 @@ WebRender について: https://wiki.mozilla.org/Platform/GFX/Quantum_Render
 * devtools.debugger.prompt-connection
   * 接続時に許可ボタンを押さなくとも自動接続させたければ false を設定
 
+## 履歴とキャッシュ
+
+### 設定画面での変更
+終了時にキャッシュや履歴などのデータを自動削除する設定は about:preferences で設定できる
+
+- about:preferences を開く
+  - `Privacy & Security` panel - `Cookies and Site Data`
+    - `Delete cookies and site data when Firefox is closed` をオンにする
+    - これにより cookie や local storage などコンテンツ側のコードで保存させるデータを自動消去できる
+  - `Privacy & Security` panel - `History`
+    - `Firefox will Use custom settings for History` を選択して `Clear history when Firefox closes` をオンにして `Settings` にて対象とする項目を選択する
+    - これによりコンテンツ側のプログラムに関係なくブラウザエンジン側で自動的に保存している履歴やキャッシュなどを自動消去できる
+
+参考: [How to clear the Firefox cache](https://support.mozilla.org/kb/how-clear-firefox-cache#w_automatically-clear-the-cache)
+
+### ディスク・メモリキャッシュ
+
+- [`browser.cache.disk.enable`](http://kb.mozillazine.org/Browser.cache.disk.enable)
+  - `false` に設定するとディスクキャッシュ (ファイルのキャッシュなど) を無効化できる
+- [`browser.cache.memory.enable`](http://kb.mozillazine.org/Browser.cache.memory.enable) 
+  - `false` に設定するとメモリキャッシュ (画像デコードのキャッシュなど) を無効化できる
+- [`browser.cache.memory.capacity`](http://kb.mozillazine.org/Browser.cache.memory.capacity)
+  - `-1` (デフォルト) では容量に応じた自動設定、`0` は無効、正の整数値は指定 KB のメモリを利用する
+
 ## その他
 
-* browser.sessionstore.interval
+* [dom.max_script_run_time](http://kb.mozillazine.org/Dom.max_script_run_time)
+  * 重たい JavaScript 処理ページで応答のないスクリプト警告表示するまでの時間を設定する
+* [browser.sessionstore.interval](http://kb.mozillazine.org/Browser.sessionstore.interval)
   * セッション情報の自動保存。デフォルト 15 秒 (15000) だが長くすればディスクアクセスが減る
-* browser.sessionstore.resume_from_crash
+* [browser.sessionstore.resume_from_crash](http://kb.mozillazine.org/Browser.sessionstore.resume_from_crash)
   * false に設定するとセッション情報の自動保存自体を無効化することも可能
 
 ## references
