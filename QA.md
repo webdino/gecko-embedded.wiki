@@ -161,6 +161,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 - Animation ベンチマーク
   - [ ] MotionMark 1.1 https://browserbench.org/MotionMark1.1/
     - [画面解像度に応じて 3 パターンのモードがある](https://browserbench.org/MotionMark/about.html)。画面が大きいと負荷が高すぎてまともに動かなくなることに注意。
+  - 設定をカスタマイズしたり一部テストのみ実行する場合は [developer ver.](https://browserbench.org/MotionMark1.1/developer.html) を利用する
 - WebGL ベンチマーク
   - [ ] ⭐️ WebGL Aquarium http://webglsamples.org/aquarium/aquarium.html
     - 動的Webコンテンツで伝統の水槽デモ WebGL 版。
