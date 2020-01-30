@@ -368,6 +368,8 @@ SunSpider などのような JavaScript ベンチ (Octane のサブセット) �
 
 ## その他のベンチマーク (参考)
 
+- [Blink Performance Tests](https://chromium.googlesource.com/chromium/src/+/master/docs/speed/benchmark/harnesses/blink_perf.md#Canvas-Tests)
+  - Blink チームのマイクロベンチマーク集。オンラインで使えるよう https://blink-perf-tests.now.sh/ 2020/01 時点のコードをホストしています。
 - [UI Benchmark](https://localvoid.github.io/uibench/)
   - 各種 UI フレームワークを使って (アプリレベルでなくプリミティブな) DOM 操作を行うベンチマーク。フレームワークの確認によく使われているようで Preact, Inferno あたりのテストに使いたいがどうもメンテ不足で動かなかったり Firefox では計測値が 1000 単位だったりで使えなさそう
 - [Basemark Web 3.0](https://web.basemark.com/)
