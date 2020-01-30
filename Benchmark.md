@@ -368,8 +368,6 @@ SunSpider などのような JavaScript ベンチ (Octane のサブセット) �
 
 ## その他のベンチマーク (参考)
 
-- [Blink Performance Tests](https://chromium.googlesource.com/chromium/src/+/master/docs/speed/benchmark/harnesses/blink_perf.md#Canvas-Tests)
-  - Blink チームのマイクロベンチマーク集。オンラインで使えるよう https://blink-perf-tests.now.sh/ 2020/01 時点のコードをホストしています。
 - [UI Benchmark](https://localvoid.github.io/uibench/)
   - 各種 UI フレームワークを使って (アプリレベルでなくプリミティブな) DOM 操作を行うベンチマーク。フレームワークの確認によく使われているようで Preact, Inferno あたりのテストに使いたいがどうもメンテ不足で動かなかったり Firefox では計測値が 1000 単位だったりで使えなさそう
 - [Basemark Web 3.0](https://web.basemark.com/)
@@ -456,10 +454,12 @@ SunSpider などのような JavaScript ベンチ (Octane のサブセット) �
 
 ## 関連リンク
 
-- Mozilla が日々開発版ビルドで自動テストして結果を公開しているサイト (主に JS テスト用)
-  - https://arewefastyet.com/
+- [AreWeFastYet](https://arewefastyet.com/)
+  - Mozilla が日々開発版ビルドで自動テストして結果を公開しているサイト (主に JS テスト用)
   - 自動テスト用のツール Raptor: https://wiki.mozilla.org/Performance_sheriffing/Raptor
-- Mozilla が自動テストしている Talos のテスト
-  - https://github.com/mozilla/gecko-dev/tree/master/testing/talos/talos/tests
-- WebKit のパフォーマンステスト
-  - https://svn.webkit.org/repository/webkit/trunk/PerformanceTests/ - Web でアクセス可能にコピー (2018/04 時点のコード): http://perftest.dynamis.jp/
+- [Talos テスト](https://github.com/mozilla/gecko-dev/tree/master/testing/talos/talos/tests)
+  - Mozilla が自動テストしている
+- [Blink Performance Tests](https://chromium.googlesource.com/chromium/src/+/master/docs/speed/benchmark/harnesses/blink_perf.md#Canvas-Tests)
+  - Blink チームのマイクロベンチマーク集。Web アクセス用コピー (2020/01時点): https://blink-perf-tests.now.sh/
+- [WebKit のパフォーマンステスト](https://svn.webkit.org/repository/webkit/trunk/PerformanceTests/)
+  - WebKit のテスト集のうちパフォーマンスのもの。Web アクセス用コピー (2020/01時点):  https://webkit-performance-tests.now.sh
