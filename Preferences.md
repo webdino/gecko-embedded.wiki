@@ -65,6 +65,11 @@ RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つ
   * Gecko on RZ/G では[強制有効化のための設定位置 (3) も追加定義しています](https://github.com/webdino/meta-browser/blob/firefox-60esr/recipes-browser/firefox/firefox/fixes/0001-Add-a-preference-to-force-enable-touch-events-withou.patch)
   * ref: [Touch support in APZ on desktop platforms](https://bugzilla.mozilla.org/show_bug.cgi?id=1180706)
 
+### セキュリティ制限
+
+* privacy.file_unique_origin
+  * ローカルファイルの同一オリジンルールを緩和する。具体的には HTTP(S) ではない fetch を行うコードが [Firefox 68 から許可されなくなった](https://developer.mozilla.org/ja/docs/Web/HTTP/CORS/Errors/CORSRequestNotHttp) ために file URL で読み込むと動かないコンテンツを取りあえず動作させたい場合 `false` に設定する
+
 ## SpiderMonkey の動作設定
 
 * javascript.options.baselinejit
