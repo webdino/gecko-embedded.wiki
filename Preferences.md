@@ -48,9 +48,11 @@ RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つ
 * gfx.webrender.force-disabled
   * true にすると WebRender を利用しない (自動判断で有効だが無効化したい場合用)
 
-### WebGL
+### WebGL/WebGPU
 * webgl.msaa-force
   * true にすると WebGL anti-aliasing を利用する (自動判断でサポート外扱いされているが使えるハズ)
+* dom.webgpu.enabled (gecko 73〜)
+  * true にすると WebGPU を有効化する
 
 ### Video Codecs
 * media.mediasource.enabled
