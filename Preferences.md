@@ -13,7 +13,7 @@ Gecko Embedded で設定変更したくなることがよくある設定 (about:
 * gfx.canvas.azure.accelerated
   * Canvas での Hardware Acceleration を利用するかどうか
 
-### e10s (マルチプロセス) 関連
+### e10s/fission (マルチプロセス) 関連
 
 e10s の有効・無効や有効時のプロセス数の設定。設定変更結果は about:support の「マルチプロセスウインドウ: 2/2 (ユーザー設定により有効)」などで確認できる。
 
@@ -27,6 +27,8 @@ e10s の有効・無効や有効時のプロセス数の設定。設定変更結
   * e10s 強制無効化
 * dom.ipc.processCount
   * e10s 有効化時のプロセス数。多くするとメモリ消費が大きくなりすぎるので注意
+* fission.autostart
+  * [fission](https://wiki.mozilla.org/Project_Fission) の有効化。Gecko 69 から試験的に有効化可能な iframe プロセス分離
 
 RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つしか作れない都合、egl による GPU アクセラレーションと canvas-gpu アクセラレーションや (未検証だが) WebGL などと共存できないため e10s はオフにすることになりそう。
 
