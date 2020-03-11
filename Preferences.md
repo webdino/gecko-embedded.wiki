@@ -12,6 +12,8 @@ Gecko Embedded で設定変更したくなることがよくある設定 (about:
   * これを true にすると HW Compositing が利用できないと判定された場合でも GPU を利用する
 * gfx.canvas.azure.accelerated
   * Canvas での Hardware Acceleration を利用するかどうか
+* widget.wayland-dmabuf-webgl.enabled
+  * true にすると [Wayland で WebGL に DMABuf を利用する](https://mastransky.wordpress.com/2020/03/03/webgl-and-fgx-acceleration-on-wayland/)。[Gecko 75 から利用可能](https://bugzilla.mozilla.org/show_bug.cgi?id=1616855)
 
 ### e10s/fission (マルチプロセス) 関連
 
