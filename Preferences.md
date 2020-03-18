@@ -23,10 +23,10 @@ e10s の有効・無効や有効時のプロセス数の設定。設定変更結
   * e10s 有効化の基本設定。有効化するには true を設定
 * browser.tabs.remote.force-enable
   * true にすると a11y 機能による e10s 無効化を無視。see: https://bugzilla.mozilla.org/show_bug.cgi?id=1198459
-* extensions.e10sBlocksEnabling, extensions.e10sBlockedByAddons
-  * false にするとアドオンによる e10s 無効化を無視。see: https://bugzilla.mozilla.org/show_bug.cgi?id=1232274
 * browser.tabs.remote.force-disable
   * e10s 強制無効化
+* extensions.e10sBlocksEnabling, extensions.e10sBlockedByAddons
+  * false にするとアドオンによる e10s 無効化を無視。see: https://bugzilla.mozilla.org/show_bug.cgi?id=1232274
 * dom.ipc.processCount
   * e10s 有効化時のプロセス数。多くするとメモリ消費が大きくなりすぎるので注意
 * fission.autostart
