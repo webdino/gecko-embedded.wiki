@@ -140,6 +140,8 @@ RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つ
   * セッション情報の自動保存。デフォルト 15 秒 (15000) だが長くすればディスクアクセスが減る
 * [browser.sessionstore.resume_from_crash](http://kb.mozillazine.org/Browser.sessionstore.resume_from_crash)
   * false に設定するとセッション情報の自動保存自体を無効化することも可能
+* dom.push.enabled
+  * ESR 68 では false に設定されているがその状態だと起動時に `JavaScript error: resource:///modules/sessionstore/SessionStore.jsm, line 1215: uncaught exception: [2147746065](http://james-ross.co.uk/mozilla/misc/nserror?2147746065)` というエラーが出てしまう [バグがある](https://bugzilla.mozilla.org/show_bug.cgi?id=1591259)。この問題を取りあえずで回避したい場合は `dom.push.enabled=true` に設定を変更する
 
 ## references
 
