@@ -55,9 +55,8 @@ Renesas RZ/G2 上の Gecko 60 に限った制限事項 (Gecko 68 で解消され
 ### Gecko 68 限定の制限事項
 Renesas RZ/G2 上の Gecko 68 に限った制限事項
 
-- WebGL 利用時に FPS が頭打ちになるなど性能が十分でないことがある [issue #91](https://github.com/webdino/gecko-embedded/issues/91)
-  - [WebGL2 対応 (issue #81)](https://github.com/webdino/gecko-embedded/issues/81) とも関係がある可能性あり・調査中
-
+- e10s (コンテンツのマルチプロセスウィンドウ) を有効にしていると WebGL の FPS が頭打ちになり性能が十分でないことがある [issue #91](https://github.com/webdino/gecko-embedded/issues/91)
+  - about:config の `browser.tabs.remote.autostart` を false にするか `MOZ_FORCE_DISABLE_E10S=1` 付けて起動することで e10s を無効化すると性能低下は生じないため、WebGL の利用を想定するときは e10s を無効化する
 
 ### デフォルト BSP では動作しない機能
 以下の機能については動作するが、デフォルトの BSP とデフォルト設定では使えない (BSP 側のビルド設定変更などで解決する)
