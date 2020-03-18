@@ -20,7 +20,7 @@ Gecko Embedded で設定変更したくなることがよくある設定 (about:
 e10s の有効・無効や有効時のプロセス数の設定。設定変更結果は about:support の「マルチプロセスウインドウ: 2/2 (ユーザー設定により有効)」などで確認できる。
 
 * browser.tabs.remote.autostart, browser.tabs.remote.autostart.2
-  * e10s 有効化の基本設定。有効化するには true を設定
+  * e10s 有効化の基本設定。Gecko 60 で有効化するには true を設定、Gecko 68 で無効化するには autostart の方に false を設定 (または実行時オプションとして `MOZ_FORCE_DISABLE_E10S=1` をつけて起動する)
 * browser.tabs.remote.force-enable
   * true にすると a11y 機能による e10s 無効化を無視。see: https://bugzilla.mozilla.org/show_bug.cgi?id=1198459
 * browser.tabs.remote.force-disable
