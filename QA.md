@@ -95,6 +95,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - ビデオデコードして Canvas に描画させるデモ。動画をクリックしたらバラバラになりつつ再生されることを確認する
   - [ ] ⭐️ Bitmovin Player Demo - HLS fragmented MP4 https://bitmovin.com/demos/hls-fmp4
     - MP4 動画の HLS 再生テスト。プレイリスト指定するテストもある: https://bitmovin.com/demos/stream-test
+    - VP9 動画の DASH 再生テストはこちら: https://bitmovin.com/mpeg-dash-vp9-vod-live/
   - [ ] Shaka Player Demo (Angle One) https://shaka-player-demo.appspot.com/demo/#asset=https://storage.googleapis.com/shaka-demo-assets/angel-one/dash.mpd
     - DASH 動画ストリーミング (Shaka Player) のサンプル (WebM/MP4)
 - WebGL
