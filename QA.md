@@ -185,7 +185,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 
 ```sh
 top -b -d 1 -n 80 | grep -E "^Mem|\sfirefox|\swebviewer" > top.log &
-timeout -t 60 firefox example.jp
+GDK_BACKEND=wayland timeout -t 60 firefox example.jp
 ```
 
 note: 正規表現指定しているのは起動前からログを取るためプロセス番号指定せずコマンド名で指定するが、top コマンド業を含めたくない＆メモリ行が欲しいから
