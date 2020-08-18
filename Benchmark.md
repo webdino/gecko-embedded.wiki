@@ -144,13 +144,14 @@ IMBA (Memoized DOM フレームワーク) 開発元の用意した TODO アプ�
 
 ### [ToDoMVC Benchmark (smaller is better, preact fork 1.0.0)](https://developit.github.io/preact-perf/)
 
-各フレームワークによる ToDoMVC 簡易ベンチ (Preact チーム版)。わざわざ古く重いものなどは無視して Angular, React, Elm, Vue, Mithril, Preact, Vanilla だけテストする。このテストは最小値を取るもので残念ながら実行毎のバラツキが大きいので注意 (3 回以上実行して最小値を取る)。
+各フレームワークによる ToDoMVC 簡易ベンチ (Preact チーム版)。わざわざ古く重いものなどは無視して Angular, React, Elm, Vue, Mithril, Preact, Vanilla だけテストする。このテストは最小値を取るもので残念ながら実行毎のバラツキが大きいので注意 (3 回以上実行して最小値を取るのが望ましい)。
 
 | Board  | Browser    | Result | Note |
 | -----: | ---------: | -----: | ---: |
 | RZ/G2E | Firefox 60 | Mithril： 1352, Preact: 1614, Vue: 2412, Vanilla: 3639, Elm: 9521, React: 10204, Angular: 17840 | 1280x720, IonMonkey未対応 |
 | RZ/G2E | Firefox 68 | Mithril： 1169, Preact: 1797, Vue: 2378, Vanilla: 4509, Elm: 3680, React: 7729, Angular: 12042 | 初期ビルド, 1280x720, gfx.webrender.all = true |
 | RZ/G2E | Firefox 78 | Mithril： 2105, Preact: 2649, Vue: 3019, Vanilla: 5919, Elm: 5073, React: 9070, Angular: 14859 | 2020-08-19 WIPビルド, 1280x720, gfx.webrender.all = false |
+| RZ/G2E | Firefox 78 | Mithril： 1908, Preact: 2171, Vue: 2751, Vanilla: 6205, Elm: 4827, React: 8334, Angular: 14492 | 2020-08-19 WIPビルド, 1280x720, gfx.webrender.all = true |
 | RZ/G2M | Firefox 68 | Mithril: 510, Preact: 563, Vue: 792, Vanilla: 1880, Elm: 1919, React: 3165, Angular: 4340, Mercury: 710, Knockout: 1983, Om: 1974, Backbone: 2741, Reactive: 6832, Ember: 8032, choo: 52774 | 2019-10-16 WIPビルド, gfx.webrender.all = true, FullHD |
 
 
