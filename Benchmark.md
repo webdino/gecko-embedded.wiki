@@ -54,6 +54,7 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 | RZ/G2E               | Firefox 60  | 312    | IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  | 1073   | 初期ビルド |
 | RZ/G2E               | Firefox 68  | 281    | 初期ビルド, javascript.options.ion = false |
+| RZ/G2E               | Firefox 78  | 1520   | 2020-08-19 WIPビルド |
 | RZ/G2M               | Firefox 68  | 3638   | 2019-10-16 WIPビルド gfx.webrender.all = true, FullHD |
 
 ### [Octan (Higher is better, Obsolete)](http://octane-benchmark.googlecode.com/svn/latest/index.html)
