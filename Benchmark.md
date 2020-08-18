@@ -33,6 +33,7 @@ Apple がメンテしていた古典的な JavaScript ベンチマーク。単�
 | RZ/G2E               | Firefox 60  | 4357.1ms | IonMonkey未対応 |
 | RZ/G2E               | Firefox 68  | 3054.6ms ±2.7% | 初期ビルド |
 | RZ/G2E               | Firefox 68  | 5157.9ms ±1.6% | 初期ビルド, javascript.options.ion = false |
+| RZ/G2E               | Firefox 78  | 3096.5.ms ±2.4% | 2020-08-19 WIPビルド |
 | RZ/G2M               | Firefox 68  | 1177.7ms ±1.5% | 2019-10-16 WIPビルド |
 
 ### [Octane 2.0 (Higher is better)](http://chromium.github.io/octane/) - ([Project Page](https://developers.google.com/octane/))
