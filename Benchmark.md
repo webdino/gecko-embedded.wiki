@@ -7,6 +7,7 @@ short url: http://urls.jp/gembench
   - 重たいコードを実行すると [応答のないスクリプトの警告](https://support.mozilla.org/ja/kb/warning-unresponsive-script) が出るので `dom.max_script_run_time` (デフォルト 10 秒) を十分長くまたは 0 に設定
   - IonMonkey, Stylo, WebRender などの有効無効設定に注意
 
+-----
 ## JavaScript ベンチマーク
 JavaScript 単体の速度はそんなに重要じゃないと思うが一応。
 
@@ -84,6 +85,27 @@ Chrome の JavaScript エンジン開発の指標として Google が開発・�
 | RZ/G2M               | Firefox 68  |   6877.0ms ±0.9% | 2019-10-16 WIPビルド |
 
 
+### [JetStream 1.1 (Higher is better)](https://browserbench.org/JetStream1.1/)
+
+| Board                | Browser              | Result | Note |
+| -------------------: | -------------------: | -----: | ---: |
+| Dragon Board 410c    | Firefox 45 (aarch32) | 18.464 |      |
+| iWave RZ/G1M         | Firefox 52           | 26.990 |      |
+| iWave RZ/G1M         | Firefox 60           | 27.656 |      |
+| Raspberry Pi 3       | Chromium 60          | 15.240 |      |
+| Raspberry Pi 3       | Firefox 52           | 17.226 |      |
+| R-Car M3 Starter Kit | Firefox 60           | 7.0776 | IonMonkey未対応 |
+| RZ/G2E               | Firefox 60  |  ms | IonMonkey未対応 |
+| RZ/G2E               | Firefox 68  | 8.5993 ± 0.52380 | 初期ビルド |
+
+### [JetStream 2 (Higher is better)](https://browserbench.org/JetStream/)
+
+| Board                | Browser              | Result | Note |
+| -------------------: | -------------------: | -----: | ---: |
+| RZ/G2E               | Firefox 60           |        | IonMonkey未対応 |
+| RZ/G2E               | Firefox 68           |  4.810 | 初期ビルド |
+
+-----
 ## asm.js / WebAssembly ベンチマーク
 重たい数値演算も JS 側でやる場合はこのあたりのパフォーマンスも重要になる
 
