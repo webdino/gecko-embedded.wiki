@@ -14,3 +14,6 @@ Tips ページがいくつかリポジトリに分散してあるのでリンク
 
 * Gecko の Preferences 設定
   * https://github.com/webdino/gecko-embedded/wiki/Preferences
+
+* Imageを焼くSDカードに関して
+  * https://github.com/webdino/gecko-embedded/wiki/SD
