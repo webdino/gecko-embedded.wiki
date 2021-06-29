@@ -4,7 +4,7 @@ Imageのコピーには数十秒の時間がかかるが、使用するSDカー�
 
 ### SDカードのベンチマーク
 使用したソフトはBlackmagic Disk Speed Test
-| 対象のSDカード | Write(実測) | Read(実測) |
+| 対象のSDカード | Write | Read |
 | ---- | ---- | ---- |
 | SanDisk Extream Pro | 82.5MB/s | 88.6MB/s |
 | SanDisk Extream | 59.0MB/s  | 89.6MB/s |
