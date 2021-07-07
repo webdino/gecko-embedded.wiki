@@ -130,7 +130,7 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 - WebRTC
   - [ ] ⭐️ getUserMedia Test Page https://mozilla.github.io/webrtc-landing/gum_test.html
     - USB カメラからの入力が得られるかどうか (だけの) 確認
-  - [ ] ⭐️ Media Devices test https://media-example.kou029w.now.sh/
+  - [ ] ⭐️ Media Devices test https://media-example.kou029w.vercel.app/
     - カメラデバイスを JS から指定して USB カメラを使用する確認
   - [ ] SkyWay Video chat example https://yusuke84.github.io/skyway-stats-sample/
     - SkyWay を利用したビデオ通話。コーデック指定での WebRTC テストが可能
