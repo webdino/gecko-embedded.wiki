@@ -95,3 +95,8 @@ This wiki is for documenting notes considering the whole projects. Reference [th
   * We use Mozilla's bugzilla for upstream
 * Commit mail: webdino@ml.commit-email.info
   * If you want to receive commit mail, please send subscribe mail to webdino@ml.commit-email.info. See http://www.commit-email.info/ for more information.
+
+## お問い合わせ
+Gecko Embedded プロジェクトに関する不明点やご質問などありましたら WebDINO Japan のフォームからお問い合わせください:
+
+https://www.webdino.org/contact/
