@@ -97,6 +97,6 @@ This wiki is for documenting notes considering the whole projects. Reference [th
   * If you want to receive commit mail, please send subscribe mail to webdino@ml.commit-email.info. See http://www.commit-email.info/ for more information.
 
 ## お問い合わせ
-Gecko Embedded プロジェクトに関する不明点やご質問などありましたら WebDINO Japan のフォームからお問い合わせください:
+Gecko Embedded プロジェクトに関する不明点やご質問・ご相談などは WebDINO Japan のフォームをご利用ください:
 
 https://www.webdino.org/contact/
