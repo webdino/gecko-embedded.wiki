@@ -7,3 +7,5 @@
 - [Limitations](Limitations)
 - 主な関連リポジトリ
   - [meta-browser](https://github.com/webdino/meta-browser/)
+  - [gem-tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io)
+  - [docker-gecko-embedded-builder](https://github.com/anyakichi/docker-gecko-embedded-builder)
