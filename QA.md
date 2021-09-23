@@ -123,6 +123,10 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 テスト・検証にハードウェアが必要な機能や API です。
 
 - タッチパネル
+  - [ ] Event Listener　https://patrickhlauke.github.io/touch/tests/event-listener.html
+    - ポインターイベントとして処理されているか確認用　(タッチイベントが発行されてないとタッチ操作時も mouseXXX イベントが発生)
+  - [ ] Touchlist Objects https://patrickhlauke.github.io/touch/touchlist-objects/
+    - タッチイベント発生時のポインタ位置可視化 (マルチタッチ確認にも)
   - [ ] WPT - touch events http://w3c-test.org/touch-events/
 - Web Audio
   - [ ] Web Audio API samples https://webaudioapi.com/samples/
