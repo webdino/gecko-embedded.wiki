@@ -29,7 +29,7 @@ e10s の有効・無効や有効時のプロセス数の設定。設定変更結
   * false にするとアドオンによる e10s 無効化を無視。see: https://bugzilla.mozilla.org/show_bug.cgi?id=1232274
 * dom.ipc.processCount
   * e10s 有効化時のプロセス数。多くするとメモリ消費が大きくなりすぎるので注意
-  * 参考: [Firefox のパフォーマンス設定](https://support.mozilla.org/kb/performance-settings)
+  * 参考: [Firefox のパフォーマンス設定](https://support.mozilla.org/kb/performance-settings), [Firefox のメモリーや CPU の消費量が多い](https://support.mozilla.org/kb/firefox-uses-too-much-memory-or-cpu-resources)
 * fission.autostart
   * [fission](https://wiki.mozilla.org/Project_Fission) の有効化。Gecko 69 から試験的に有効化可能な iframe プロセス分離
 
