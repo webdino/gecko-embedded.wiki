@@ -8,7 +8,7 @@
 - 主な関連リポジトリ
   - [meta-browser](https://github.com/webdino/meta-browser/)
     - [Build for RZ/G2](https://github.com/webdino/meta-browser/wiki/Build-RZ-G2)
-    - [SD Image](https://github.com/webdino/meta-browser/wiki/Creating-SD-Image)
+    - [Creating SD Image](https://github.com/webdino/meta-browser/wiki/Creating-SD-Image)
   - [amethyst (webviewer)](https://github.com/webdino/amethyst/)
   - [gem-tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io)
   - [docker-gecko-embedded-builder](https://github.com/anyakichi/docker-gecko-embedded-builder)
