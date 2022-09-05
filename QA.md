@@ -110,9 +110,12 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - HelloRacer より重たい。車を十字キーなどで走らせる様子を見せるデモ。車体のカラーリング変更も可能。
   - [ ] Build your Home Lift http://build.aritcohomelifts.com/?ch1=2225&ct1=0&smc=no
     - 家庭用エレベーターのデザインやオプションを選ぶ操作アプリの例
-- Web Assembly
+- WebAssembly
   - [ ] 加算 https://wasmbyexample.dev/examples/hello-world/demo/rust/
-  - [ ] ⭐️ Canvas と併用 https://wasmbyexample.dev/examples/reading-and-writing-graphics/demo/rust/
+    - Hello World 的サンプル。WebAssembly 自体が有効化されているか確認する程度
+  - [ ] ⭐️ Canvas https://wasmbyexample.dev/examples/reading-and-writing-graphics/demo/rust/
+    - Canvas と組み合わせてグラフィックス出力をするコンパクトなサンプル
+  - WebAssembly コンテンツは試験的 JS 機能を利用しておりブラウザ/バージョン依存が多いので試験時には要注意
 - Service Worker
   - [ESR では無効化されており](https://www.fxsitecompat.com/ja/docs/2018/service-workers-and-push-notifications-are-disabled-on-firefox-60-esr/) about:config で `dom.serviceWorkers.enabled` や `dom.push.enabled` をオンにすると使えるようになる。インストール済みサービスワーカーの情報は about:serviceworkers にて確認できる。
   - [ ] Service worker demo https://mdn.github.io/sw-test/
