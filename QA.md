@@ -127,11 +127,15 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
 テスト・検証にハードウェアが必要な機能や API です。
 
 - タッチパネル
+  - [ ] ⭐️ Touchlist Objects https://patrickhlauke.github.io/touch/touchlist-objects/
+    - タッチイベント発生時のポインタ位置可視化 (マルチタッチ確認にも)
   - [ ] Event Listener　https://patrickhlauke.github.io/touch/tests/event-listener.html
     - ポインターイベントとして処理されているか確認用　(タッチイベントが発行されてないとタッチ操作時も mouseXXX イベントが発生)
-  - [ ] Touchlist Objects https://patrickhlauke.github.io/touch/touchlist-objects/
-    - タッチイベント発生時のポインタ位置可視化 (マルチタッチ確認にも)
   - [ ] WPT - touch events http://w3c-test.org/touch-events/
+  - [ ] JS 実装ピンチズーム https://manuelstofer.github.io/pinchzoom/demo/pinchzoom.html
+    - [ ] 50 画像バージョン https://1htgr.csb.app/
+  - [ ] ピンチズーム対応テキスト https://ll1le.csb.app/
+  - [ ] React と JS ピンチズーム (激重) https://srrpwn.csb.app/
 - Web Audio
   - [ ] Web Audio API samples https://webaudioapi.com/samples/
     - WebAudio API のシンプルなサンプル集。WebRTC のマイク入力との組み合わせなどもあり
