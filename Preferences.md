@@ -121,9 +121,10 @@ RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つ
 
 ### フレームレート表示
 
-* layers.acceleration.draw-fps
+* layers.acceleration.draw-fps (deprecated)
   * true にすると左上にフレームレートが表示される簡易機能 （しかし表示されないケースあり)
   * [開発ツールのパフォーマンスツール](https://developer.mozilla.org/ja/docs/Tools/Performance) でプロファイリングしつつ FPS 履歴を確認できる
+  * WebRender ではこの設定は有効ではない。gfx.webrender.debug.profiler を参照
 
 ### レイヤー境界の表示
 
