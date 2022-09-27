@@ -52,8 +52,8 @@ Gecko 92 で [Linux 含む全環境で有効化された](https://wiki.mozilla.o
   * true にすると WebRender を有効化する設定が全てオンになる (自動判断で無効だが有効化したい場合用)
   * Linux では OpenGL レイヤーの利用の強制オン設定も含む
   * Gecko 92 以降ではこの設定はせずとも WebRender が有効化される。Gecko 91 までで使う設定 
-* gfx.webrender.software
-  * WebRender で GPU を利用しない
+* gfx.webrender.software (Gecko 87 以降)
+  * WebRender での GPU 利用をせずソフトウェア WebRender を利用する
 * gfx.webrender.all.qualified (隠し設定)
   * WebRender を [対応可能とされている環境](https://wiki.mozilla.org/Platform/GFX/WebRender_Where) で有効化する設定
   * 対応可能なハズなのに無効化したい場合は false を設定する
@@ -68,6 +68,7 @@ Gecko 92 で [Linux 含む全環境で有効化された](https://wiki.mozilla.o
 WebRender の振る舞いは prefs ではなく環境変数から飲み制御可能なものもある
 * MOZ_WEBRENDER=1
   * ハードウェアを利用した WebRender を有効化する。但し、gfx.webrender.software=true の場合は除く
+  * Gecko 87 で [ランタイムエラー時のソフトウェア WebRender へのフォールバックが導入](https://bugzilla.mozilla.org/show_bug.cgi?id=1689203) されるまではこれを設定すると常にハードウェア WebRender だった
 
 ### WebGL/WebGPU
 * webgl.msaa-force
