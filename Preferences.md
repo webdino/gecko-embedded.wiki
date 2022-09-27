@@ -15,6 +15,39 @@ Gecko Embedded で設定変更したくなることがよくある設定 (about:
 * widget.wayland-dmabuf-webgl.enabled
   * true にすると [Wayland で WebGL に DMABuf を利用する](https://mastransky.wordpress.com/2020/03/03/webgl-and-fgx-acceleration-on-wayland/)。[Gecko 75 から利用可能](https://bugzilla.mozilla.org/show_bug.cgi?id=1616855)
 
+
+### WebRender
+
+[Rust 実装レンダリングエンジン WebRender](https://wiki.mozilla.org/Platform/GFX/Quantum_Render) の設定。Gecko 92 で [Linux 含む全環境で有効化された](https://wiki.mozilla.org/Platform/GFX/WebRender_Where)。Gecko 92 ではレガシーレンダリングエンジンに戻す設定が一時的に用意されたが Gecko 93 にてそれも廃止し、全面的に WebRender (Sofware または Hardware) が利用されるようになった。
+
+設定変更結果は about:support で確認できる
+- Graphics - Compositing: WebRender となっていると GPU アクセラレーション付き WebRender、Compositing: WebRender (Software) となっているとソフトウェア処理の WebRender へのフォールバックが行われている。決定ログの `WEBRENDER`, `WEBRENDER_QUALIFIED` も参照。
+
+* gfx.webrender.all
+  * true にすると WebRender を有効化する設定が全てオンになる (自動判断で無効だが有効化したい場合用)
+  * Linux では OpenGL レイヤーの利用の強制オン設定も含む
+  * Gecko 92 以降ではこの設定はせずとも WebRender が有効化される。Gecko 91 までで使う設定 
+* gfx.webrender.software (Gecko 87 以降)
+  * WebRender での GPU 利用をせずソフトウェア WebRender を利用する
+* 
+
+最新の Gecko では利用しない deprecated prefs
+* gfx.webrender.all.qualified (隠し設定)
+  * WebRender を [対応可能とされている環境](https://wiki.mozilla.org/Platform/GFX/WebRender_Where) で有効化する設定
+  * 対応可能なハズなのに無効化したい場合は false を設定する
+* gfx.webrender.force-legacy-layers ([deprecated on Gecko 93](https://bugzilla.mozilla.org/show_bug.cgi?id=1725388))
+  * Gecko 92 で gfx.webrender.force-disabled の代わりに使う WebRender 無効化用の設定
+* gfx.webrender.force-disabled ([deprecated on Gecko 92](https://bugzilla.mozilla.org/show_bug.cgi?id=1722055))
+  * true にすると WebRender を利用しない (自動判断で有効だが無効化したい場合用)
+* gfx.webrender.enabled (deprecated)
+  * true にすると WebRender を利用する (デフォルト無効である古いバージョン用)
+  * Linux では layers.acceleration.force-enabled=true にしていなければ有効化されない
+
+WebRender の振る舞いは prefs ではなく環境変数からのみ制御可能なものもある
+* MOZ_WEBRENDER=1
+  * ハードウェアを利用した WebRender を有効化する。但し、gfx.webrender.software=true の場合は除く
+  * Gecko 87 で [ランタイムエラー時のソフトウェア WebRender へのフォールバックが導入](https://bugzilla.mozilla.org/show_bug.cgi?id=1689203) されるまではこれを設定すると常にハードウェア WebRender だった
+
 ### e10s/fission (マルチプロセス) 関連
 
 e10s の有効・無効や有効時のプロセス数の設定。設定変更結果は about:support の「マルチプロセスウインドウ: 2/2 (ユーザー設定により有効)」などで確認できる。
@@ -41,34 +74,6 @@ RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つ
 
 * layout.css.servo.enabled
   * true にすると Stylo を利用する
-
-### WebRender
-
-[Servo から移植した Rust 実装レンダリングエンジン WebRender](https://wiki.mozilla.org/Platform/GFX/Quantum_Render) の有効・無効の設定。設定変更結果は about:support の「グラフィック - 機能 - 描画処理 = WebRender」で確認できる。決定ログの `WEBRENDER`, `WEBRENDER_QUALIFIED` も参照。
-
-Gecko 92 で [Linux 含む全環境で有効化された](https://wiki.mozilla.org/Platform/GFX/WebRender_Where)。Gecko 92 ではレガシーレンダリングエンジンに戻す設定が一時的に用意されたが Gecko 93 にてそれも廃止し、全面的に WebRender (Sofware または Hardware) が利用されるようになった。
-
-* gfx.webrender.all
-  * true にすると WebRender を有効化する設定が全てオンになる (自動判断で無効だが有効化したい場合用)
-  * Linux では OpenGL レイヤーの利用の強制オン設定も含む
-  * Gecko 92 以降ではこの設定はせずとも WebRender が有効化される。Gecko 91 までで使う設定 
-* gfx.webrender.software (Gecko 87 以降)
-  * WebRender での GPU 利用をせずソフトウェア WebRender を利用する
-* gfx.webrender.all.qualified (隠し設定)
-  * WebRender を [対応可能とされている環境](https://wiki.mozilla.org/Platform/GFX/WebRender_Where) で有効化する設定
-  * 対応可能なハズなのに無効化したい場合は false を設定する
-* gfx.webrender.force-legacy-layers ([deprecated on Gecko 93](https://bugzilla.mozilla.org/show_bug.cgi?id=1725388))
-  * Gecko 92 で gfx.webrender.force-disabled の代わりに使う WebRender 無効化用の設定
-* gfx.webrender.force-disabled ([deprecated on Gecko 92](https://bugzilla.mozilla.org/show_bug.cgi?id=1722055))
-  * true にすると WebRender を利用しない (自動判断で有効だが無効化したい場合用)
-* gfx.webrender.enabled (deprecated)
-  * true にすると WebRender を利用する (デフォルト無効である古いバージョン用)
-  * Linux では layers.acceleration.force-enabled=true にしていなければ有効化されない
-
-WebRender の振る舞いは prefs ではなく環境変数から飲み制御可能なものもある
-* MOZ_WEBRENDER=1
-  * ハードウェアを利用した WebRender を有効化する。但し、gfx.webrender.software=true の場合は除く
-  * Gecko 87 で [ランタイムエラー時のソフトウェア WebRender へのフォールバックが導入](https://bugzilla.mozilla.org/show_bug.cgi?id=1689203) されるまではこれを設定すると常にハードウェア WebRender だった
 
 ### WebGL/WebGPU
 * webgl.msaa-force
