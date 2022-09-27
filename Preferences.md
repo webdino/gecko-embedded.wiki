@@ -26,10 +26,12 @@ Gecko Embedded で設定変更したくなることがよくある設定 (about:
 * gfx.webrender.all
   * true にすると WebRender を有効化する設定が全てオンになる (自動判断で無効だが有効化したい場合用)
   * Linux では OpenGL レイヤーの利用の強制オン設定も含む
-  * Gecko 92 以降ではこの設定はせずとも WebRender が有効化される。Gecko 91 までで使う設定 
+  * Gecko 92 以降ではこの設定はせずとも WebRender が有効化される。基本的には Gecko 91 までで使う設定 
 * gfx.webrender.software (Gecko 87 以降)
   * WebRender での GPU 利用をせずソフトウェア WebRender を利用する
-* 
+* webrender.low-quality-pinch-zoom
+  * 高性能 PC 向けではなく Android 端末など低性能端末向けのピンチズーム処理を行う
+  * 組込 SoC では原則としてこれを有効化して使うべき
 
 最新の Gecko では利用しない deprecated prefs
 * gfx.webrender.all.qualified (隠し設定)
