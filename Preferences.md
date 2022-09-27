@@ -46,12 +46,28 @@ RZ/G1 シリーズでは ハード/BSP の制限で EGL ウィンドウが一つ
 
 [Servo から移植した Rust 実装レンダリングエンジン WebRender](https://wiki.mozilla.org/Platform/GFX/Quantum_Render) の有効・無効の設定。設定変更結果は about:support の「グラフィック - 機能 - 描画処理 = WebRender」で確認できる。決定ログの `WEBRENDER`, `WEBRENDER_QUALIFIED` も参照。
 
-* gfx.webrender.enabled
-  * true にすると WebRender を利用する (デフォルト無効である古いバージョン用)
-* gfx.webrender.all, gfx.webrender.enabled
-  * true にすると WebRender を利用する (自動判断で無効だが正常動作可能な環境用)
-* gfx.webrender.force-disabled
+Gecko 92 で [Linux 含む全環境で有効化された](https://wiki.mozilla.org/Platform/GFX/WebRender_Where)。Gecko 92 ではレガシーレンダリングエンジンに戻す設定が一時的に用意されたが Gecko 93 にてそれも廃止し、全面的に WebRender (Sofware または Hardware) が利用されるようになった。
+
+* gfx.webrender.all
+  * true にすると WebRender を有効化する設定が全てオンになる (自動判断で無効だが有効化したい場合用)
+  * Linux では OpenGL レイヤーの利用の強制オン設定も含む
+  * Gecko 92 以降ではこの設定はせずとも WebRender が有効化される。Gecko 91 までで使う設定 
+* gfx.webrender.software
+  * WebRender で GPU を利用しない
+* gfx.webrender.all.qualified (隠し設定)
+  * WebRender を [対応可能とされている環境](https://wiki.mozilla.org/Platform/GFX/WebRender_Where) で有効化する設定
+  * 対応可能なハズなのに無効化したい場合は false を設定する
+* gfx.webrender.force-legacy-layers ([deprecated on Gecko 93](https://bugzilla.mozilla.org/show_bug.cgi?id=1725388))
+  * Gecko 92 で gfx.webrender.force-disabled の代わりに使う WebRender 無効化用の設定
+* gfx.webrender.force-disabled ([deprecated on Gecko 92](https://bugzilla.mozilla.org/show_bug.cgi?id=1722055))
   * true にすると WebRender を利用しない (自動判断で有効だが無効化したい場合用)
+* gfx.webrender.enabled (deprecated)
+  * true にすると WebRender を利用する (デフォルト無効である古いバージョン用)
+  * Linux では layers.acceleration.force-enabled=true にしていなければ有効化されない
+
+WebRender の振る舞いは prefs ではなく環境変数から飲み制御可能なものもある
+* MOZ_WEBRENDER=1
+  * ハードウェアを利用した WebRender を有効化する。但し、gfx.webrender.software=true の場合は除く
 
 ### WebGL/WebGPU
 * webgl.msaa-force
