@@ -15,7 +15,6 @@ Gecko Embedded で設定変更したくなることがよくある設定 (about:
 * widget.wayland-dmabuf-webgl.enabled
   * true にすると [Wayland で WebGL に DMABuf を利用する](https://mastransky.wordpress.com/2020/03/03/webgl-and-fgx-acceleration-on-wayland/)。[Gecko 75 から利用可能](https://bugzilla.mozilla.org/show_bug.cgi?id=1616855)
 
-
 ### WebRender
 
 [Rust 実装レンダリングエンジン WebRender](https://wiki.mozilla.org/Platform/GFX/Quantum_Render) の設定。Gecko 92 で [Linux 含む全環境で有効化された](https://wiki.mozilla.org/Platform/GFX/WebRender_Where)。Gecko 92 ではレガシーレンダリングエンジンに戻す設定が一時的に用意されたが Gecko 93 にてそれも廃止し、全面的に WebRender (Sofware または Hardware) が利用されるようになった。
@@ -32,6 +31,11 @@ Gecko Embedded で設定変更したくなることがよくある設定 (about:
 * webrender.low-quality-pinch-zoom
   * 高性能 PC 向けではなく Android 端末など低性能端末向けのピンチズーム処理を行う
   * 組込 SoC では原則としてこれを有効化して使うべき
+* gfx.webrender.debug.profiler
+  * true に設定すると WebRender の [Overlay Debugging](https://github.com/servo/webrender/wiki/Debugging-WebRender#overlay-debugging) 機能が有効化される
+* gfx.webrender.debug.profiler-ui
+  * Overlay Debugging 有効時に何を表示するか設定する文字列を指定する。初期設定は `Default` でかなり細かいものが表示されるが、単純に FPS 表示をしたいだけであれば `FPS` と設定するとよい。
+  * その他に設定可能な文字列は [profiler.rs](https://github.com/servo/webrender/blob/master/webrender/src/profiler.rs) のコメントを参照
 
 最新の Gecko では利用しない deprecated prefs
 * gfx.webrender.all.qualified (隠し設定)
