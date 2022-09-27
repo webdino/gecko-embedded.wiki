@@ -49,10 +49,11 @@ Gecko Embedded で設定変更したくなることがよくある設定 (about:
   * true にすると WebRender を利用する (デフォルト無効である古いバージョン用)
   * Linux では layers.acceleration.force-enabled=true にしていなければ有効化されない
 
-WebRender の振る舞いは prefs ではなく環境変数からのみ制御可能なものもある
+WebRender の振る舞いは prefs ではなく環境変数からのみ制御可能なものもある。
 * MOZ_WEBRENDER=1
   * ハードウェアを利用した WebRender を有効化する。但し、gfx.webrender.software=true の場合は除く
   * Gecko 87 で [ランタイムエラー時のソフトウェア WebRender へのフォールバックが導入](https://bugzilla.mozilla.org/show_bug.cgi?id=1689203) されるまではこれを設定すると常にハードウェア WebRender だった
+  * [Gecko 93 での振る舞い変更](https://bugzilla.mozilla.org/show_bug.cgi?id=1725388) も参照
 
 ### e10s/fission (マルチプロセス) 関連
 
