@@ -30,7 +30,7 @@ Gecko Embedded で設定変更したくなることがよくある設定 (about:
   * WebRender での GPU 利用をせずソフトウェア WebRender を利用する
 * webrender.low-quality-pinch-zoom
   * 高性能 PC 向けではなく Android 端末など低性能端末向けのピンチズーム処理を行う
-  * 組込 SoC では原則としてこれを有効化して使うべき
+  * 組込 SoC でも Android 同様に高速ピンチズーム処理が欲しい場合に有効化して使うことを検討
 * gfx.webrender.debug.profiler
   * true に設定すると WebRender の [Overlay Debugging](https://github.com/servo/webrender/wiki/Debugging-WebRender#overlay-debugging) 機能が有効化される
 * gfx.webrender.debug.profiler-ui
