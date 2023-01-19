@@ -186,7 +186,7 @@ Renesas Electronics がオープン OS や 3D グラフィックス、FullHD ビ
 
 - [RZ/G2E](https://www.renesas.com/jp/ja/products/microcontrollers-microprocessors/rz/rzg/rzg2e.html)
   - CPU: Cortex-A53 1.2GHz dual
-    - CPU は Raspberry Pi 3B と同じ性能
+    - CPU は Raspberry Pi 3B と同じコア (コア数は半分)
   - GPU: [PowerVR](Power-VR) [GE8300](https://www.imgtec.com/powervr-gpu/ge8300/) 600MHz
     - GPU は [Raspberry Pi 3B (VideoCore-IV) より高性能](https://www.notebookcheck.net/VideoCore-IV-vs-PowerVR-GE8300_4017_9838.247598.0.html)
     - 公式サポート解像度は 1280x720 までであることに注意
@@ -402,6 +402,13 @@ OpenEmbedded のビルドは [meta-rasbperrypi](https://layers.openembedded.org/
   - GPU: VideocoreVI 500MHz dual - OpenGL ES 3.0 サポート
   - RAM: 1GB, 2GB or 4GB
   - 電源に 5V/2.5A 以上が必要となることに注意 (それ以下は起動しても速度低下などがある)
+- [Raspberry Pi 3 Model B+ (BCM2837B0)](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
+  - [Dimension: 85x56mm](https://www.raspberrypi.org/documentation/hardware/raspberrypi/mechanical/README.md)
+  - CPU: Cortex-A53 1.4GHz quad
+  - GPU: VideocoreIV 400MHz - OpenGL ES 2.0 サポート
+  - RAM: 1GB
+  - 3B との違いは CPU クロック、PoE 対応、WiFi/BT の強化など
+  - 電源に 5V/2.5A 以上が必要となることに注意 (それ以下は起動しても速度低下などがある)
 - [Raspberry Pi 3 Model B (BCM2837)](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
   - [Dimension: 85x56mm](https://www.raspberrypi.org/documentation/hardware/raspberrypi/mechanical/README.md)
   - CPU: Cortex-A53 1.2GHz quad
@@ -409,7 +416,7 @@ OpenEmbedded のビルドは [meta-rasbperrypi](https://layers.openembedded.org/
   - RAM: 1GB
   - 電源に 5V/2.5A 以上が必要となることに注意 (それ以下は起動しても速度低下などがある)
 - [Raspberry Pi 2 Model B (BCM2836)](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
-  - Dimension: 85x56mm
+  - [Dimension: 85x56mm](https://www.raspberrypi.org/documentation/hardware/raspberrypi/mechanical/README.md)
   - CPU: Cortex-A7 900MHz quad
   - GPU: VideoCore IV 250MHz
   - RAM: 1GB
