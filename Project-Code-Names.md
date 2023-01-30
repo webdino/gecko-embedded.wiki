@@ -6,6 +6,12 @@
   - Light specific gravity HTML loader on the top of Firefox (not artificial build).
 - Project Amethyst
   - Simple build without Privacy related features
+- Project Aquamarine
+  - reserved for internal project
+- Project Beryl
+  - reserved for internal project
+- Project Emerald
+  - reserved for internal project
 - [Project Tanzanite](https://github.com/gem-tanzanite/gem-tanzanite.github.io)
   - Demo contents for Project GEM (Smart Home Concept)
 - Project Onyx = work for 96Boards
