@@ -34,7 +34,7 @@ Gecko Embedded で設定変更したくなることがよくある設定 (about:
 * gfx.webrender.debug.profiler
   * true に設定すると WebRender の [Overlay Debugging](https://github.com/servo/webrender/wiki/Debugging-WebRender#overlay-debugging) 機能が有効化される
 * gfx.webrender.debug.profiler-ui
-  * Overlay Debugging 有効時に何を表示するか設定する文字列を指定する。初期設定は `Default` でかなり細かいものが表示されるが、単純に FPS 表示をしたいだけであれば `FPS` と設定するとよい。
+  * Overlay Debugging 有効時に何を表示するか設定する文字列を指定する。初期設定は `Default` でかなり細かいものが表示されるが、簡易版としては `Compact` や `Slow indicators` などもあるし、単純に FPS 表示をしたいだけであれば `FPS` と設定するとよい。
   * その他に設定可能な文字列は [profiler.rs](https://github.com/servo/webrender/blob/master/webrender/src/profiler.rs) のコメントを参照
 
 最新の Gecko では利用しない deprecated prefs
