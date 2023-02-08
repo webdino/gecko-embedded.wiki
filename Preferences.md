@@ -48,7 +48,7 @@ Gecko Embedded で設定変更したくなることがよくある設定 (about:
 * gfx.webrender.enabled (deprecated)
   * true にすると WebRender を利用する (デフォルト無効である古いバージョン用)
   * Linux では layers.acceleration.force-enabled=true にしていなければ有効化されない
-* nglayout.debug.paint_flashing
+* nglayout.debug.paint_flashing, nglayout.debug.invalidation
   * WebRender では旧レンダリングエンジン用の設定は動かない
   * WebRender にも実装したいというバグは [Paint flashing DevTools for WebRender](https://bugzilla.mozilla.org/show_bug.cgi?id=1612922)
 
