@@ -65,7 +65,8 @@ WPT を実行するのは時間が掛かるので、極めて簡易的・部分�
     - [ ] 花王カタログ http://hkusu.github.io/gp-kao-catalog/
       - スマホ画面サイズぐらい向けの単純なカタログアプリサンプル
 - Forms
-  - HTML5 tests - inputs https://quirksmode.org/html5/inputs/
+  - HTML5 tests - input/select https://quirksmode.org/html5/inputs/
+    - select 要素も表の左上にあるものを使って確認すること
     - https://quirksmode.org/html5/inputs/tests/inputs_text.html
       - email, url にそれ以外の値を入れると検知されるか、submit をブロックされるか
     - https://quirksmode.org/html5/inputs/tests/inputs_numbers.html
