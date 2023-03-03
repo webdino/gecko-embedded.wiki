@@ -1,11 +1,16 @@
 ## Gecko 利用時のパフォーマンスについて
 
-Web 開発一般の知識通りであるが、組込業界の SI 企業向けのチェックリスト的なものを簡単に書きたい。
+Web 開発一般の知識通りであるが、組込 Web においては特にパフォーマンスに注意が必要であるので、要点だけでも簡単なチェックリストを書く。
 
-書き残したいことメモ:
+- recommend svelte.js or similar performant frameworks
+  - jQuery is pure overhead
+  - Virtual DOM is pure overhead
+- Pre build
+  - SSG (with Hydration) or SSR, not CSR
+  - wasm
+- Cannot become faster than light speed
+  - Cache and lazy load (PRPL)
+  - Consider HTTP protocol versions and config
+- Play with profiler
 
-- jQuery is pure overhead
-- Virtual DOM is pure overhead
-- SSG (with Hydration) or SSR, not CSR
-- Cache and lazy load (PRPL)
-- Consider HTTP protocol versions and config
+これらの対応が難しい場合、単純によりパフォーマンスの高い SoC を採用するか、コンサルティングやアドバイスを受けつつ開発する事を推奨。
