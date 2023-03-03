@@ -6,5 +6,6 @@ Web 開発一般の知識通りであるが、組込業界の SI 企業向けの
 
 - jQuery is pure overhead
 - Virtual DOM is pure overhead
-- cache and lazy load (PRPL)
-- consider HTTP protocol versions and config
+- SSG (with Hydration) or SSR, not CSR
+- Cache and lazy load (PRPL)
+- Consider HTTP protocol versions and config
