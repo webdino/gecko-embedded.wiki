@@ -1,10 +1,11 @@
 - [Preferences](Preferences)
-- [QA](QA)
+- [Performance](Performance)
 - [Benchmark](Benchmark)
+- [Limitations](Limitations)
 - [Sample Contents](Sample-Contents)
+- [Quality Assurance](QA)
 - [Tips Pages](Tips-Pages)
 - [Developer Boards](Developer-Boards)
-- [Limitations](Limitations)
 - 主な関連リポジトリ
   - [meta-browser](https://github.com/webdino/meta-browser/)
     - [Build for RZ/G2](https://github.com/webdino/meta-browser/wiki/Build-RZ-G2)
