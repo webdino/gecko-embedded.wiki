@@ -1,5 +1,4 @@
 - [Preferences](Preferences)
-- [Performance](Performance)
 - [Benchmark](Benchmark)
 - [Limitations](Limitations)
 - [Sample Contents](Sample-Contents)
