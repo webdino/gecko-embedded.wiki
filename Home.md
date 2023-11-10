@@ -1,4 +1,4 @@
-**本プロジェクトの最新情報は [プロジェクトサイト](https://gecko-embedded.org/) をご覧ください。**
+**本プロジェクトの最新情報は [プロジェクトサイト](https://gecko-embedded.org/) をご覧ください。**   
 (本 Wiki での情報更新については基本的には終了しました)
 
 # Project Gecko Embedded
