@@ -29,7 +29,7 @@ Renesas RZ/G2 上の Gecko で共通の制限事項となっているもの
   - `dom.serviceWorkers.enabled` と `dom.push.enabled` を `true` にすると有効化され基本的な動作に支障はありませんが、Mozilla としては安定した機能・実装としてサポートしない扱いとしていることには注意が必要です
 - WebRender 非対応 (性能面の制約)
   - Gecko 60 ではデフォルトオフだが例え設定変更しても WebRender を有効化できない
-  - [Linux では Gecko 91 以降に正式サポート](https://wiki.mozilla.org/Platform/GFX/WebRender_Where)された機能であり Gecko 60,68 での対応予定無し
+  - [Linux では Gecko 91 以降に正式サポート (Wayland 除く)](https://wiki.mozilla.org/Platform/GFX/WebRender_Where)された機能であり Gecko 60,68 での対応予定無し
 
 現時点では Renesas RZ/G2 上の Gecko で共通の制限事項だが解消方法が分かっているか解消の見込みがあるもの
 - マウスカーソルアイコンが適切に変化しない [issue #79](https://github.com/webdino/gecko-embedded/issues/79)
